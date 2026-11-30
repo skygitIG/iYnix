@@ -3733,3 +3733,12 @@ section.problem-find-section {
     .dprai-section .dprai-item { gap: 12px; }
     .dprai-section .dprai-outro { margin-top: 32px; }
 }
+
+
+/* Lead Generation page css  */
+
+.decision-maker {
+    background-color: #F7F7F7;
+    border: 1px solid #E8E8E8;
+    
+}

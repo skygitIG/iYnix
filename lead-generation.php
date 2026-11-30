@@ -29,7 +29,7 @@
     <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/lead-generation/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="container d-flex flex-column justify-content-center hero-banner-text m-0" style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Turn More Visitors Into High-Quality Leads With <span class="text-crimson">Professional Lead Generation Services</span></h1>
+                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Turn More Visitors Into High-Quality Leads With Professional<span class="text-crimson"> Lead Generation Services</span></h1>
                 <p class="fw-medium text-light">Looking for people who are ready to buy your products or services? Our lead generation services help you attract the right audience, collect qualified leads, and grow your business faster.</p>
                 <p class="fw-medium text-light">Whether you need B2B lead generation or leads for your local business, we create smart marketing campaigns that bring real opportunities to your sales team.</p>
                 <div class="container d-flex gap-3 flex-wrap">
@@ -54,11 +54,10 @@
                 <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Website traffic that never converts</span></div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Leads that are not a good fit</span></div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>High cost per lead</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>An unpredictable sales pipeline</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Slow or missed follow-ups</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>No clear idea which channel works</span></div></div>
+                <div class="col-lg-6 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>An unpredictable sales pipeline</span></div></div>
+                <div class="col-lg-6 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Slow or missed follow-ups</span></div></div>
             </div>
-            <div class="svc-callout is-plain"><p class="p-16">Our lead generation experts solve these problems with proven strategies that bring you the right customers.</p></div>
+            <div class="svc-callout"><p class="p-16">Our lead generation experts solve these problems with proven strategies that bring you the right customers.</p></div>
         </div>
     </section>
 
@@ -68,7 +67,7 @@
             <div class="svc-head">
                 <h2 class="svc-h2">Get More Leads. <span class="text-crimson">Close More Sales.</span></h2>
                 <p class="svc-intro p-xsm">A successful business needs a steady flow of new customers.</p>
-                <p class="svc-sub p-text-21">Our lead generation services help you:</p>
+                <p class="svc-intro p-xsm ">Our lead generation services help you:</p>
             </div>
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Generate high-quality leads</span></div></div>
@@ -78,7 +77,7 @@
                 <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Lower your marketing costs</span></div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Build a predictable sales pipeline</span></div></div>
             </div>
-            <div class="svc-callout"><p class="p-16">Instead of chasing customers, let customers come to you.</p></div>
+            <div class="svc-callout is-plain "><p class="p-xsm svc-new">Instead of chasing customers, let customers come to you.</p></div>
         </div>
     </section>
 
@@ -89,21 +88,25 @@
                 <h2 class="svc-h2">B2B Lead Generation That Connects You With <span class="text-crimson">Decision Makers</span></h2>
                 <p class="svc-intro p-xsm">Selling to other businesses takes the right strategy.</p>
                 <p class="svc-intro p-xsm">Our B2B lead generation services help you connect with business owners, managers, and decision-makers who are actively looking for solutions like yours.</p>
-                <p class="svc-sub p-text-21">We help you:</p>
+                
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Find your ideal customers</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Book more sales meetings</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Build long-term business relationships</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Increase qualified appointments</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Fill your sales pipeline with better opportunities</span></div></div>
-            </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 p-5 decision-maker">
+                <p class="fw-bold p-text text-crimson">We help you:</p>
+                    <div class="p-16 pt-3"><span><img src="assets/images/icons/svc/single-check.svg" alt=""></span><span class="px-4">Find your ideal customers</span></div>
+                    <div class="p-16 pt-3"><span><img src="assets/images/icons/svc/single-check.svg" alt=""></span><span class="px-4">Book more sales meetings</span></div>
+                    <div class="p-16 pt-3"><span><img src="assets/images/icons/svc/single-check.svg" alt=""></span><span class="px-4">Build long-term business relationships</span></div>
+                    <div class="p-16 pt-3"><span><img src="assets/images/icons/svc/single-check.svg" alt=""></span><span class="px-4">Increase qualified appointments</span></div>
+                    <div class="p-16 pt-3"><span><img src="assets/images/icons/svc/single-check.svg" alt=""></span><span class="px-4">Fill your sales pipeline with better opportunities</span></div>
+                </div>
+
+               </div>
             <img src="assets/images/services/lead-generation/meeting.webp" class="svc-wide-img mt-5" alt="Sales team meeting with a new client">
         </div>
     </section>
 
     <!-- Our Lead Generation Services -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Our <span class="text-crimson">Lead Generation Services</span></h2>
@@ -163,36 +166,36 @@
                     <p class="p-16">We don’t just generate leads.</p>
                     <p class="p-16">We generate qualified leads that are more likely to become paying customers.</p>
                     <p class="p-16">When you work with us, you get:</p>
-                    <ul class="p-16"><li>Better quality leads</li><li>More sales opportunities</li><li>Lower cost per lead</li><li>Faster business growth</li><li>Transparent reporting</li><li>Dedicated experts managing your campaigns</li><li>Strategies customized for your business</li></ul>
+                    <ul class="p-16"><li> <img src="assets/images/icons/svc/single-check.svg" alt=""> <span class="px-3">Better quality leads</span></li><li><img src="assets/images/icons/svc/single-check.svg" alt=""><span class="px-3"> More sales opportunities</span></li><li> <img src="assets/images/icons/svc/single-check.svg" alt=""> <span class="px-3">Lower cost per lead </span></li><li><img src="assets/images/icons/svc/single-check.svg" alt=""><span class="px-3"> Faster business growth</span></li><li><img src="assets/images/icons/svc/single-check.svg" alt=""> <span class="px-3">Transparent reporting</span></li><li><img src="assets/images/icons/svc/single-check.svg" alt=""> <span class="px-3">Dedicated experts managing your campaigns</span></li><li><img src="assets/images/icons/svc/single-check.svg" alt=""> <span class="px-3">Strategies customized for your business </span></li></ul>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- How Do We Generate Leads? -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">How Do We <span class="text-crimson">Generate Leads?</span></h2>
+            <div class="svc-head ">
+                <h2 class="svc-h2 svc-h">How Do We <span class="text-crimson">Generate Leads?</span></h2>
             </div>
             <div class="row g-4">
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">01</span></div>
+                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step 1:</span></div>
                     <div class="svc-card-title p-xsm">Understand Your Business</div>
                     <p class="p-16">We learn about your goals, customers, and competitors.</p>
                 </div></div>
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">02</span></div>
+                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step 2:</span></div>
                     <div class="svc-card-title p-xsm">Find Your Ideal Customers</div>
                     <p class="p-16">We identify the people most likely to buy from you.</p>
                 </div></div>
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">03</span></div>
+                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step 3:</span></div>
                     <div class="svc-card-title p-xsm">Launch Lead Generation Campaigns</div>
                     <p class="p-16">We use SEO, Google Ads, social media, email marketing, and landing pages to attract leads.</p>
                 </div></div>
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">04</span></div>
+                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step 4:</span></div>
                     <div class="svc-card-title p-xsm">Optimize for Better Results</div>
                     <p class="p-16">We improve your campaigns every month to generate more leads at a lower cost.</p>
                 </div></div>
@@ -213,7 +216,7 @@
         <div class="container">
             <div class="ss-cta-box text-center">
                 <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Ready to Get More <span class="text-crimson">Qualified Leads?</span></h2>
+                <h2 class="ss-cta-heading mb-3">Ready to Get More Qualified Leads?</h2>
                 <p class="ss-cta-text mx-auto mb-2">Your next customer is already searching online.</p>
                 <p class="ss-cta-text mx-auto">Let our lead generation experts help you reach them before your competitors do.</p>
                 <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
