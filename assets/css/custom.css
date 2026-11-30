@@ -1964,6 +1964,10 @@
     /* position: relative; */
 }
 
+.ppc-stat-item img{
+    vertical-align: sub;
+}
+
 @media (max-width: 991px) {
     .ppc-stat-item {
         padding: 32px 20px;
@@ -3740,5 +3744,543 @@ section.problem-find-section {
 .decision-maker {
     background-color: #F7F7F7;
     border: 1px solid #E8E8E8;
-    
+
+}
+
+
+/* =========================================================
+   social-media-marketing.php — "Our Paid Social Advertising Results"
+   (dark band). Saare rules .psres-section ke andar scoped hain,
+   kisi aur page/section par asar nahi padega. !important sirf
+   h2/h3/p ke font-size aur line-height par hai, kyunki global
+   heading/paragraph sizes !important use karte hain.
+   ========================================================= */
+.psres-section {
+    background-color: #101010;
+}
+
+/* Figma content width 1280px (cards 320 se 1600 tak, 1920 frame me) */
+.psres-section .psres-inner {
+    width: 100%;
+    max-width: 1312px;            /* 1280 content + 2 × 16px side padding */
+    margin: 0 auto;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+/* ---------- Heading block ---------- */
+.psres-section .psres-head {
+    margin: 0 0 48px;
+    text-align: center;
+}
+
+.psres-section .psres-heading {
+    margin: 0 0 16px;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-size: 48px !important;
+    font-weight: 700;
+    line-height: 1.25 !important;
+}
+
+.psres-section .psres-accent {
+    color: #D81F28;
+}
+
+.psres-section .psres-sub {
+    margin: 0;
+    color: #E6E6E6;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px !important;
+    font-weight: 400;
+    line-height: 1.6 !important;
+}
+
+.psres-section .psres-title {
+    margin: 48px 0 0;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-size: 20px !important;
+    font-weight: 600;
+    line-height: 1.4 !important;
+}
+
+/* ---------- Stat cards (302 × 164 at 1920, 24px gap) ---------- */
+.psres-section .psres-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.psres-section .psres-card {
+    min-height: 164px;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #1E1E1E;
+    border: 1px solid #262626;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.psres-section .psres-num {
+    margin: 0;
+    color: #E53935;
+    font-family: 'Inter', sans-serif;
+    font-size: 40px !important;
+    font-weight: 700;
+    line-height: 1 !important;
+}
+
+.psres-section .psres-label {
+    margin: 16px 0 0;
+    max-width: 240px;             /* 4th card ka label design jaisa 2 line me */
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px !important;
+    font-weight: 600;
+    line-height: 21px !important;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1199px) {
+    .psres-section .psres-heading { font-size: 40px !important; }
+}
+
+@media (max-width: 991px) {
+    .psres-section .psres-heading { font-size: 34px !important; }
+    .psres-section .psres-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 767px) {
+    .psres-section .psres-head { margin-bottom: 32px; }
+    .psres-section .psres-heading { font-size: 28px !important; }
+    .psres-section .psres-sub { font-size: 16px !important; }
+    .psres-section .psres-title {
+        margin-top: 32px;
+        font-size: 18px !important;
+    }
+    .psres-section .psres-grid { gap: 16px; }
+    .psres-section .psres-card {
+        min-height: 140px;
+        padding: 24px 16px;
+    }
+    .psres-section .psres-num { font-size: 36px !important; }
+}
+
+@media (max-width: 575px) {
+    .psres-section .psres-grid { grid-template-columns: 1fr; }
+}
+
+/* =========================================================
+   social-media-marketing.php — "Why Invest in Social Media Ads?"
+   Saare rules .psinv-section ke andar scoped hain, kisi aur
+   page/section par asar nahi padega. !important sirf h2/h3/p ke
+   font-size aur line-height par hai (global sizes !important hain).
+   ========================================================= */
+.psinv-section {
+    background-color: #F7F7F7;
+}
+
+/* Figma content width 1280px (320 se 1600 tak, 1920 frame me) */
+.psinv-section .psinv-inner {
+    width: 100%;
+    max-width: 1312px;            /* 1280 content + 2 × 16px side padding */
+    margin: 0 auto;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+/* ---------- Heading + intro ---------- */
+.psinv-section .psinv-heading {
+    margin: 0 0 16px;
+    color: #101010;
+    font-family: 'Inter', sans-serif;
+    font-size: 48px !important;
+    font-weight: 700;
+    line-height: 1.25 !important;
+    text-align: left;
+}
+
+.psinv-section .psinv-accent {
+    color: #D81F28;
+}
+
+.psinv-section .psinv-intro,
+.psinv-section .psinv-outro {
+    margin: 0;
+    color: #666666;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px !important;
+    font-weight: 400;
+    line-height: 30px !important;
+}
+
+.psinv-section .psinv-outro {
+    margin-top: 48px;
+    text-align: center;
+}
+
+/* ---------- Benefits box ---------- */
+.psinv-section .psinv-box {
+    margin-top: 48px;
+    padding: 32px;
+    background-color: #FFFFFF;
+    border: 1px solid #E8E8E8;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.psinv-section .psinv-label {
+    margin: 0 0 20px;
+    color: #D81F28;
+    font-family: 'Inter', sans-serif;
+    font-size: 20px !important;
+    font-weight: 800;
+    line-height: 24px !important;
+    text-transform: uppercase;
+}
+
+/* 4 rows, column-wise flow: pehle left column ke 4, phir right ke 4 */
+.psinv-section .psinv-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(4, auto);
+    grid-auto-flow: column;
+    column-gap: 48px;
+    row-gap: 20px;
+}
+
+.psinv-section .psinv-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0;
+    color: #101010;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+}
+
+.psinv-section .psinv-icon {
+    flex-shrink: 0;
+    width: 24px;
+    display: inline-flex;
+    justify-content: center;
+    color: #D81F28;
+    font-size: 20px;
+    line-height: 1;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1199px) {
+    .psinv-section .psinv-heading { font-size: 40px !important; }
+}
+
+@media (max-width: 991px) {
+    .psinv-section .psinv-heading { font-size: 34px !important; }
+    .psinv-section .psinv-list { column-gap: 24px; }
+}
+
+@media (max-width: 767px) {
+    .psinv-section .psinv-heading { font-size: 28px !important; }
+    .psinv-section .psinv-intro,
+    .psinv-section .psinv-outro {
+        font-size: 16px !important;
+        line-height: 26px !important;
+    }
+    .psinv-section .psinv-box {
+        margin-top: 32px;
+        padding: 24px 20px;
+    }
+    .psinv-section .psinv-label {
+        font-size: 17px !important;
+        line-height: 22px !important;
+        margin-bottom: 16px;
+    }
+    .psinv-section .psinv-list {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        grid-auto-flow: row;
+        row-gap: 14px;
+    }
+    .psinv-section .psinv-item { gap: 12px; }
+    .psinv-section .psinv-outro { margin-top: 32px; }
+}
+
+/* =========================================================
+   social-media-marketing.php — "AI-Powered Social Media
+   Advertising Optimization". Saare rules .psai-section ke andar
+   scoped hain, kisi aur page/section par asar nahi padega.
+   !important sirf h2/h3/p ke font-size aur line-height par hai.
+   ========================================================= */
+.psai-section {
+    background-color: #FFFFFF;
+}
+
+/* Figma content width 1280px (320 se 1600 tak, 1920 frame me) */
+.psai-section .psai-inner {
+    width: 100%;
+    max-width: 1312px;            /* 1280 content + 2 × 16px side padding */
+    margin: 0 auto;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+/* ---------- Heading + intro ---------- */
+.psai-section .psai-heading {
+    margin: 0 0 16px;
+    color: #101010;
+    font-family: 'Inter', sans-serif;
+    font-size: 48px !important;
+    font-weight: 700;
+    line-height: 1.25 !important;
+    text-align: left;
+}
+
+.psai-section .psai-accent {
+    color: #D81F28;
+}
+
+.psai-section .psai-intro {
+    margin: 0;
+    color: #666666;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px !important;
+    font-weight: 400;
+    line-height: 26px !important;
+}
+
+/* ---------- "We Help" box ---------- */
+.psai-section .psai-box {
+    margin-top: 48px;
+    padding: 32px;
+    background-color: #F7F7F7;
+    border: 1px solid #E8E8E8;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.psai-section .psai-label {
+    margin: 0 0 20px;
+    color: #D81F28;
+    font-family: 'Inter', sans-serif;
+    font-size: 20px !important;
+    font-weight: 800;
+    line-height: 24px !important;
+    text-transform: uppercase;
+}
+
+/* 4 rows, column-wise flow: pehle left column ke 4, phir right ke 4 */
+.psai-section .psai-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(4, auto);
+    grid-auto-flow: column;
+    column-gap: 48px;
+    row-gap: 20px;
+}
+
+.psai-section .psai-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0;
+    color: #101010;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+}
+
+.psai-section .psai-icon {
+    flex-shrink: 0;
+    width: 24px;
+    display: inline-flex;
+    justify-content: center;
+    color: #D81F28;
+    font-size: 20px;
+    line-height: 1;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1199px) {
+    .psai-section .psai-heading { font-size: 40px !important; }
+}
+
+@media (max-width: 991px) {
+    .psai-section .psai-heading { font-size: 34px !important; }
+    .psai-section .psai-list { column-gap: 24px; }
+}
+
+@media (max-width: 767px) {
+    .psai-section .psai-heading { font-size: 28px !important; }
+    .psai-section .psai-box {
+        margin-top: 32px;
+        padding: 24px 20px;
+    }
+    .psai-section .psai-label {
+        font-size: 17px !important;
+        line-height: 22px !important;
+        margin-bottom: 16px;
+    }
+    .psai-section .psai-list {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        grid-auto-flow: row;
+        row-gap: 14px;
+    }
+    .psai-section .psai-item { gap: 12px; }
+}
+
+/* =========================================================
+   social-media-marketing.php — Step/Process card sections
+   ("Our Campaign Management Process" + "Our Proven Social Media
+   Advertising Framework"). Ek hi component, do variants:
+     .psstep-grey  → grey section, white cards
+     .psstep-white → white section, grey cards
+   Saare rules .psstep-section ke andar scoped hain, kisi aur
+   page/section par asar nahi padega. !important sirf h2/h3/p ke
+   font-size aur line-height par hai (global sizes !important hain).
+   ========================================================= */
+.psstep-section.psstep-grey  { background-color: #F7F7F7; }
+.psstep-section.psstep-white { background-color: #FFFFFF; }
+
+/* Figma content width 1280px (320 se 1600 tak, 1920 frame me) */
+.psstep-section .psstep-inner {
+    width: 100%;
+    max-width: 1312px;            /* 1280 content + 2 × 16px side padding */
+    margin: 0 auto;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+/* ---------- Heading ---------- */
+.psstep-section .psstep-heading {
+    margin: 0 0 48px;
+    color: #101010;
+    font-family: 'Inter', sans-serif;
+    font-size: 48px !important;
+    font-weight: 700;
+    line-height: 1.25 !important;
+    text-align: center;
+}
+
+.psstep-section .psstep-accent {
+    color: #D81F28;
+}
+
+/* ---------- Grid (24px gap) ---------- */
+.psstep-section .psstep-grid {
+    display: grid;
+    gap: 24px;
+}
+
+.psstep-section .psstep-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }  /* 302px cards */
+.psstep-section .psstep-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }  /* 410px cards */
+
+/* ---------- Card (372px tall at 1920) ---------- */
+.psstep-section .psstep-card {
+    min-height: 372px;
+    padding: 32px;
+    border: 1px solid #E8E8E8;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.psstep-section.psstep-grey .psstep-card  { background-color: #FFFFFF; }
+.psstep-section.psstep-white .psstep-card { background-color: #F7F7F7; }
+
+.psstep-section .psstep-tag {
+    margin: 0 0 16px;
+    color: #D81F28;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px !important;
+    font-weight: 700;
+    line-height: 16px !important;
+}
+
+.psstep-section .psstep-title {
+    margin: 0 0 16px;
+    max-width: 290px;             /* design jaisa "Launch High-Converting / Campaigns" 2 line me */
+    color: #101010;
+    font-family: 'Inter', sans-serif;
+    font-size: 20px !important;
+    font-weight: 700;
+    line-height: 27px !important;
+}
+
+/* ---------- Checklist ---------- */
+.psstep-section .psstep-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.psstep-section .psstep-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0;
+    color: #101010;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+}
+
+.psstep-section .psstep-icon {
+    flex-shrink: 0;
+    width: 20px;
+    display: inline-flex;
+    justify-content: center;
+    color: #D81F28;
+    font-size: 20px;
+    line-height: 1;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1199px) {
+    .psstep-section .psstep-heading { font-size: 40px !important; }
+    .psstep-section .psstep-card { padding: 28px 24px; }
+}
+
+@media (max-width: 991px) {
+    .psstep-section .psstep-heading { font-size: 34px !important; }
+    .psstep-section .psstep-cols-4,
+    .psstep-section .psstep-cols-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .psstep-section .psstep-card { min-height: 0; }
+}
+
+@media (max-width: 767px) {
+    .psstep-section .psstep-heading {
+        margin-bottom: 32px;
+        font-size: 28px !important;
+    }
+    .psstep-section .psstep-grid { gap: 16px; }
+    .psstep-section .psstep-card { padding: 24px 20px; }
+    .psstep-section .psstep-title {
+        max-width: none;
+        font-size: 19px !important;
+        line-height: 26px !important;
+    }
+    .psstep-section .psstep-item { gap: 12px; }
+}
+
+@media (max-width: 575px) {
+    .psstep-section .psstep-cols-4,
+    .psstep-section .psstep-cols-3 { grid-template-columns: 1fr; }
 }

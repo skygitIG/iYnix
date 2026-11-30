@@ -29,7 +29,7 @@
     <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/social-media-ads/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="container d-flex flex-column justify-content-center hero-banner-text m-0" style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Social Media Advertising That Turns <span class="text-crimson">Clicks Into Customers</span></h1>
+                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Social Media Advertising That <span class="text-crimson">Turns Clicks Into Customers</span></h1>
                 <p class="fw-medium text-light">Reach the right audience, generate qualified leads, and increase sales with high-performing social media ads built around your business goals.</p>
                 <p class="fw-medium text-light">As a results-driven social media marketing agency, we create, manage, and optimize paid campaigns across Facebook, Instagram, LinkedIn, TikTok, Pinterest, and more to maximize your return on ad spend.</p>
                 <div class="container d-flex gap-3 flex-wrap">
@@ -45,9 +45,9 @@
         <div class="new-container">
             <div class="ppc-stats-wrap">
                 <div class="row g-0 justify-content-center">
-                    <div class="col-lg-4 col-6"><div class="ppc-stat-item"><h2>500+</h2><p class="accent">PAID SOCIAL CAMPAIGNS MANAGED</p></div></div>
-                    <div class="col-lg-4 col-6"><div class="ppc-stat-item"><h2>Millions</h2><p class="accent">OF HIGH-INTENT USERS REACHED</p></div></div>
-                    <div class="col-lg-4 col-6"><div class="ppc-stat-item"><h2>ROI-Focused</h2><p class="accent">ADVERTISING STRATEGIES</p></div></div>
+                    <div class="col-lg-4 col-6"><div class="ppc-stat-item"><p><img src="assets/images/icons/Highlight.svg" alt=""> <span class="pl-text-36 fw-semibold text-crimson">500+</span></p><p class="p-xxsm">PAID SOCIAL CAMPAIGNS MANAGED</p></div></div>
+                    <div class="col-lg-4 col-6"><div class="ppc-stat-item"><p><img src="assets/images/icons/Audience-reach-icon.svg" alt=""><span class="pl-text-36 fw-semibold text-crimson"> Millions</span></p><p class="p-xxsm">OF HIGH-INTENT USERS REACHED</p></div></div>
+                    <div class="col-lg-4 col-6"><div class="ppc-stat-item"><p><img src="assets/images/icons/roi-target-icon.svg" alt=""> <span class="pl-text-36 fw-semibold text-crimson">ROI-Focused</span></p><p class="p-xxsm">ADVERTISING STRATEGIES</p></div></div>
                 </div>
             </div>
         </div>
@@ -61,7 +61,7 @@
             <div class="svc-head text-center">
                 <h2 class="svc-h2">Are Your Social Media Ads <span class="text-crimson">Wasting Your Budget?</span></h2>
                 <p class="svc-intro p-xsm">Running ads doesn’t guarantee results. Many businesses spend thousands on social media advertising but struggle to generate quality leads or profitable sales.</p>
-                <p class="svc-sub p-text-21">You may be facing challenges like:</p>
+                <p class="svc-intro p-xsm">You may be facing challenges like:</p>
             </div>
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>High cost per lead or sale</span></div></div>
@@ -70,8 +70,10 @@
                 <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Creative fatigue and falling results</span></div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>No clear tracking of ROI</span></div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Campaigns that stop working when scaled</span></div></div>
+                <div class="col-lg-6 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Campaigns that stop working when scaled</span></div></div>
+                <div class="col-lg-6 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Campaigns that stop working when scaled</span></div></div>
             </div>
-            <div class="svc-callout is-plain"><p class="p-16">If this sounds familiar, our social media ad agency can help you turn your advertising budget into measurable business growth.</p></div>
+            <div class="svc-callout "><p class="p-16">If this sounds familiar, our social media ad agency can help you turn your advertising budget into measurable business growth.</p></div>
         </div>
     </section>
 
@@ -81,65 +83,82 @@
             <div class="svc-head">
                 <h2 class="svc-h2">Social Media Advertising Services <span class="text-crimson">Built to Deliver Results</span></h2>
                 <p class="svc-intro p-xsm">Successful social network advertising requires more than boosting posts. It takes the right audience, compelling creatives, strategic messaging, continuous optimization, and data-driven decisions.</p>
-                <p class="svc-sub p-text-21">As a trusted social marketing agency, we build customized paid social campaigns designed to:</p>
+                <p class="svc-intro p-xsm">As a trusted social marketing agency, we build customized paid social campaigns designed to:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Increase brand awareness</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Generate qualified leads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Drive online sales</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Lower acquisition costs</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Improve ROAS</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Scale profitable campaigns</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/single-check.svg" alt=""></span><span class="px-3">Increase brand awareness</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/single-check.svg" alt=""></span><span class="px-3">Generate qualified leads</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/single-check.svg" alt=""></span><span class="px-3">Drive online sales</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/single-check.svg" alt=""></span><span class="px-3">Lower acquisition costs</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/single-check.svg" alt=""></span><span class="px-3">Improve ROAS</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/single-check.svg" alt=""></span><span class="px-3">Scale profitable campaigns</span></div></div>
             </div>
+            <p class="svc-intro p-xsm">Whether you're a startup, local business, ecommerce brand, or enterprise company, our social media advertising experts create campaigns that support your growth goals.</p>
             <img src="assets/images/services/social-media-ads/campaign.webp" class="svc-wide-img mt-5" alt="Paid social campaign planning">
-            <div class="svc-callout"><p class="p-16">Whether you’re a startup, local business, ecommerce brand, or enterprise company, our social media advertising experts create campaigns that support your growth goals.</p></div>
         </div>
     </section>
 
     <!-- Stats -->
-    <section class="ppc-stats-section">
-        <div class="new-container">
-            <div class="ppc-stats-wrap">
-                <div class="text-center pt-5"><h2 class="svc-h2">Our Paid Social <span class="text-crimson">Advertising Results</span></h2></div>
-                <div class="row g-0 justify-content-center">
-                    <div class="col-lg-3 col-6"><div class="ppc-stat-item"><h2>500+</h2><p class="accent">AD CAMPAIGNS MANAGED</p></div></div>
-                    <div class="col-lg-3 col-6"><div class="ppc-stat-item"><h2>250,000+</h2><p class="accent">QUALIFIED LEADS GENERATED</p></div></div>
-                    <div class="col-lg-3 col-6"><div class="ppc-stat-item"><h2>50M+</h2><p class="accent">SOCIAL MEDIA IMPRESSIONS</p></div></div>
-                    <div class="col-lg-3 col-6"><div class="ppc-stat-item"><h2>1M+</h2><p class="accent">REVENUE GENERATED THROUGH PAID SOCIAL</p></div></div>
-                </div>
+    <section class="psres-section section-gap">
+    <div class="psres-inner">
+        <div class="psres-head">
+            <h2 class="psres-heading">Our Paid Social <span class="psres-accent">Advertising Results</span></h2>
+            <p class="psres-sub">We measure success using business outcomes, not vanity metrics.</p>
+            <h3 class="psres-title">Campaign Performance</h3>
+        </div>
+
+        <div class="psres-grid">
+            <div class="psres-card">
+                <p class="psres-num">500+</p>
+                <p class="psres-label">Ad Campaigns Managed</p>
+            </div>
+            <div class="psres-card">
+                <p class="psres-num">250,000+</p>
+                <p class="psres-label">Qualified Leads Generated</p>
+            </div>
+            <div class="psres-card">
+                <p class="psres-num">50M+</p>
+                <p class="psres-label">Social Media Impressions</p>
+            </div>
+            <div class="psres-card">
+                <p class="psres-num">1M+</p>
+                <p class="psres-label">Revenue Generated Through Paid Social</p>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
     <!-- Why Invest in Social Media Ads? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Invest in <span class="text-crimson">Social Media Ads?</span></h2>
-                <p class="svc-intro p-xsm">Every day, billions of users spend time across social platforms. The right social ads put your business in front of people who are already interested in what you offer.</p>
-                <p class="svc-sub p-text-21">Benefits include:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Precise audience targeting</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Fast, measurable results</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Flexible budgets</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Retargeting interested visitors</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Lead forms inside the platform</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Visual, scroll-stopping formats</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Detailed performance data</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Easy testing and scaling</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">Partnering with an experienced social media ad agency makes every advertising dollar work harder for your business.</p></div>
+    <section class="psinv-section section-gap">
+    <div class="psinv-inner">
+        <h2 class="psinv-heading">Why Invest in <span class="psinv-accent">Social Media Ads?</span></h2>
+        <p class="psinv-intro">Every day, billions of users spend time across social platforms. The right social ads put your business in front of people who are already interested in what you offer.</p>
+
+        <div class="psinv-box">
+            <h3 class="psinv-label">Benefits Include:</h3>
+            <ul class="psinv-list">
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Discover high-intent content opportunities</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Identify trending topics</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Analyze competitor content strategies</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Predict content performance</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Improve content optimization</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Personalize audience messaging</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Enhance content distribution strategies</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Enhance content distribution strategies</li>
+            </ul>
         </div>
-    </section>
+
+        <p class="psinv-outro">Partnering with the best social media marketing agency ensures every advertising dollar works harder for your business.</p>
+    </div>
+</section>
 
     <!-- Why Businesses Choose Social Media Advertising? -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Why Businesses Choose <span class="text-crimson">Social Media Advertising?</span></h2>
                 <p class="svc-intro p-xsm">Paid social campaigns allow businesses to reach customers at every stage of the buying journey.</p>
-                <p class="svc-sub p-text-21">Our advertising strategies help you:</p>
+                <p class="svc-intro p-xsm">Our advertising strategies help you:</p>
             </div>
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Reach highly targeted audiences</span></div></div>
@@ -151,31 +170,34 @@
                 <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Improve marketing ROI</span></div></div>
                 <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Scale profitable campaigns</span></div></div>
             </div>
-            <div class="svc-callout"><p class="p-16">Instead of guessing what works, we use real performance data to make smarter advertising decisions.</p></div>
+            <div class="svc-callout is-plain"><p class="p-16">Instead of guessing what works, we use real performance data to make smarter advertising decisions.</p></div>
         </div>
     </section>
 
     <!-- AI-Powered Social Media Advertising Optimization -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">AI-Powered Social Media <span class="text-crimson">Advertising Optimization</span></h2>
-                <p class="svc-intro p-xsm">We combine the platforms’ machine learning with our own analysis to spend your budget where it performs best.</p>
-                <p class="svc-sub p-text-21">We use AI and automation to:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Find high-converting audiences</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Test creatives and copy faster</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Optimize bids and budgets</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Predict campaign performance</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Spot creative fatigue early</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Personalize ad messaging</span></div></div>
-            </div>
+    <section class="psai-section section-gap">
+    <div class="psai-inner">
+        <h2 class="psai-heading">AI-Powered <span class="psai-accent">Social Media Advertising</span> Optimization</h2>
+        <p class="psai-intro">Our HARO link building service works for businesses across many industries.</p>
+
+        <div class="psai-box">
+            <h3 class="psai-label">We Help:</h3>
+            <ul class="psai-list">
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>100% White Hat Link Building</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Manual Outreach &amp; Editorial Placements</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Relevant, High-Authority Backlinks</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Relevant, High-Authority Backlinks</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Natural Anchor Text Strategy</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Regular Backlink Quality Monitoring</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Google-Compliant SEO Practices</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Google-Compliant SEO Practices</li>
+            </ul>
         </div>
-    </section>
+    </div>
+</section>
 
     <!-- Our Social Media Advertising Services -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Our Social Media <span class="text-crimson">Advertising Services</span></h2>
@@ -235,62 +257,104 @@
     </section>
 
     <!-- Our Proven Social Media Advertising Framework -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our Proven Social Media <span class="text-crimson">Advertising Framework</span></h2>
+    <section class="psstep-section psstep-grey section-gap">
+    <div class="psstep-inner">
+        <h2 class="psstep-heading">Our <span class="psstep-accent">Campaign Management Process</span></h2>
+
+        <div class="psstep-grid psstep-cols-4">
+            <div class="psstep-card">
+                <p class="psstep-tag">Week 1</p>
+                <h3 class="psstep-title">Campaign Discovery</h3>
+                <ul class="psstep-list">
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Business Analysis</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Audience Research</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Competitor Review</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Goal Planning</li>
+                </ul>
             </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
-                    <div class="svc-card-title p-xsm">Step 1: Research Your Audience</div>
-                    <ul class="p-16"><li>Audience Research</li><li>Competitor Analysis</li><li>Buyer Personas</li><li>Platform Selection</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
-                    <div class="svc-card-title p-xsm">Step 2: Launch High-Converting Campaigns</div>
-                    <ul class="p-16"><li>Creative Development</li><li>Campaign Setup</li><li>Audience Targeting</li><li>Budget Allocation</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
-                    <div class="svc-card-title p-xsm">Step 3: Optimize for Maximum ROI</div>
-                    <ul class="p-16"><li>A/B Testing</li><li>Bid Optimization</li><li>Creative Refreshes</li><li>Conversion Tracking</li></ul>
-                </div></div>
+            <div class="psstep-card">
+                <p class="psstep-tag">Week 2</p>
+                <h3 class="psstep-title">Strategy &amp; Creative Development</h3>
+                <ul class="psstep-list">
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Ad Copywriting</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Creative Design</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Audience Segmentation</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Conversion Tracking Setup</li>
+                </ul>
+            </div>
+            <div class="psstep-card">
+                <p class="psstep-tag">Week 3</p>
+                <h3 class="psstep-title">Campaign Launch</h3>
+                <ul class="psstep-list">
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Ad Deployment</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Budget Monitoring</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Performance Tracking</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Initial Optimization</li>
+                </ul>
+            </div>
+            <div class="psstep-card">
+                <p class="psstep-tag">Ongoing</p>
+                <h3 class="psstep-title">Scale &amp; Improve</h3>
+                <ul class="psstep-list">
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Weekly Optimization</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>A/B Testing</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Audience Expansion</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>ROI Improvements</li>
+                </ul>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
     <!-- Our Campaign Management Process -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our Campaign <span class="text-crimson">Management Process</span></h2>
+    <section class="psstep-section psstep-grey section-gap">
+    <div class="psstep-inner">
+        <h2 class="psstep-heading">Our <span class="psstep-accent">Campaign Management Process</span></h2>
+
+        <div class="psstep-grid psstep-cols-4">
+            <div class="psstep-card">
+                <p class="psstep-tag">Week 1</p>
+                <h3 class="psstep-title">Campaign Discovery</h3>
+                <ul class="psstep-list">
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Business Analysis</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Audience Research</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Competitor Review</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Goal Planning</li>
+                </ul>
             </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Week 1</span><span class="svc-num">01</span></div>
-                    <div class="svc-card-title p-xsm">Campaign Discovery</div>
-                    <p class="p-16">We learn your business, audience, and goals.</p>
-                    <ul class="p-16"><li>Business Analysis</li><li>Audience Research</li><li>Competitor Review</li><li>Goal Planning</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Week 2</span><span class="svc-num">02</span></div>
-                    <div class="svc-card-title p-xsm">Strategy &amp; Creative Development</div>
-                    <p class="p-16">We plan the campaigns and create the ads.</p>
-                    <ul class="p-16"><li>Ad Copywriting</li><li>Creative Design</li><li>Audience Segmentation</li><li>Conversion Tracking Setup</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Week 3</span><span class="svc-num">03</span></div>
-                    <div class="svc-card-title p-xsm">Campaign Launch</div>
-                    <p class="p-16">We launch the campaigns and watch them closely.</p>
-                    <ul class="p-16"><li>Ad Deployment</li><li>Budget Monitoring</li><li>Performance Tracking</li><li>Initial Optimization</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Ongoing</span><span class="svc-num">04</span></div>
-                    <div class="svc-card-title p-xsm">Scale &amp; Improve</div>
-                    <p class="p-16">We keep optimizing and scale what works.</p>
-                    <ul class="p-16"><li>Weekly Optimization</li><li>A/B Testing</li><li>Audience Expansion</li><li>ROI Improvements</li></ul>
-                </div></div>
+            <div class="psstep-card">
+                <p class="psstep-tag">Week 2</p>
+                <h3 class="psstep-title">Strategy &amp; Creative Development</h3>
+                <ul class="psstep-list">
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Ad Copywriting</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Creative Design</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Audience Segmentation</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Conversion Tracking Setup</li>
+                </ul>
+            </div>
+            <div class="psstep-card">
+                <p class="psstep-tag">Week 3</p>
+                <h3 class="psstep-title">Campaign Launch</h3>
+                <ul class="psstep-list">
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Ad Deployment</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Budget Monitoring</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Performance Tracking</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Initial Optimization</li>
+                </ul>
+            </div>
+            <div class="psstep-card">
+                <p class="psstep-tag">Ongoing</p>
+                <h3 class="psstep-title">Scale &amp; Improve</h3>
+                <ul class="psstep-list">
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Weekly Optimization</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>A/B Testing</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>Audience Expansion</li>
+                    <li class="psstep-item"><i class="bi bi-check2 psstep-icon"></i>ROI Improvements</li>
+                </ul>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
     <!-- Advanced Advertising Tools We Use -->
     <section class="section-gap">
