@@ -29,7 +29,7 @@
     <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/email-newsletter-design/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="container d-flex flex-column justify-content-center hero-banner-text m-0" style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Email Newsletter Design Services for <span class="text-crimson">Better-Looking Campaigns</span></h1>
+                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold"><span class="text-crimson"> Email Newsletter Design Services </span> for Better-Looking Campaigns</h1>
                 <p class="fw-medium text-light">Your newsletter has one job. Get people to read, understand your message, and take the next step.</p>
                 <p class="fw-medium text-light">A crowded layout or poor mobile design makes this harder. We create email newsletter designs that keep your content organised, match your brand, and make important links easy to find.</p>
                 <div class="container d-flex gap-3 flex-wrap">
@@ -39,7 +39,7 @@
             </div>
         </div>
     </section>
-
+    
     <!-- Stats -->
     <section class="ppc-stats-section">
         <div class="new-container">
@@ -60,7 +60,7 @@
     <section class="section-gap">
         <div class="new-container">
             <div class="svc-head text-center">
-                <h2 class="svc-h2">Does Your Newsletter Need <span class="text-crimson">a New Design?</span></h2>
+                <h2 class="svc-h2">Does Your <span class="text-crimson"> Newsletter </span> Need a New Design?</h2>
                 <p class="svc-intro p-xsm">Look at your last few newsletters. Do they feel easy to read?</p>
                 <p class="svc-sub p-text-21">You might be dealing with:</p>
             </div>
@@ -71,10 +71,13 @@
                 <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Inconsistent branding between emails</span></div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Images that break or load slowly</span></div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Low click-through rates</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Designs that look different in each inbox</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>No reusable template for your team</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Inconsistent branding between emails</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Images that break or load slowly</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Low click-through rates</span></div></div>
+                <div class="col-md-12"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Designs that look different in each inbox</span></div></div>
+                
             </div>
-            <div class="svc-callout is-plain"><p class="p-16">If you’re facing these challenges, our email newsletter design team can help.</p></div>
+            <div class="svc-callout"><p class="p-16">If you’re facing these challenges, our email newsletter design team can help.</p></div>
         </div>
     </section>
 
@@ -82,7 +85,7 @@
     <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Our Email Newsletter <span class="text-crimson">Design Services</span></h2>
+                <h2 class="svc-h2">Our <span class="text-crimson"> Email Newsletter Design </span> Services</h2>
             </div>
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
@@ -133,27 +136,27 @@
     <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">What Makes Great <span class="text-crimson">Email Newsletter Designs?</span></h2>
+                <h2 class="svc-h2">What Makes <span class="text-crimson">Great Email Newsletter Designs?</span></h2>
                 <p class="svc-intro p-xsm">Good newsletter design is easy to understand. Readers should know what the email is about within a few seconds.</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card svc-grey">
                     <div class="svc-card-title p-xsm">Clear Layout</div>
                     <p class="p-16">We separate content into clear sections. Readers do not have to search through a large block of text.</p>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card svc-grey">
                     <div class="svc-card-title p-xsm">Easy-to-Read Content</div>
                     <p class="p-16">We use sensible text sizes, spacing, headings, and short content blocks.</p>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card svc-grey">
                     <div class="svc-card-title p-xsm">Strong Brand Consistency</div>
                     <p class="p-16">Your newsletter should feel like part of your business, not a separate marketing piece.</p>
                 </div></div>
-                <div class="col-md-6"><div class="svc-card is-white">
+                <div class="col-md-6"><div class="svc-card svc-grey">
                     <div class="svc-card-title p-xsm">Mobile-Friendly Design</div>
                     <p class="p-16">We design around smaller screens from the start. Content, images, buttons, and spacing need to work together on mobile.</p>
                 </div></div>
-                <div class="col-md-6"><div class="svc-card is-white">
+                <div class="col-md-6"><div class="svc-card svc-grey">
                     <div class="svc-card-title p-xsm">Clear Calls to Action</div>
                     <p class="p-16">Your CTA should tell readers what to do next.</p>
                     <ul class="p-16"><li>Shop Now</li><li>Read More</li><li>Book a Call</li><li>View Products</li><li>Get a Quote</li><li>Learn More</li></ul>
@@ -166,7 +169,7 @@
     <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Our Email Newsletter <span class="text-crimson">Design Process</span></h2>
+                <h2 class="svc-h2">Our Email Newsletter Design<span class="text-crimson"> Process</span></h2>
             </div>
             <div class="row g-4">
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">

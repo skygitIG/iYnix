@@ -29,7 +29,7 @@
     <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/seo-content-writing/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="container d-flex flex-column justify-content-center hero-banner-text m-0" style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Rank Higher, Get Read More &amp; Convert Better With <span class="text-crimson">Expert SEO Content Writing Services</span></h1>
+                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Rank Higher, Get Read More &amp; Convert Better With Expert<span class="text-crimson"> SEO Content Writing Services</span></h1>
                 <p class="fw-medium text-light">Your customers are searching for answers every day; the question is whether they find your content or your competitor’s. Our SEO content writing services help your business become the trusted answer they find first.</p>
                 <p class="fw-medium text-light">From SEO blogs and website copy to landing pages and long-form articles, we create content that ranks, engages, and converts.</p>
                 <div class="container d-flex gap-3 flex-wrap">
@@ -90,44 +90,85 @@
         </div>
     </section>
 
-    <!-- Stats -->
-    <section class="ppc-stats-section">
-        <div class="new-container">
-            <div class="ppc-stats-wrap">
-                <div class="text-center pt-5"><h2 class="svc-h2">Our SEO Content Writing <span class="text-crimson">Performance Metrics</span></h2></div>
-                <div class="row g-0 justify-content-center">
-                    <div class="col-lg-3 col-6"><div class="ppc-stat-item"><h2>95,000,000+</h2><p class="accent">ORGANIC VISITORS GENERATED</p></div></div>
-                    <div class="col-lg-3 col-6"><div class="ppc-stat-item"><h2>10,000+</h2><p class="accent">CONTENT PIECES PUBLISHED</p></div></div>
-                    <div class="col-lg-3 col-6"><div class="ppc-stat-item"><h2>500+</h2><p class="accent">SUCCESSFUL CAMPAIGNS MANAGED</p></div></div>
-                    <div class="col-lg-3 col-6"><div class="ppc-stat-item"><h2>1,000,000+</h2><p class="accent">LEADS GENERATED THROUGH CONTENT</p></div></div>
+  <!-- SEO Content Writing — Performance Metrics (dark band) -->
+<section class="dprperf-section section-gap font-inter">
+    <div class="dprperf-inner">
+
+        <div class="dprperf-head">
+            <h2 class="dprperf-heading">
+                Our <span class="dprperf-accent">SEO Content Writing</span> Performance Metrics
+            </h2>
+            <p class="dprperf-sub fw-medium">We focus on creating content that generates real business growth.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="dprperf-card px-3">
+                    <h3 class="text-crimson fw-bolder pl-text-36">95,000,000+</h3>
+                    <p class="dprperf-label mt-3 mb-0 p-xxsm">Organic Visitors Generated</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="dprperf-card px-3">
+                    <h3 class="text-crimson fw-bolder pl-text-36">10,000+</h3>
+                    <p class="dprperf-label mt-3 mb-0 p-xxsm">Content Pieces Published</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="dprperf-card px-3">
+                    <h3 class="text-crimson fw-bolder pl-text-36">500+</h3>
+                    <p class="dprperf-label mt-3 mb-0 p-xxsm">Successful Campaigns Managed</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="dprperf-card px-3">
+                    <h3 class="text-crimson fw-bolder pl-text-36">1,000,000+</h3>
+                    <p class="dprperf-label mt-3 mb-0 p-xxsm">Leads Generated Through Content</p>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Businesses Investing in SEO Content Writing Grow Faster -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Businesses Investing in SEO Content Writing <span class="text-crimson">Grow Faster</span></h2>
-                <p class="svc-intro p-xsm">Consistent, search-focused content keeps working long after it is published.</p>
-                <p class="svc-sub p-text-21">According to industry studies:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Companies that blog consistently generate significantly more leads than those that do not</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Content marketing costs less than traditional marketing while generating more leads</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Businesses with a documented content strategy are more likely to achieve their marketing goals</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Most buyers prefer learning about a company through helpful content rather than ads</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">The right SEO content partner helps turn these opportunities into measurable growth.</p></div>
-        </div>
-    </section>
+    <!-- SEO Content Writing — Grow Faster -->
+<section class="psinv-section section-gap font-inter">
+    <div class="psinv-inner">
+
+        <h2 class="psinv-heading">
+            Businesses Investing in <span class="psinv-accent">SEO Content Writing Grow Faster</span>
+        </h2>
+        <p class="haro-sub fw-semibold mt-0 mb-0">According to industry studies:</p>
+
+        <ul class="list-unstyled d-flex flex-column gap-4 mt-5 mb-0">
+            <li class="psinv-item">
+                <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
+                <span>Companies that publish blogs consistently <span class="text-crimson">generate 67% more leads</span> than businesses that do not.</span>
+            </li>
+            <li class="psinv-item">
+                <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
+                <span>Content marketing costs approximately <span class="text-crimson">62% less than traditional marketing</span> while generating significantly more leads.</span>
+            </li>
+            <li class="psinv-item">
+                <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
+                <span>Businesses with a documented content strategy are more likely to achieve their marketing goals</span>
+            </li>
+            <li class="psinv-item">
+                <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
+                <span>Nearly <span class="text-crimson">70% of buyers</span> prefer learning about a company through helpful content rather than traditional advertisements.</span>
+            </li>
+        </ul>
+
+        <p class="psinv-label fw-bold mt-5 mb-0">
+            The right content marketing company helps transform these opportunities into measurable growth.
+        </p>
+    </div>
+</section>
 
     <!-- Comprehensive SEO Content Writing Solutions -->
     <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Comprehensive SEO Content <span class="text-crimson">Writing Solutions</span></h2>
+                <h2 class="svc-h2">Comprehensive  <span class="text-crimson">SEO Content Writing Solutions</span></h2>
             </div>
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
@@ -162,93 +203,136 @@
         </div>
     </section>
 
-    <!-- SEO Content Is the Engine Behind Sustainable Growth -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">SEO Content Is the Engine Behind <span class="text-crimson">Sustainable Growth</span></h2>
-                <p class="svc-intro p-xsm">Paid ads stop when the budget stops. Good SEO content keeps bringing in visitors, leads, and customers month after month.</p>
-                <p class="svc-sub p-text-21">Well-planned SEO content helps you:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Build organic traffic that compounds over time</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Lower your cost per lead</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Earn backlinks naturally</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Get cited in AI search answers</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Build trust before the first sales call</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Support every stage of the buyer journey</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">Every article, page, and guide becomes a long-term asset for your business.</p></div>
-        </div>
-    </section>
+   <!-- SEO Content Is the Engine Behind Sustainable Growth -->
+<section class="psinv-section section-gap font-inter">
+    <div class="psinv-inner">
 
-    <!-- Smarter SEO Content Strategies Backed by Data and AI -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Smarter SEO Content Strategies <span class="text-crimson">Backed by Data and AI</span></h2>
-                <p class="svc-intro p-xsm">Modern SEO content writing requires more than good writing; it requires data. Our team uses advanced AI tools and analytics platforms to sharpen content performance and efficiency.</p>
-                <p class="svc-sub p-text-21">We use AI to:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Discover high-intent content opportunities</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Identify trending topics</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Analyze competitor content strategies</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Predict content performance</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Improve content optimization</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Personalize audience messaging</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Enhance content distribution strategies</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">The result is SEO content that performs better and delivers stronger ROI.</p></div>
+        <h2 class="fw-bold text-crimson">
+            SEO Content <span class="psinv-accent text-black">Is the Engine Behind Sustainable Growth</span>
+        </h2>
+        <p class="haro-sub fw-semibold mt-0 mb-0">According to industry studies:</p>
+
+        <ul class="list-unstyled d-flex flex-column gap-4 mt-5 mb-0">
+            <li class="psinv-item">
+                <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
+                <span>Companies that publish blogs consistently <span class="text-crimson">generate 67% more leads</span> than businesses that do not.</span>
+            </li>
+            <li class="psinv-item">
+                <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
+                <span>Content marketing costs approximately <span class="text-crimson">62% less than traditional marketing</span> while generating significantly more leads.</span>
+            </li>
+            <li class="psinv-item">
+                <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
+                <span>Businesses with a documented content strategy are more likely to achieve their marketing goals</span>
+            </li>
+            <li class="psinv-item">
+                <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
+                <span>Nearly <span class="text-crimson">70% of buyers</span> prefer learning about a company through helpful content rather than traditional advertisements.</span>
+            </li>
+             <li class="psinv-item">
+                <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
+                <span>Companies that publish blogs consistently <span class="text-crimson">generate 67% more leads</span> than businesses that do not.</span>
+            </li>
+            <li class="psinv-item">
+                <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
+                <span>Content marketing costs approximately <span class="text-crimson">62% less than traditional marketing</span> while generating significantly more leads.</span>
+            </li>
+            <li class="psinv-item">
+                <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
+                <span>Businesses with a documented content strategy are more likely to achieve their marketing goals</span>
+            </li>
+            <li class="psinv-item">
+                <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
+                <span>Nearly <span class="text-crimson">70% of buyers</span> prefer learning about a company through helpful content rather than traditional advertisements.</span>
+            </li>
+        </ul>
+
+        <p class="psinv-label fw-bold mt-5 mb-0">
+            The right content marketing company helps transform these opportunities into measurable growth.
+        </p>
+    </div>
+</section>
+
+    <!-- SEO Content Writing — Smarter Strategies Backed by Data and AI -->
+<section class="psai-section section-gap font-inter">
+    <div class="psai-inner">
+
+        <h2 class="psai-heading">
+            Smarter <span class="psai-accent">SEO Content Strategies</span> Backed by Data and AI
+        </h2>
+        <p class="psai-intro mb-3">Modern SEO content writing requires more than good writing; it requires data.</p>
+        <p class="psai-intro">Our team uses advanced AI tools and analytics platforms to sharpen content performance and efficiency.</p>
+
+        <div class="psai-box">
+            <h3 class="psai-label">We Use AI To:</h3>
+            <ul class="psai-list">
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Discover high-intent content opportunities</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Identify trending topics</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Analyze competitor content strategies</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Predict content performance</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Improve content optimization</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Personalize audience messaging</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Enhance content distribution strategies</li>
+            </ul>
         </div>
-    </section>
+
+        <p class="haro-intro fw-semibold mt-5 mb-0">The result is SEO content that performs better and delivers stronger ROI.</p>
+    </div>
+</section>
 
     <!-- Content That Supports Every Stage of the Buyer Journey -->
     <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Content That Supports Every Stage of the <span class="text-crimson">Buyer Journey</span></h2>
+                <h2 class="svc-h2">Content That <span class="text-crimson"> Supports Every Stage </span> of the Buyer Journey</h2>
             </div>
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6"><div class="svc-card">
+                    <p><img src="assets/images/icons/checkicon.svg" alt=""></p>
                     <div class="svc-card-title p-xsm">Awareness Stage</div>
                     <ul class="p-16"><li>Blog articles</li><li>Educational guides</li><li>Social media content</li><li>Industry research</li></ul>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card">
+                    <p><img src="assets/images/icons/checkicon.svg" alt=""></p>
                     <div class="svc-card-title p-xsm">Consideration Stage</div>
                     <ul class="p-16"><li>Case studies</li><li>Comparison pages</li><li>White papers</li><li>Email campaigns</li></ul>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card">
+                    <p><img src="assets/images/icons/checkicon.svg" alt=""></p>
                     <div class="svc-card-title p-xsm">Decision Stage</div>
                     <ul class="p-16"><li>Landing pages</li><li>Sales content</li><li>Product pages</li><li>Customer success stories</li></ul>
                 </div></div>
             </div>
-            <div class="svc-callout"><p class="p-16">This approach makes sure every piece of content contributes to revenue growth.</p></div>
+            <div class="svc-callout is-plain"><p class="p-16">This approach makes sure every piece of content contributes to revenue growth.</p></div>
         </div>
     </section>
 
     <!-- How Our SEO Content Writing Services Generate More Revenue? -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap dprperf-section">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">How Our SEO Content Writing Services <span class="text-crimson">Generate More Revenue?</span></h2>
+                <h2 class="text-white fw-bold ">How Our <span class="text-crimson"> SEO Content Writing </span> Services Generate More Revenue?</h2>
             </div>
             <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
-                    <div class="svc-card-title p-xsm">Attract Qualified Traffic</div>
-                    <ul class="p-16"><li>SEO-focused content creation</li><li>Keyword research</li><li>Search intent optimization</li><li>Content promotion</li></ul>
+                <div class="col-lg-3 col-md-6"><div class="svc-card gmr">
+                    <p><img src="assets/images/icons/phase-icon.svg" alt=""></p>
+                    <div class="svc-card-title p-xsm text-white">Attract Qualified Traffic</div>
+                    <ul class="p-16 text-white"><li>SEO-focused content creation</li><li>Keyword research</li><li>Search intent optimization</li><li>Content promotion</li></ul>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
-                    <div class="svc-card-title p-xsm">Build Trust and Authority</div>
-                    <ul class="p-16"><li>Expert-level content</li><li>Thought leadership</li><li>Consistent brand messaging</li><li>Educational resources</li></ul>
+                <div class="col-lg-3 col-md-6"><div class="svc-card gmr">
+                    <p><img src="assets/images/icons/phase-icon1.svg" alt=""></p>
+                    <div class="svc-card-title p-xsm text-white">Build Trust and Authority</div>
+                    <ul class="p-16 text-white"><li>Expert-level content</li><li>Thought leadership</li><li>Consistent brand messaging</li><li>Educational resources</li></ul>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
-                    <div class="svc-card-title p-xsm">Convert Visitors Into Leads</div>
-                    <ul class="p-16"><li>Strategic calls-to-action</li><li>Lead magnets</li><li>Landing page optimization</li><li>Email capture</li></ul>
+                <div class="col-lg-3 col-md-6"><div class="svc-card gmr">
+                    <p><img src="assets/images/icons/phase-icon2.svg" alt=""></p>
+                    <div class="svc-card-title p-xsm text-white">Convert Visitors Into Leads</div>
+                    <ul class="p-16 text-white"><li>Strategic calls-to-action</li><li>Lead magnets</li><li>Landing page optimization</li><li>Email capture</li></ul>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
-                    <div class="svc-card-title p-xsm">Nurture Prospects Into Customers</div>
-                    <ul class="p-16"><li>Email sequences</li><li>Retargeting content</li><li>Case studies</li><li>Sales enablement content</li></ul>
+                <div class="col-lg-3 col-md-6"><div class="svc-card gmr">
+                    <p><img src="assets/images/icons/phase-icon3.svg" alt=""></p>
+                    <div class="svc-card-title p-xsm text-white">Nurture Prospects Into Customers</div>
+                    <ul class="p-16 text-white"><li>Email sequences</li><li>Retargeting content</li><li>Case studies</li><li>Sales enablement content</li></ul>
                 </div></div>
             </div>
         </div>
@@ -258,7 +342,7 @@
     <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Our SEO Content <span class="text-crimson">Writing Process</span></h2>
+                <h2 class="svc-h2">Our <span class="text-crimson">SEO Content Writing </span> Process</h2>
             </div>
             <div class="row g-4">
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
@@ -290,7 +374,7 @@
     </section>
 
     <!-- Why Choose Iynix Digital For SEO Content Writing? -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-why">
                 <div class="svc-why-img"><img src="assets/images/services/seo-content-writing/why.webp" alt="SEO content writer at work"></div>
@@ -306,7 +390,7 @@
     <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Tools Powering Our <span class="text-crimson">SEO Content Writing Services</span></h2>
+                <h2 class="svc-h2"><span class="text-crimson">Tools Powering </span> Our SEO Content Writing Services</h2>
                 <p class="svc-intro p-xsm">We use industry-leading tools to research, write, and optimize high-performing content.</p>
             </div>
             <div class="row g-4">
