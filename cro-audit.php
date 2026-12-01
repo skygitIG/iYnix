@@ -33,7 +33,7 @@
 
             <div class="container d-flex flex-column justify-content-center hero-banner-text m-0"
                 style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Increase More Leads and Sales With a Professional <span class="text-crimson">Conversion Rate Optimization Audit</span>
+                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Increase More Leads and Sales With a <span class="text-crimson">Professional Conversion Rate Optimization Audit</span>
                 </h1>
                 <p class="fw-medium text-light">Stop losing potential customers due to hidden website issues. Our conversion rate optimization audit identifies what's preventing visitors from taking action and provides a clear roadmap to improve conversions, user experience, and revenue.
                 </p>
@@ -175,8 +175,8 @@
         <div class="new-container">
             <div class="ss-a-heading">
                 <h2 class="fw-semibold">
-                    Conversion Rate Optimization Audit That Finds
-                    <span class="text-crimson">What's Costing You Sales</span>
+                    <span class="text-crimson">Conversion Rate Optimization Audit</span> That Finds
+                    What's Costing You Sales
                 </h2>
             </div>
 
@@ -209,7 +209,7 @@
             <div class="row g-3">
                 <div class="ss-a-heading text-center">
                 <h2 class="fw-semibold ppc-matter">
-                   Our <span class="text-crimson">CRO Audit Performance</span>
+                   Our CRO <span class="text-crimson">Audit Performance</span>
                 </h2>
                 <p class="fw-medium mt-4 ppc-result p-xsm">We focus on measurable improvements that help businesses grow online.
                 </p>
@@ -241,11 +241,11 @@
 
 
     <!-- Everything included in our CRO audit section start  -->
-    <section class="section-gap ppc-complete-wrap">
+    <section class="section-gap ppc-complete-wrap fx-white">
         <div class="new-container">
             <div class="row g-3">
                 <div class="col-lg-12 col-md-12">
-                    <h2 class="fw-bold text-crimson">Everything Included in Our <span class="text-black">Conversion Rate Audit</span></h2>
+                    <h2 class="fw-bold">Everything Included in <span class="text-crimson">Our Conversion Rate Audit</span></h2>
                 </div>
 
                 <div class="row g-4 mt-5">
@@ -393,7 +393,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-crimson">Data-Driven CRO Audits Powered by <span class="text-black">AI &amp; User Insights</span></h2>
+                <h2 class="fw-bold">Data-Driven CRO Audits Powered by <span class="text-crimson">AI &amp; User Insights</span></h2>
                 <p class="pt-2 fw-normal p-16">Successful conversion optimization requires understanding both your website and your visitors. We combine expert analysis with AI powered insights to uncover hidden conversion opportunities.</p>
                 <p class="pt-4 fw-bold p-16"><i>Our audit process includes:</i></p>
             </div>
@@ -428,11 +428,11 @@
 
 
     <!-- How does Iynix improve your website conversions section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">How Does Iynix Digital Improve Your <span class="text-crimson">Website Conversions?</span></h2>
+                <h2 class="fw-bold text-black">How Does Iynix Digital Improve Y<span class="text-crimson">our Website Conversions?</span></h2>
                 <p class="pt-2 fw-normal p-xsm">Our conversion rate audit follows three important stages.</p>
             </div>
             </div>
@@ -487,7 +487,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">Our Step-by-Step <span class="text-crimson">Conversion Rate Optimization Audit Framework</span></h2>
+                <h2 class="fw-bold text-black">Our Step-by-Step <span class="text-crimson">Conversion Rate Optimization Audit</span> Framework</h2>
             </div>
             </div>
 
@@ -582,7 +582,7 @@
                 </div>
                 <div class="why-choose-us">
                     <h2 class="mb-3 fw-semibold text-black">
-                        Why Choose Iynix Digital for Your <span class="text-crimson">
+                        Why Choose Iynix Digital for <span class="text-crimson">Your 
                             Conversion Rate Audit?</span></h2>
                     <ul class="ss-b-list p-16 mb-4">
                         <li>Experienced CRO specialists</li>
@@ -607,7 +607,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-crimson">Advanced Tools Powering Our <span class="text-black">Conversion Rate Optimization Audit</span></h2>
+                <h2 class="fw-bold"><span class="text-crimson">Advanced Tools Powering</span> Our Conversion Rate Optimization Audit</h2>
                 <p class="pt-2 fw-normal p-xsm">To perform a comprehensive conversion rate audit, we use industry leading analytics, testing, and user behavior tools that help uncover hidden opportunities for improving website conversions.</p>
             </div>
             </div>
@@ -678,10 +678,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Conversion Rate Optimization Audit?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Conversion Rate Optimization Audit?';
     $testimonials_subheading = 'Businesses trust our conversion optimization audit services because we identify real issues that impact revenue.';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 
@@ -694,8 +695,8 @@
                     <img src="assets/images/shared/cta/Frame.svg" alt="">
                 </div>
                 <h2 class="ss-cta-heading mb-3">
-                    Ready to Turn More Website <br>
-                    <span class="text-crimson">Visitors Into Customers?</span>
+                    Ready to Turn More <span class="text-crimson">Website <br>
+                    Visitors Into Customers?</span>
                 </h2>
                 <p class="ss-cta-subheading mb-2">Your website already has the potential to generate more leads and sales.</p>
                 <p class="ss-cta-text mx-auto">Let our conversion rate optimization audit uncover the opportunities that will help your business grow faster.

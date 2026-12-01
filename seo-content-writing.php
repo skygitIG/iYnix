@@ -210,45 +210,38 @@
         <h2 class="fw-bold text-crimson">
             SEO Content <span class="psinv-accent text-black">Is the Engine Behind Sustainable Growth</span>
         </h2>
-        <p class="haro-sub fw-semibold mt-0 mb-0">According to industry studies:</p>
+        <p class="haro-sub mt-3 mb-0">Paid ads stop when the budget stops. Good SEO content keeps bringing in visitors, leads, and customers month after month.</p>
+        <p class="haro-sub fw-semibold mt-3 mb-0">Well-planned SEO content helps you:</p>
 
         <ul class="list-unstyled d-flex flex-column gap-4 mt-5 mb-0">
             <li class="psinv-item">
                 <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
-                <span>Companies that publish blogs consistently <span class="text-crimson">generate 67% more leads</span> than businesses that do not.</span>
+                <span>Build organic traffic that compounds over time</span>
             </li>
             <li class="psinv-item">
                 <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
-                <span>Content marketing costs approximately <span class="text-crimson">62% less than traditional marketing</span> while generating significantly more leads.</span>
+                <span>Lower your cost per lead</span>
             </li>
             <li class="psinv-item">
                 <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
-                <span>Businesses with a documented content strategy are more likely to achieve their marketing goals</span>
+                <span>Earn backlinks naturally</span>
             </li>
             <li class="psinv-item">
                 <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
-                <span>Nearly <span class="text-crimson">70% of buyers</span> prefer learning about a company through helpful content rather than traditional advertisements.</span>
-            </li>
-             <li class="psinv-item">
-                <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
-                <span>Companies that publish blogs consistently <span class="text-crimson">generate 67% more leads</span> than businesses that do not.</span>
+                <span>Get cited in AI search answers</span>
             </li>
             <li class="psinv-item">
                 <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
-                <span>Content marketing costs approximately <span class="text-crimson">62% less than traditional marketing</span> while generating significantly more leads.</span>
+                <span>Build trust before the first sales call</span>
             </li>
             <li class="psinv-item">
                 <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
-                <span>Businesses with a documented content strategy are more likely to achieve their marketing goals</span>
-            </li>
-            <li class="psinv-item">
-                <span class="haro-icon rounded-circle"><i class="bi bi-check-lg text-crimson fs-5"></i></span>
-                <span>Nearly <span class="text-crimson">70% of buyers</span> prefer learning about a company through helpful content rather than traditional advertisements.</span>
+                <span>Support every stage of the buyer journey</span>
             </li>
         </ul>
 
         <p class="psinv-label fw-bold mt-5 mb-0">
-            The right content marketing company helps transform these opportunities into measurable growth.
+            Every article, page, and guide becomes a long-term asset for your business.
         </p>
     </div>
 </section>
@@ -408,10 +401,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our SEO Content Writing Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our SEO Content Writing Services?';
     $testimonials_subheading = 'Businesses trust us to create content that ranks and brings in customers. See what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
     <!-- CTA SECTION -->
@@ -419,7 +413,7 @@
         <div class="container">
             <div class="ss-cta-box text-center">
                 <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Ready to Rank Higher With Expert <span class="text-crimson">SEO Content Writing Services?</span></h2>
+                <h2 class="ss-cta-heading mb-3">Ready to Rank Higher With <span class="text-crimson">Expert SEO Content Writing Services?</span></h2>
                 <p class="ss-cta-text mx-auto mb-2">Your customers are already searching for answers online. The question is whether they find your business or your competitor’s.</p>
                 <p class="ss-cta-text mx-auto">Partner with a results-driven SEO content writing agency that creates content designed to rank, engage, and convert.</p>
                 <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">

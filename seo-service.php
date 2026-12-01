@@ -276,8 +276,8 @@
 
                 <div class="container">
                     <h2 class="fw-semibold mb-3">
-                        Why Does Your Business Need <br>
-                        <span class="text-crimson">SEO To Grow?</span>
+                        Why Does Your Business <span class="text-crimson">Need <br>
+                        SEO To Grow?</span>
                     </h2>
                     <p class="text-black mb-4">
                         Consumers rely on search engines to discover, research, and choose who they buy from.
@@ -319,7 +319,7 @@
             <!-- Heading -->
             <h2 class="hs-j-smart-title mb-3 fw-semibold text-light" style="max-width:900px;margin:0 auto;">
                 Get A Smarter,
-                <span class="text-crimson">AI-Enhanced Approach to SEO</span>
+                AI-Enhanced <span class="text-crimson">Approach to SEO</span>
             </h2>
             <p class="text-light" style="max-width: 1425px; margin: 0 auto;">
                 Modern SEO requires smarter strategies and faster decision-making. We combine AI-driven research
@@ -756,7 +756,7 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our SEO Services?';
+    $testimonials_heading = 'What Clients Say About Our <span class="text-crimson">SEO Services?</span>';
     include 'assets/include/testimonials.php';
     unset($testimonials_heading);
     ?>

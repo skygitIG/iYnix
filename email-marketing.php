@@ -33,7 +33,7 @@
 
             <div class="container d-flex flex-column justify-content-center hero-banner-text m-0"
                 style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Drive More Leads, Sales &amp; Customer Retention With Expert <span class="text-crimson">Email Marketing Services</span>
+                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Drive More Leads, Sales &amp; Customer Retention With <span class="text-crimson">Expert Email Marketing Services</span>
                 </h1>
                 <p class="fw-medium text-light">Email remains one of the highest-performing digital marketing channels available today. Our email marketing services help businesses attract qualified leads, nurture prospects, retain customers, and increase revenue through strategic campaigns and marketing automation.
                 </p>
@@ -101,7 +101,7 @@
         <div class="new-container">
             <div class="ss-a-heading ppc-main-heading text-center">
                 <h2 class="fw-semibold">
-                    Is Your <span class="text-crimson">Email Marketing Underperforming?</span>
+                    Is Your <span class="text-crimson">Email Marketing</span> Underperforming?
                 </h2>
                 <div class="text-center">
                 <p class="fw-medium mt-4 p-xsm text-center ppc-struggling-size">Many businesses send emails regularly but struggle to generate meaningful engagement, conversions, and revenue.
@@ -250,7 +250,7 @@
             <div class="row g-3">
                 <div class="ss-a-heading text-center">
                 <h2 class="fw-semibold ppc-matter">
-                   Our Email <span class="text-crimson">Marketing Performance Metrics</span>
+                   Our <span class="text-crimson">Email Marketing</span> Performance Metrics
                 </h2>
             </div>
             </div>
@@ -298,11 +298,11 @@
 
 
     <!-- Why businesses should invest in email marketing section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-black">Why Businesses Should Invest in <span class="text-crimson">Email Marketing?</span></h2>
+                <h2 class="fw-bold text-black">Why Businesses Should Invest in Email Marketing?</h2>
                 <p class="pt-2 fw-normal p-16">Email marketing generates an average ROI of $36 for every $1 spent. More than 4.5 billion people use email globally. Email marketing consistently delivers one of the highest returns among all digital marketing channels.</p>
             </div>
             </div>
@@ -465,7 +465,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-black">Benefits of Professional <span class="text-crimson">Email Marketing Services</span></h2>
+                <h2 class="fw-bold text-black">Benefits of Professional <span class="text-crimson">Email Marketing</span> Services</h2>
             </div>
             </div>
 
@@ -497,11 +497,11 @@
 
 
     <!-- Best email sending service section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-black">What Is the <span class="text-crimson">Best Email Sending Service?</span></h2>
+                <h2 class="fw-bold text-black">What Is the <span class="text-crimson">Best Email Sending</span> Service?</h2>
                 <p class="pt-2 fw-normal p-16">The best email sending service depends on your business goals, audience size, and technical requirements.</p>
                 <p class="pt-4 fw-bold p-16"><i>Factors We Evaluate:</i></p>
             </div>
@@ -542,7 +542,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-crimson">Email Marketing Best Practices <span class="text-black">We Follow!</span></h2>
+                <h2 class="fw-bold">Email Marketing <span class="text-crimson">Best Practices</span> We Follow!</h2>
                 <p class="pt-2 fw-normal p-16">Successful campaigns require more than simply sending emails. That is why we focus on:</p>
             </div>
             </div>
@@ -588,11 +588,11 @@
 
 
     <!-- Customer journey section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-dark">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">Email Marketing Supports Every Stage of the <span class="text-crimson">Customer Journey</span></h2>
+                <h2 class="fw-bold text-white"><span class="text-crimson">Email Marketing Supports</span> Every Stage of the Customer Journey</h2>
             </div>
             </div>
 
@@ -659,7 +659,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">How Our <span class="text-crimson">Email Marketing Services Generate Revenue?</span></h2>
+                <h2 class="fw-bold text-black">How Our Email Marketing Services <span class="text-crimson">Generate Revenue?</span></h2>
             </div>
             </div>
 
@@ -742,6 +742,35 @@
     </section>
     <!-- How email marketing generates revenue section end  -->
 
+
+    <!-- Why choose Us SECTION -->
+    <section class="section-gap">
+        <div class="container">
+            <div
+                class="container d-flex align-items-center gap-0 align-items-stretch flex-sm-column-reverse flex-column-reverse flex-lg-row">
+
+                <div class="why-choose-us-img p-0">
+                    <img src="assets/images/shared/photos/Still-Confused.png" class="img-fluid" alt="">
+                </div>
+                <div class="why-choose-us">
+                    <h2 class="mb-3 fw-semibold text-black">
+                        Why Choose Iynix Digital To Get <span class="text-crimson">Email Marketing Services?</span></h2>
+                    <ul class="ss-b-list p-16 mb-4">
+                        <li>Experienced email marketing specialists</li>
+                        <li>Revenue-focused campaign strategies</li>
+                        <li>Advanced automation expertise</li>
+                        <li>Data-driven decision making</li>
+                        <li>Full-service campaign management</li>
+                        <li>Platform-certified professionals</li>
+                        <li>Transparent reporting</li>
+                        <li>Industry-specific experience</li>
+                        <li>Dedicated account managers</li>
+                        <li>Ongoing optimization and support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- Tools section start  -->
     <section class="section-gap">
@@ -834,10 +863,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Email Marketing Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Email Marketing Services?';
     $testimonials_subheading = 'Businesses trust our email marketing agency because we focus on measurable business growth rather than vanity metrics. Let you see what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 

@@ -405,7 +405,7 @@
 
     <!-- Testimonials SECTION -->
     <?php
-    $testimonials_heading = 'What Our Clients Say?';
+    $testimonials_heading = 'What Our <span class="text-crimson">Clients Say?</span>';
     include 'assets/include/testimonials.php';
     unset($testimonials_heading);
     ?>
@@ -1486,7 +1486,7 @@
                         Ready To Talk About Your <span class="text-crimson">Business Goals?</span></h2>
                     <p class="hs-t-p p-sm my-4">If you're looking for better leads, stronger sales, or clearer
                         direction, we'd love to hear about your business and see how we can help.</p>
-                    <a href="https://iynixdigital.com/contact-us.php"><button
+                    <a href="contact-us.php"><button
                             class="btn btn-secondary mt-5 mt-md-4">Connect With
                             Us</button></a>
                 </div>

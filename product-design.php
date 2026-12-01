@@ -28,13 +28,13 @@
     <!-- Hero Section -->
     <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/product-design/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
-            <div class="container d-flex flex-column justify-content-center hero-banner-text m-0" style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Product Design Services That Turn Ideas Into <span class="text-crimson">Products Ready for the Market</span></h1>
+            <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
+                <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Product Design Services</span> That Turn Ideas Into Products Ready for the Market</h1>
                 <p class="fw-medium text-light">A good product starts with a clear idea. The right design turns the idea into something people understand, use, and want.</p>
                 <p class="fw-medium text-light">Our product design services help you move from an early idea to a clear product design. We work on physical products, digital products, and packaging, with support across research, concepts, design, prototyping, testing, and refinement.</p>
-                <div class="container d-flex gap-3 flex-wrap">
-                    <button class="btn btn-secondary mt-5" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Product Design Consultation</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent mt-5" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Product Designer</button></a>
+                <div class="d-flex gap-3 flex-wrap mt-5">
+                    <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Product Design Consultation</button>
+                    <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Product Designer</button>
                 </div>
             </div>
         </div>
@@ -46,23 +46,23 @@
     <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Product Design Services for New Ideas <span class="text-crimson">and Existing Products</span></h2>
+                <h2 class="svc-h2"><span class="text-crimson">Product Design Services</span> for New Ideas and Existing Products</h2>
                 <p class="svc-intro p-xsm">You may have a product idea, an early sketch, or an existing product that needs improvement. Our team helps you decide what to do next.</p>
                 <p class="svc-intro p-xsm">We look at your product, users, market, and business goals before starting the design work.</p>
                 <p class="svc-sub p-text-21">Our product design services include:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Product research</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Design strategy</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Industrial design</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Digital product design</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Packaging design</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>UX and UI design</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Product concept design</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Prototyping</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Design testing</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Product design refinement</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Product design consultancy</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Product research</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Design strategy</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Industrial design</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Digital product design</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Packaging design</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>UX and UI design</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Product concept design</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Prototyping</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Design testing</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Product design refinement</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Product design consultancy</span></div></div>
             </div>
         </div>
     </section>
@@ -74,7 +74,7 @@
                 <h2 class="svc-h2">Our Product Design <span class="text-crimson">Capabilities</span></h2>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Start With Product Research and Design Strategy</div>
                     <p class="p-16">Before designing the product, we first understand the problem.</p>
                     <p class="p-16">We look at who will use your product, what they need, where the current product falls short, and what your business wants to achieve.</p>
@@ -82,41 +82,41 @@
                     <ul class="p-16"><li>User needs</li><li>Product requirements</li><li>Market research</li><li>Competitor review</li><li>User journeys</li><li>Product features</li><li>Design goals</li><li>Technical requirements</li></ul>
                     <p class="p-16">This gives your project a clear direction before design work begins.</p>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Industrial Design Services for Physical Products</div>
                     <p class="p-16">Physical products need to look good, feel right, and work as expected.</p>
                     <p class="p-16">Our industrial design services focus on the shape, size, materials, usability, and overall user experience of your product.</p>
                     <p class="p-16 svc-lead">We work on:</p>
                     <ul class="p-16"><li>Product form and shape</li><li>Materials and finishes</li><li>Product ergonomics</li><li>Product usability</li><li>Product appearance</li><li>Physical interactions</li><li>Manufacturing requirements</li><li>Design improvements</li></ul>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Digital Product Design for Apps, SaaS, and Websites</div>
                     <p class="p-16">Digital products need simple screens and clear user flows.</p>
                     <p class="p-16">Our digital product design services cover apps, SaaS platforms, websites, dashboards, and other digital products.</p>
                     <p class="p-16 svc-lead">We design:</p>
                     <ul class="p-16"><li>User flows</li><li>Wireframes</li><li>UX structure</li><li>UI screens</li><li>Interactive prototypes</li><li>Design systems</li><li>Responsive layouts</li><li>Usability improvements</li></ul>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Packaging Design for Better Product Presentation</div>
                     <p class="p-16">Packaging is part of the product experience. It needs to present the product clearly and give customers the information they need.</p>
                     <p class="p-16 svc-lead">Our packaging design services cover:</p>
                     <ul class="p-16"><li>Packaging concepts</li><li>Box and container designs</li><li>Labels</li><li>Product information</li><li>Brand elements</li><li>Packaging layouts</li><li>Packaging improvements</li></ul>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Product Concept Design That Turns Ideas Into Clear Solutions</div>
                     <p class="p-16">Once we understand your product, we develop design concepts and compare the options against your requirements.</p>
                     <p class="p-16 svc-lead">Our concept design process helps you review:</p>
                     <ul class="p-16"><li>Product shape</li><li>Features</li><li>User interaction</li><li>Visual direction</li><li>Materials</li><li>Product structure</li><li>Digital interface ideas</li></ul>
                     <p class="p-16">You get clear design options before moving into detailed design.</p>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Product Prototyping to Test Your Design</div>
                     <p class="p-16">A prototype gives you something to review before moving further into development.</p>
                     <p class="p-16 svc-lead">Depending on your project, we work on:</p>
                     <ul class="p-16"><li>Physical prototypes</li><li>Digital prototypes</li><li>Interactive app prototypes</li><li>Clickable website prototypes</li><li>UX prototypes</li><li>Design models</li></ul>
                     <p class="p-16">Prototyping helps your team spot design problems early and make informed changes.</p>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Product Design Testing and User Feedback</div>
                     <p class="p-16">Design decisions should come from more than personal opinion.</p>
                     <p class="p-16">We review the product with users, project teams, and other relevant stakeholders, looking for confusion, difficulty, or unnecessary steps.</p>
@@ -124,14 +124,14 @@
                     <ul class="p-16"><li>Ease of use</li><li>Product navigation</li><li>User interaction</li><li>Product features</li><li>Physical comfort</li><li>Visual clarity</li><li>Customer feedback</li></ul>
                     <p class="p-16">The findings guide the next round of design changes.</p>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Product Design Refinement Before Development</div>
                     <p class="p-16">After testing, we refine the chosen design so it is ready for manufacturing or development.</p>
                     <p class="p-16 svc-lead">Refinement covers:</p>
                     <ul class="p-16"><li>Detail design</li><li>Final materials and finishes</li><li>Final UI screens</li><li>Specifications</li><li>Design documentation</li><li>Handoff files</li></ul>
                     <p class="p-16">Your team or manufacturer gets a clear, complete design to build from.</p>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Product Design Consultancy for Expert Guidance</div>
                     <p class="p-16">Not sure which direction to take with your product? Our consultancy gives you an outside, experienced view.</p>
                     <p class="p-16 svc-lead">We can help with:</p>
@@ -149,19 +149,19 @@
                 <h2 class="svc-h2">A Product Design Partner for <span class="text-crimson">Every Stage</span></h2>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">End-to-End Product Design</div>
                     <p class="p-16">From the first idea to the final design files, one team handles research, concepts, prototyping, testing, and refinement, so nothing gets lost between stages.</p>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">For Startups and Established Brands</div>
                     <p class="p-16">Startups get help shaping an idea into a product people can test and invest in. Established brands get support improving existing products and launching new lines.</p>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Digital Product Design Agency</div>
                     <p class="p-16">For apps, SaaS platforms, and websites, we combine UX research, UI design, and prototyping to create products users understand quickly.</p>
                 </div></div>
-                <div class="col-12"><div class="svc-card is-white">
+                <div class="col-12"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Packaging Design Agency</div>
                     <p class="p-16">We design packaging that protects the product, tells customers what they need to know, and stands out on the shelf or online.</p>
                 </div></div>
@@ -170,50 +170,50 @@
     </section>
 
     <!-- Our Product Design Process: From Idea to Final Design -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Our Product Design Process: <span class="text-crimson">From Idea to Final Design</span></h2>
+                <h2 class="svc-h2">Our <span class="text-crimson">Product Design</span> Process: From Idea to Final Design</h2>
             </div>
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">01</span></div>
+                    <div class="svc-step-label">Step 1</div>
                     <div class="svc-card-title p-xsm">Discover</div>
                     <p class="p-16">We learn about your idea, users, market, and business goals.</p>
                     <ul class="p-16"><li>Project brief</li><li>User needs</li><li>Market review</li><li>Requirements</li></ul>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">02</span></div>
+                    <div class="svc-step-label">Step 2</div>
                     <div class="svc-card-title p-xsm">Research</div>
                     <p class="p-16">We study users and competitors to define the design problem clearly.</p>
                     <ul class="p-16"><li>User research</li><li>Competitor review</li><li>Opportunities</li><li>Design goals</li></ul>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">03</span></div>
+                    <div class="svc-step-label">Step 3</div>
                     <div class="svc-card-title p-xsm">Concept</div>
                     <p class="p-16">We explore several design directions and compare them against your requirements.</p>
                     <ul class="p-16"><li>Sketches</li><li>Concept options</li><li>Direction review</li><li>Selected concept</li></ul>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">04</span></div>
+                    <div class="svc-step-label">Step 4</div>
                     <div class="svc-card-title p-xsm">Design</div>
                     <p class="p-16">We develop the chosen concept into a detailed product or interface design.</p>
                     <ul class="p-16"><li>Detailed design</li><li>Materials or UI</li><li>Brand alignment</li><li>Design review</li></ul>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">05</span></div>
+                    <div class="svc-step-label">Step 5</div>
                     <div class="svc-card-title p-xsm">Prototype</div>
                     <p class="p-16">We build physical or digital prototypes to review look, feel, and function.</p>
                     <ul class="p-16"><li>Prototype build</li><li>Internal review</li><li>Stakeholder demo</li><li>Adjustments</li></ul>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">06</span></div>
+                    <div class="svc-step-label">Step 6</div>
                     <div class="svc-card-title p-xsm">Test</div>
                     <p class="p-16">We test the prototype with users and stakeholders and collect feedback.</p>
                     <ul class="p-16"><li>User testing</li><li>Feedback sessions</li><li>Findings</li><li>Change list</li></ul>
                 </div></div>
                 <div class="col-12"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">07</span></div>
+                    <div class="svc-step-label">Step 7</div>
                     <div class="svc-card-title p-xsm">Refine and Hand Off</div>
                     <p class="p-16">We finalise the design and prepare files for development or manufacturing.</p>
                     <ul class="p-16"><li>Final design</li><li>Specifications</li><li>Handoff files</li><li>Ongoing support</li></ul>
@@ -223,16 +223,16 @@
     </section>
 
     <!-- Why Choose Iynix Digital’s Product Design Services? -->
-    <section class="section-gap">
+    <section class="section-gap svc-grey">
         <div class="new-container">
-            <div class="svc-why">
+            <div class="svc-why is-white">
                 <div class="svc-why-img"><img src="assets/images/shared/photos/why-choose-team.webp" alt="Iynix Digital team working together"></div>
                 <div class="svc-why-body">
-                    <h2 class="svc-h2">Why Choose Iynix Digital’s <span class="text-crimson">Product Design Services?</span></h2>
+                    <h2 class="svc-h2">Why Choose Iynix Digital’s <span class="text-crimson">Product Design</span> Services?</h2>
                     <p class="p-16">You need a design partner who understands your product goals.</p>
                     <p class="p-16">Our team focuses on practical design decisions instead of adding features or visuals without a clear purpose.</p>
                     <p class="p-16">With our product design services, you get:</p>
-                    <ul class="p-16"><li>User-focused design</li><li>Clear project stages</li><li>Physical and digital product expertise</li><li>Practical design recommendations</li><li>Prototyping and testing support</li><li>Regular communication</li><li>Flexible project support</li><li>Design work aligned with your business goals</li></ul>
+                    <ul class="p-16 svc-checks"><li>User-focused design</li><li>Clear project stages</li><li>Physical and digital product expertise</li><li>Practical design recommendations</li><li>Prototyping and testing support</li><li>Regular communication</li><li>Flexible project support</li><li>Design work aligned with your business goals</li></ul>
                 </div>
             </div>
         </div>
@@ -240,7 +240,7 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Product Design Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Product Design Services?';
     $testimonials_subheading = 'Businesses trust us to turn ideas into clear, tested product designs. See what they said!';
     include 'assets/include/testimonials.php';
     unset($testimonials_heading, $testimonials_subheading);
@@ -251,7 +251,7 @@
         <div class="container">
             <div class="ss-cta-box text-center">
                 <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Ready to Turn Your Product Idea <span class="text-crimson">Into a Real Design?</span></h2>
+                <h2 class="ss-cta-heading mb-3">Ready to Turn Your <span class="text-crimson">Product Idea</span> Into a Real Design?</h2>
                 <p class="ss-cta-text mx-auto mb-2">Have a product idea, existing design, or product problem?</p>
                 <p class="ss-cta-text mx-auto">Talk to our product design team about your project.</p>
                 <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">

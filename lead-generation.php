@@ -205,10 +205,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Lead Generation Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Lead Generation Services?';
     $testimonials_subheading = 'Businesses trust us to fill their pipeline with leads their sales teams actually want. See what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
     <!-- CTA SECTION -->

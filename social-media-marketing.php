@@ -92,9 +92,9 @@
         <div class="new-container">
             <div class="ss-a-heading ppc-main-heading text-center">
                 <h2 class="fw-semibold">
-                    Is Your Social Media Presence Failing to Deliver
+                    Is Your <span class="text-crimson">Social Media Presence</span> Failing to Deliver
                     <br>
-                    <span class="text-crimson">Results?</span>
+                    Results?
                 </h2>
                 <div class="text-center">
                 <p class="fw-medium mt-4 p-xsm text-center ppc-struggling-size">Many businesses spend time posting on social media but struggle to see real business growth.
@@ -176,8 +176,8 @@
         <div class="new-container">
             <div class="ss-a-heading">
                 <h2 class="fw-semibold">
-                    Strategic Social Media Marketing Services
-                    <span class="text-crimson">Designed for Growth</span>
+                    Strategic <span class="text-crimson">Social Media Marketing Services</span>
+                    Designed for Growth
                 </h2>
             </div>
 
@@ -211,7 +211,7 @@
             <div class="row g-3">
                 <div class="ss-a-heading text-center">
                 <h2 class="fw-semibold ppc-matter">
-                   Our Social Media <span class="text-crimson">Performance Metrics</span>
+                   Our <span class="text-crimson">Social Media</span> Performance Metrics
                 </h2>
                 <p class="fw-medium mt-4 ppc-result p-xsm">We believe successful marketing should be measurable. That's why every campaign is built around clear performance indicators and business goals.
                 </p>
@@ -294,7 +294,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-black">Why Your Business Needs a Strong <span class="text-crimson">Social Media Marketing Strategy?</span></h2>
+                <h2 class="fw-bold text-black">Why Your Business Needs a <span class="text-crimson">Strong Social Media Marketing Strategy?</span></h2>
                 <p class="pt-2 fw-normal p-16">A successful social media marketing strategy helps your business reach the right audience at the right time with the right message.</p>
                 <p class="pt-4 fw-bold p-16"><i>Our strategic approach helps businesses:</i></p>
             </div>
@@ -373,7 +373,7 @@
         <div class="new-container">
             <div class="row g-3">
                 <div class="col-lg-12 col-md-12">
-                    <h2 class="fw-bold text-crimson"><span class="text-black">A Complete</span> Social Media Management Service for Every Business</h2>
+                    <h2 class="fw-bold">A <span class="text-crimson">Complete Social Media Management Service</span> for Every Business</h2>
                 </div>
 
                 <div class="row g-4 mt-5">
@@ -540,7 +540,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-white">Our Proven <span class="text-crimson">Social Media Growth Framework</span></h2>
+                <h2 class="fw-bold text-white">Our Proven Social Media <span class="text-crimson">Growth Framework</span></h2>
             </div>
             </div>
 
@@ -773,10 +773,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Social Media Marketing Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Social Media Marketing Services?';
     $testimonials_subheading = 'Businesses trust us to create social media campaigns that deliver real business outcomes. Let you see what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 
@@ -790,7 +791,7 @@
                 </div>
                 <h2 class="ss-cta-heading mb-3">
                     Ready to Grow Your Brand <br>
-                    <span class="text-crimson">Through Social Media?</span>
+                    Through <span class="text-crimson">Social Media?</span>
                 </h2>
                 <p class="ss-cta-subheading mb-2">Your customers are already spending time on social media.</p>
                 <p class="ss-cta-text mx-auto">The question is whether your business is capturing their attention.

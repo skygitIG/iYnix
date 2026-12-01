@@ -10,7 +10,7 @@ $ft_social = [
     ['YouTube', '#', 'youtube'],
 ];
 $ft_explore = [['Home', 'index.php'], ['Who We Are', 'who-we-are.php'], ['What We Do', 'what-we-do.php'], ['How We Work', 'how-we-work.php'],
-    ['Our Leadership', 'our-leadership.php'], ['Portfolio', 'index.php#portfolio'], ['Blog', 'https://iynixdigital.com/blog/'], ['Contact Us', '#contact']];
+    ['Our Leadership', 'our-leadership.php'], ['Portfolio', 'index.php#portfolio'], ['Blog', 'https://iynixdigital.com/blog/'], ['Contact Us', 'contact-us.php']];
 ?>
 <style>
     .ft {
@@ -260,7 +260,7 @@ $ft_explore = [['Home', 'index.php'], ['Who We Are', 'who-we-are.php'], ['What W
                     <input type="email" id="ft-email" name="email" placeholder="Enter your email address" required autocomplete="email">
                     <button type="submit">Subscribe</button>
                 </div>
-                <a href="#" class="ft-sub-note">By subscribing, you agree to our Privacy Policy.</a>
+                <a href="https://iynixdigital.com/privacy-policy.php" class="ft-sub-note">By subscribing, you agree to our Privacy Policy.</a>
             </form>
         </div>
     </div>
@@ -270,7 +270,7 @@ $ft_explore = [['Home', 'index.php'], ['Who We Are', 'who-we-are.php'], ['What W
             <div class="ft-copy">© Copyright 2026. All Rights Reserved. Designed by iYnix Digital</div>
             <div class="ft-legal">
                 <a href="#">Terms and Conditions</a>
-                <a href="#">Privacy Policy</a>
+                <a href="https://iynixdigital.com/privacy-policy.php">Privacy Policy</a>
             </div>
         </div>
     </div>

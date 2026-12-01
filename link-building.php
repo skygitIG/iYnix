@@ -33,7 +33,7 @@
 
             <div class="container d-flex flex-column justify-content-center hero-banner-text m-0"
                 style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Build Authority &amp; Higher Rankings With a Trusted <span class="text-crimson">Link Building Service</span>
+                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Build Authority &amp; Higher Rankings With a <span class="text-crimson">Trusted Link Building Service</span>
                 </h1>
                 <p class="fw-medium text-light">High-quality backlinks remain one of the strongest ranking factors in SEO. As a leading link-building service provider, we help businesses earn authoritative, relevant, and natural backlinks that improve search rankings, increase organic traffic, and strengthen domain authority.
                 </p>
@@ -99,7 +99,7 @@
         <div class="new-container">
             <div class="ss-a-heading ppc-main-heading text-center">
                 <h2 class="fw-semibold">
-                    Is Your <span class="text-crimson">Website Struggling to Rank?</span>
+                    Is Your <span class="text-crimson">Website</span> Struggling to Rank?
                 </h2>
                 <div class="text-center">
                 <p class="fw-medium mt-4 p-xsm text-center ppc-struggling-size">Many businesses publish great content but fail to earn visibility because they lack high-quality backlinks.
@@ -235,7 +235,7 @@
             <div class="row g-3">
                 <div class="ss-a-heading text-center">
                 <h2 class="fw-semibold ppc-matter">
-                   Our Link <span class="text-crimson">Building Performance Metrics</span>
+                   Our <span class="text-crimson">Link Building</span> Performance Metrics
                 </h2>
             </div>
             </div>
@@ -287,7 +287,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-black">Why Businesses Should Invest in <span class="text-crimson">Link Building?</span></h2>
+                <h2 class="fw-bold text-black">Why Businesses Should <span class="text-crimson">Invest in Link Building?</span></h2>
                 <p class="pt-2 fw-normal p-16">Quality backlinks signal trust and authority to search engines, helping your website rank higher for competitive keywords.</p>
                 <p class="pt-4 fw-bold p-16"><i>Benefits of professional SEO backlink services include:</i></p>
             </div>
@@ -509,12 +509,12 @@
 
 
     <!-- Protect website from black hat penalties section start  -->
-    <section class="ppc-section-main section-gap">
+    <section class="ppc-section-main section-gap fx-white">
         <div class="new-container">
             <div class="ss-a-heading">
                 <h2 class="fw-semibold">
-                    Protect Your Website From
-                    <span class="text-crimson">Black Hat Link Building Penalties</span>
+                    <span class="text-crimson">Protect Your Website</span> From
+                    Black Hat Link Building Penalties
                 </h2>
                 <p class="fw-medium mt-3 p-xsm ppc-text">Sustainable SEO starts with ethical practices. Our link building experts use only white-hat strategies to earn high-quality, relevant backlinks that strengthen your website's authority without putting your rankings at risk. Every campaign follows Google's best practices, helping you achieve long-term organic growth while avoiding penalties caused by spammy or manipulative link schemes.</p>
             </div>
@@ -544,11 +544,11 @@
 
 
     <!-- White hat link building strategy section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-crimson">We Only Follow a <span class="text-black">White Hat Link Building Strategy!</span></h2>
+                <h2 class="fw-bold">We Only Follow a <span class="text-crimson">White Hat Link Building Strategy</span>!</h2>
                 <p class="pt-2 fw-normal p-16">Every campaign follows ethical SEO practices that prioritize long-term success.</p>
                 <p class="pt-4 fw-bold p-16"><i>Our strategy includes:</i></p>
             </div>
@@ -586,7 +586,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">How We Strengthen <span class="text-crimson">Your Website's Authority?</span></h2>
+                <h2 class="fw-bold text-black">How <span class="text-crimson">We Strengthen</span> Your Website's Authority?</h2>
             </div>
             </div>
 
@@ -804,10 +804,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Link Building Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Link Building Services?';
     $testimonials_subheading = 'Businesses trust our best link-building services because we focus on acquiring relevant, authoritative backlinks that drive measurable SEO growth rather than chasing low-quality link volume.';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 
@@ -821,7 +822,7 @@
                 </div>
                 <h2 class="ss-cta-heading mb-3">
                     Ready to Grow Your Rankings <br>
-                    <span class="text-crimson">With Professional Link Building?</span>
+                    With <span class="text-crimson">Professional Link Building?</span>
                 </h2>
                 <p class="ss-cta-subheading mb-2">Backlinks remain one of the strongest signals search engines use to determine website authority.</p>
                 <p class="ss-cta-text mx-auto">Partner with a trusted link-building specialist and let us create a sustainable backlink strategy that improves rankings, traffic, and revenue.

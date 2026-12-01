@@ -28,12 +28,12 @@
     <!-- Hero Section -->
     <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/product-marketing/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
-            <div class="container d-flex flex-column justify-content-center hero-banner-text m-0" style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Product Marketing Services That Turn Great Products Into <span class="text-crimson">Market Leaders</span></h1>
+            <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
+                <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Product Marketing Services</span> That Turn Great Products Into Market Leaders</h1>
                 <p class="fw-medium text-light">Launching a product is only the beginning. Our product marketing agency helps businesses position, promote, and scale their products with data-driven strategies that generate awareness, attract customers, and drive long-term revenue.</p>
-                <div class="container d-flex gap-3 flex-wrap">
-                    <button class="btn btn-secondary mt-5" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Product Marketing Consultation</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent mt-5" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Launch Your Product Successfully</button></a>
+                <div class="d-flex gap-3 flex-wrap mt-5">
+                    <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Product Marketing Consultation</button>
+                    <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Launch Your Product Successfully</button>
                 </div>
             </div>
         </div>
@@ -45,21 +45,21 @@
     <section class="section-gap">
         <div class="new-container">
             <div class="svc-head text-center">
-                <h2 class="svc-h2">Is Your Product Struggling to Gain <span class="text-crimson">Market Attention?</span></h2>
+                <h2 class="svc-h2">Is Your Product Struggling to <span class="text-crimson">Gain Market Attention?</span></h2>
                 <p class="svc-intro p-xsm">Even outstanding products can fail without the right marketing strategy.</p>
                 <p class="svc-sub p-text-21">You may be facing these challenges:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Low product awareness</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Poor product positioning</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Weak brand messaging</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Slow sales after launch</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Difficulty reaching the right audience</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Low customer engagement</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>High competition in your industry</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Poor return on marketing investment</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Low product awareness</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Poor product positioning</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Weak brand messaging</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Slow sales after launch</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Difficulty reaching the right audience</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Low customer engagement</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>High competition in your industry</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Poor return on marketing investment</span></div></div>
             </div>
-            <div class="svc-callout is-plain"><p class="p-16">Our product marketing company helps solve these challenges with proven strategies that increase visibility, engagement, and sales.</p></div>
+            <div class="svc-callout"><p class="p-16">Our product marketing company helps solve these challenges with proven strategies that increase visibility, engagement, and sales.</p></div>
         </div>
     </section>
 
@@ -67,7 +67,7 @@
     <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Strategic Product Marketing That <span class="text-crimson">Drives Business Growth</span></h2>
+                <h2 class="svc-h2">Strategic <span class="text-crimson">Product Marketing</span> That Drives Business Growth</h2>
                 <p class="svc-intro p-xsm">Building a great product isn’t enough; you need the right strategy to get it in front of the right audience.</p>
                 <p class="svc-intro p-xsm">As a trusted product marketing agency, we help businesses develop powerful product marketing strategy plans that connect products with customer needs. From market research and messaging to brand positioning, product launches, and ongoing promotion, we create campaigns that build trust and generate measurable business growth.</p>
                 <p class="svc-intro p-xsm">Whether you’re launching a new product or scaling an existing one, our product marketing experts help maximize your market impact.</p>
@@ -80,16 +80,16 @@
     <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Our Product Marketing <span class="text-crimson">Results</span></h2>
+                <h2 class="svc-h2">Our Product <span class="text-crimson">Marketing Results</span></h2>
                 <p class="svc-intro p-xsm">We focus on measurable business growth through strategic product marketing.</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Stronger product awareness</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Clearer market positioning</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Successful product launches</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>More qualified leads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Higher product sales</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Better marketing ROI</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Stronger product awareness</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Clearer market positioning</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Successful product launches</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>More qualified leads</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Higher product sales</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Better marketing ROI</span></div></div>
             </div>
         </div>
     </section>
@@ -101,35 +101,35 @@
                 <h2 class="svc-h2">Complete <span class="text-crimson">Product Marketing Services</span></h2>
             </div>
             <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Market Research &amp; Competitor Analysis</div>
                     <p class="p-16">We analyze your market, competitors, and target audience to build a strong foundation for your product marketing strategy and identify opportunities for growth.</p>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Product Positioning</div>
                     <p class="p-16">Strong positioning helps customers understand why your product is different. We define your unique value proposition and position your product to stand out from competitors.</p>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Product Branding Services</div>
                     <p class="p-16">We create a memorable brand identity through messaging, visual positioning, and consistent communication that builds customer trust and recognition.</p>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Product Launch Strategy</div>
                     <p class="p-16">We develop a customized launch strategy covering audience targeting, messaging, marketing channels, promotional campaigns, and launch timelines to maximize impact.</p>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Product Promotion Services</div>
                     <p class="p-16">We increase awareness through SEO, paid advertising, email marketing, content marketing, influencer collaborations, social media, and PR campaigns.</p>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Brand Marketing</div>
                     <p class="p-16">We create integrated campaigns that strengthen your brand reputation while increasing product visibility and customer engagement.</p>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Content &amp; Messaging Strategy</div>
                     <p class="p-16">We create compelling messaging, product pages, landing pages, blogs, email campaigns, and marketing assets that clearly communicate your product’s value.</p>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Performance Tracking &amp; Optimization</div>
                     <p class="p-16">We continuously monitor campaign performance, customer engagement, and sales metrics to optimize marketing efforts and improve ROI.</p>
                 </div></div>
@@ -146,22 +146,22 @@
                 <p class="svc-sub p-text-21">Benefits include:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Increase product awareness</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Reach the right customers</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Strengthen brand positioning</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Improve customer engagement</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Generate more qualified leads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Increase product sales</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Improve marketing ROI</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Build long-term brand loyalty</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Gain a competitive advantage</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Support sustainable business growth</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Increase product awareness</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Reach the right customers</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Strengthen brand positioning</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve customer engagement</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Generate more qualified leads</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Increase product sales</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve marketing ROI</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Build long-term brand loyalty</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Gain a competitive advantage</span></div></div>
+                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Support sustainable business growth</span></div></div>
             </div>
         </div>
     </section>
 
     <!-- Smarter Product Marketing With AI -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Smarter Product Marketing <span class="text-crimson">With AI</span></h2>
@@ -170,13 +170,13 @@
                 <p class="svc-sub p-text-21">Our AI-powered approach helps:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Identify high-intent audiences</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Predict customer behavior</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Optimize campaign performance</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Personalize customer experiences</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Improve marketing decisions</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Analyze market trends faster</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Maximize campaign ROI</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Identify high-intent audiences</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Predict customer behavior</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Optimize campaign performance</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Personalize customer experiences</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve marketing decisions</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Analyze market trends faster</span></div></div>
+                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Maximize campaign ROI</span></div></div>
             </div>
         </div>
     </section>
@@ -185,31 +185,31 @@
     <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">How Do Our Product Marketing <span class="text-crimson">Services Work?</span></h2>
+                <h2 class="svc-h2">How Do Our <span class="text-crimson">Product Marketing Services</span> Work?</h2>
             </div>
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">01</span></div>
+                    <div class="svc-step-label">Step 1</div>
                     <div class="svc-card-title p-xsm">Product and Market Research</div>
                     <p class="p-16">We study your product, customers, competitors, and market to find your best opportunities.</p>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">02</span></div>
+                    <div class="svc-step-label">Step 2</div>
                     <div class="svc-card-title p-xsm">Positioning and Messaging</div>
                     <p class="p-16">We define your value proposition and the messages that make your product stand out.</p>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">03</span></div>
+                    <div class="svc-step-label">Step 3</div>
                     <div class="svc-card-title p-xsm">Launch Planning</div>
                     <p class="p-16">We plan channels, campaigns, assets, and timelines for a strong product launch.</p>
                 </div></div>
                 <div class="col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">04</span></div>
+                    <div class="svc-step-label">Step 4</div>
                     <div class="svc-card-title p-xsm">Launch and Promotion</div>
                     <p class="p-16">We launch campaigns across SEO, ads, email, content, social media, and PR.</p>
                 </div></div>
                 <div class="col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">05</span></div>
+                    <div class="svc-step-label">Step 5</div>
                     <div class="svc-card-title p-xsm">Measure and Scale</div>
                     <p class="p-16">We track adoption and sales, optimize campaigns, and scale what works.</p>
                 </div></div>
@@ -226,33 +226,33 @@
                     <h2 class="svc-h2">Why Do Businesses <span class="text-crimson">Partner With Us?</span></h2>
                     <p class="p-16">As an experienced product marketing agency, we combine strategy, creativity, and analytics to help businesses grow.</p>
                     <p class="p-16">Why choose us?</p>
-                    <ul class="p-16"><li>Experienced product marketing specialists</li><li>Data-driven marketing strategies</li><li>Customized launch plans</li><li>Strong brand positioning expertise</li><li>Full-funnel marketing approach</li><li>Transparent reporting</li><li>ROI-focused campaigns</li><li>Continuous optimization</li><li>Multi-industry experience</li></ul>
+                    <ul class="p-16 svc-checks"><li>Experienced product marketing specialists</li><li>Data-driven marketing strategies</li><li>Customized launch plans</li><li>Strong brand positioning expertise</li><li>Full-funnel marketing approach</li><li>Transparent reporting</li><li>ROI-focused campaigns</li><li>Continuous optimization</li><li>Multi-industry experience</li></ul>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Advanced Tools Behind Our Product Marketing Services -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Advanced Tools Behind Our <span class="text-crimson">Product Marketing Services</span></h2>
+                <h2 class="svc-h2"><span class="text-crimson">Advanced Tools</span> Behind Our Product Marketing Services</h2>
                 <p class="svc-intro p-xsm">We leverage industry-leading tools to create and optimize high-performing campaigns.</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Social Media Management Tools</div>
                     <ul class="p-16"><li>Meta Business Suite</li><li>Hootsuite</li><li>Buffer</li><li>Sprout Social</li></ul>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Analytics &amp; Reporting Tools</div>
                     <ul class="p-16"><li>Google Analytics</li><li>Looker Studio</li><li>Meta Insights</li><li>LinkedIn Analytics</li></ul>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Creative Tools</div>
                     <ul class="p-16"><li>Canva</li><li>Adobe Creative Suite</li><li>CapCut</li><li>Figma</li></ul>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">AI-Powered Marketing Tools</div>
                     <ul class="p-16"><li>ChatGPT</li><li>Jasper</li><li>SEMrush</li><li>Brandwatch</li></ul>
                 </div></div>
@@ -261,10 +261,10 @@
     </section>
 
     <!-- Product Marketing Solutions for Every Industry -->
-    <section class="section-gap">
+    <section class="section-gap svc-dark">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Product Marketing Solutions for <span class="text-crimson">Every Industry</span></h2>
+                <h2 class="svc-h2">Product Marketing Solutions <span class="text-crimson">for Every Industry</span></h2>
                 <p class="svc-intro p-xsm">Our product marketing services support businesses across industries, including:</p>
             </div>
             <div class="row g-4">
@@ -283,10 +283,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Do Our Clients Say About Our Product Marketing Services?';
+    $testimonials_heading = 'What Do Our Clients Say About Our <span class="text-crimson">Product Marketing Services?</span>';
     $testimonials_subheading = 'Businesses trust our product marketing services because we focus on delivering real business results.';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
     <!-- CTA SECTION -->
@@ -294,7 +295,7 @@
         <div class="container">
             <div class="ss-cta-box text-center">
                 <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">So Let’s Build a Stronger Brand <span class="text-crimson">and Sell More Products</span></h2>
+                <h2 class="ss-cta-heading mb-3">So Let’s Build a <span class="text-crimson">Stronger Brand and Sell More Products</span></h2>
                 <p class="ss-cta-text mx-auto">Whether you’re launching a new product or expanding an existing one, our product marketing company helps you attract the right audience, strengthen your brand, and drive sustainable growth.</p>
                 <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
                     <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Product Marketing Consultation</button>

@@ -88,53 +88,10 @@
       <div class="col-lg-7">
         <div class="ct-form-card">
           <h3>Tell us about your project</h3>
-          <p class="ct-form-sub">Share a few details and we’ll get in touch.<br>Fields marked * are required.</p>
+          <p class="ct-form-sub">Share a few details and we’ll get in touch.</p>
 
-          <form action="" method="post">
-            <div class="row g-3">
-              <div class="col-md-6">
-                <label>First name *</label>
-                <input type="text" name="first_name" class="ct-input" placeholder="First name" required>
-              </div>
-              <div class="col-md-6">
-                <label>Last name *</label>
-                <input type="text" name="last_name" class="ct-input" placeholder="Last name" required>
-              </div>
-              <div class="col-md-6">
-                <label>Work email *</label>
-                <input type="email" name="email" class="ct-input" placeholder="you@company.com" required>
-              </div>
-              <div class="col-md-6">
-                <label>Phone number</label>
-                <input type="tel" name="phone" class="ct-input" placeholder="Your phone number">
-              </div>
-              <div class="col-md-6">
-                <label>Company</label>
-                <input type="text" name="company" class="ct-input" placeholder="Company name">
-              </div>
-              <div class="col-md-6">
-                <label>Website</label>
-                <input type="url" name="website" class="ct-input" placeholder="https://yourwebsite.com">
-              </div>
-              <div class="col-12">
-                <label>What can we help you with?</label>
-                <input type="text" name="service" class="ct-input" placeholder="e.g. SEO, marketing, design or development">
-              </div>
-              <div class="col-12">
-                <label>Project details *</label>
-                <textarea name="details" class="ct-input ct-textarea" placeholder="Tell us about your goals, challenges, and what you’re looking to achieve..." required></textarea>
-              </div>
-              <div class="col-12">
-                <label class="ct-check">
-                  <input type="checkbox" name="consent" required>
-                  <span>I agree to be contacted about my enquiry and have read the <a href="privacy-policy.php">Privacy Policy</a>.</span>
-                </label>
-              </div>
-              <div class="col-12">
-                <button type="submit" class="ct-btn-red w-100">Send Message</button>
-              </div>
-            </div>
-          </form>
+          <iframe src="https://api.leadconnectorhq.com/widget/form/eSQBrTOEcfeR6MjmuMQC"
+            class="ct-form-frame" title="Contact form" loading="lazy"></iframe>
         </div>
       </div>
 
@@ -165,6 +122,39 @@
     </div>
   </div>
 </section>
+
+    <!-- FORM POP_UP -->
+    <div class="modal fade" id="hsFormModal" tabindex="-1" aria-hidden="true" style="overflow: scroll;">
+        <div class="modal-dialog modal-dialog-centered" style="max-width:700px;">
+            <div class="modal-content border-0 rounded-4 overflow-hidden">
+                <div class="modal-body p-0">
+                    <iframe src="https://api.leadconnectorhq.com/widget/form/eSQBrTOEcfeR6MjmuMQC"
+                        style="width:100%; height:650px; border:none; position:relative; z-index:999999;"
+                        title="New Website Form">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- FORM POP_UP -->
+
+    <!-- Calendar popup -->
+    <div class="modal fade" id="hsCalendarModal" tabindex="-1" aria-hidden="true" style="overflow: scroll;">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 rounded-4 overflow-hidden">
+                <div class="modal-body p-0" style="min-height:700px;">
+                    <iframe src="https://api.leadconnectorhq.com/widget/booking/6hGo9fBmoPVyeTsoYtNm"
+                        style="width:100%; min-height:700px; border:none; overflow:hidden;" scrolling="scrolling"
+                        title="Booking Calendar">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Calendar popup -->
+
+    <script src="assets/vendor/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/js/main.js"></script>
 
 <!-- ============ FOOTER ============ -->
 <?php include_once 'assets/include/footer.php';?>

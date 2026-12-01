@@ -84,7 +84,7 @@
     </section>
 
     <!-- B2C Marketing Services That Help Your Business Grow (#F7F7F7) -->
-    <section class="section-gap svc-gray">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2"><span class="text-crimson">B2C Marketing Services</span> That Help Your Business Grow</h2>
@@ -328,10 +328,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our B2C Marketing Services?';
+    $testimonials_heading = 'What <span class="text-crimson">Clients Say</span> About Our B2C Marketing Services?';
     $testimonials_subheading = 'Consumer brands trust us to bring in more customers and more sales. See what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
     <!-- CTA SECTION -->
@@ -339,7 +340,7 @@
         <div class="container">
             <div class="ss-cta-box text-center">
                 <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Ready to Attract More Customers <span class="text-crimson">and Increase Sales?</span></h2>
+                <h2 class="ss-cta-heading mb-3">Ready to Attract More Customers and <span class="text-crimson">Increase Sales?</span></h2>
                 <p class="ss-cta-text mx-auto mb-2">Whether you want more traffic, better leads, or higher sales, our team is ready to help.</p>
                 <p class="ss-cta-text mx-auto">Partner with Iynix Digital and discover how our B2C marketing services can help your business grow.</p>
                 <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">

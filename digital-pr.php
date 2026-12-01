@@ -52,27 +52,27 @@
 
         <div class="row g-4">
             <div class="col-lg-4 col-md-6">
-                <div class="haro-item"><img src="assets/images/icons/svc/alert.svg" alt="">Low engagement on posts</div>
+                <div class="haro-item"><img src="assets/images/icons/svc/alert.svg" alt="">Few mentions on trusted websites</div>
             </div>
             <div class="col-lg-4 col-md-6">
-                <div class="haro-item"><img src="assets/images/icons/svc/alert.svg" alt="">Inconsistent brand presence</div>
+                <div class="haro-item"><img src="assets/images/icons/svc/alert.svg" alt="">Competitors getting all the press</div>
             </div>
             <div class="col-lg-4 col-md-6">
-                <div class="haro-item"><img src="assets/images/icons/svc/alert.svg" alt="">Paid social campaigns with poor ROI</div>
+                <div class="haro-item"><img src="assets/images/icons/svc/alert.svg" alt="">Low brand awareness</div>
             </div>
             <div class="col-lg-4 col-md-6">
-                <div class="haro-item"><img src="assets/images/icons/svc/alert.svg" alt="">Followers that never convert into customers</div>
+                <div class="haro-item"><img src="assets/images/icons/svc/alert.svg" alt="">Weak backlink profile</div>
             </div>
             <div class="col-lg-4 col-md-6">
-                <div class="haro-item"><img src="assets/images/icons/svc/alert.svg" alt="">Limited reach despite regular posting</div>
+                <div class="haro-item"><img src="assets/images/icons/svc/alert.svg" alt="">Little trust from new customers</div>
             </div>
             <div class="col-lg-4 col-md-6">
-                <div class="haro-item"><img src="assets/images/icons/svc/alert.svg" alt="">Difficulty generating leads from social platforms</div>
+                <div class="haro-item"><img src="assets/images/icons/svc/alert.svg" alt="">Company news that never gets noticed</div>
             </div>
         </div>
 
         <div class="haro-callout">
-            <p>If these problems sound familiar, our social media management service can help.</p>
+            <p>If these problems sound familiar, our digital PR services can help.</p>
         </div>
     </div>
 </section>
@@ -232,11 +232,12 @@
         <div class="dprai-box">
             <p class="dprai-label">Our team uses advanced technology to:</p>
             <ul class="dprai-list">
-                <li class="dprai-item"><i class="bi bi-check2-all dprai-icon"></i><span>Navigation speed</span></li>
-                <li class="dprai-item"><i class="bi bi-check2-all dprai-icon"></i><span>Mobile usability</span></li>
-                <li class="dprai-item"><i class="bi bi-check2-all dprai-icon"></i><span>Customer engagement</span></li>
-                <li class="dprai-item"><i class="bi bi-check2-all dprai-icon"></i><span>Session duration</span></li>
-                <li class="dprai-item"><i class="bi bi-check2-all dprai-icon"></i><span>User satisfaction</span></li>
+                <li class="dprai-item"><i class="bi bi-check2-all dprai-icon"></i><span>Find relevant journalists and publications</span></li>
+                <li class="dprai-item"><i class="bi bi-check2-all dprai-icon"></i><span>Spot trending topics early</span></li>
+                <li class="dprai-item"><i class="bi bi-check2-all dprai-icon"></i><span>Analyze competitor media coverage</span></li>
+                <li class="dprai-item"><i class="bi bi-check2-all dprai-icon"></i><span>Track brand mentions</span></li>
+                <li class="dprai-item"><i class="bi bi-check2-all dprai-icon"></i><span>Measure backlink quality</span></li>
+                <li class="dprai-item"><i class="bi bi-check2-all dprai-icon"></i><span>Report campaign impact</span></li>
             </ul>
         </div>
 
@@ -248,7 +249,7 @@
     <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">How Does Iynix Digital Help Build <span class="text-crimson">Your Brand Authority?</span></h2>
+                <h2 class="svc-h2">How Does Iynix Digital Help Build Your <span class="text-crimson">Brand Authority?</span></h2>
                 <p class="svc-intro p-xsm">Our digital PR process focuses on growing your brand visibility through three important stages.</p>
             </div>
             <div class="row g-4">
@@ -309,7 +310,7 @@
             <div class="svc-why">
                 <div class="svc-why-img"><img src="assets/images/shared/photos/why-choose-team.webp" alt="Iynix Digital team working together"></div>
                 <div class="svc-why-body">
-                    <h2 class="svc-h2">Why Choose Iynix Digital as Your <span class="text-crimson">Digital PR Agency?</span></h2>
+                    <h2 class="svc-h2">Why Choose Iynix Digital as <span class="text-crimson">Your Digital PR Agency?</span></h2>
                     <ul class="p-16"><li>Experienced PR specialists</li><li>Personalized outreach strategies</li><li>Strong media relationships</li><li>SEO-focused PR campaigns</li><li>Transparent reporting</li><li>High-quality backlink acquisition</li><li>Long-term brand authority building</li><li>Results-focused approach</li></ul>
                 </div>
             </div>
@@ -318,10 +319,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Digital PR Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Digital PR Services?';
     $testimonials_subheading = 'Businesses trust our digital PR company because we focus on building real authority instead of chasing short-term publicity.';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
     <!-- CTA SECTION -->

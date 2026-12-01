@@ -310,6 +310,15 @@
     min-width: 740px;
 }
 
+/* Tablet: hero stacks into one column, so the 740px min-width pushed the heading
+   past the clipped container (text cut on the right at ~768px). */
+@media (max-width: 991px) {
+    .hero-banner-text {
+        min-width: 0 !important;
+        max-width: 100% !important;
+    }
+}
+
 /* Service-page hero intro paragraph + CTA buttons (scoped to the two-button
    wrapper used on seo-service.php/ppc_management.php/social-media-marketing.php
    only — homepage's hero has no <p> and a single un-wrapped button, so it's
@@ -1316,6 +1325,18 @@
     background: #F6F6F6;
     transform: scale(1.1);
     z-index: 3;
+}
+
+/* Grey testimonials section (Figma): #f7f7f7 band, white bordered cards. */
+.rev-slider-section.is-grey {
+    background: #f7f7f7;
+}
+
+.rev-slider-section.is-grey .rev-card,
+.rev-slider-section.is-grey .rev-card.is-active {
+    background: #fff;
+    border: 1px solid #ebebeb;
+    border-radius: 8px;
 }
 
 .rev-arrow {
@@ -4288,4 +4309,41 @@ section.problem-find-section {
 .gmr{
     background-color:#1E1E1E !important;
     border: 1px solid #1E1E1E !important;
+}
+/* ── Section background overrides (match Figma per section) ──────────
+   White section → grey cards, grey section → white cards, dark section → #1e1e1e cards. */
+.fx-white { background-color: #fff !important; }
+.fx-grey { background-color: #f7f7f7 !important; }
+.fx-dark { background-color: #101010 !important; }
+.fx-white .ppc-section,
+.fx-white .ppc-complete-section,
+.fx-white .ppc-compaign-framework {
+    background-color: #f7f7f7 !important;
+    border: 1px solid #e8e8e8 !important;
+}
+.fx-grey .ppc-section,
+.fx-grey .ppc-complete-section,
+.fx-grey .ppc-compaign-framework,
+.fx-grey .dot-box {
+    background-color: #fff !important;
+    border: 1px solid #e8e8e8 !important;
+}
+.fx-dark .ppc-complete-section,
+.fx-dark .ppc-compaign-framework {
+    background-color: #1e1e1e !important;
+    border: 1px solid #262626 !important;
+}
+.fx-dark h2,
+.fx-dark h3,
+.fx-dark h4,
+.fx-dark h5 { color: #fff; }
+.fx-dark p:not(.text-crimson),
+.fx-dark li { color: #aaa; }
+
+/* Nested .row inside .row (main service pages) pushed cards 4px off-screen on phones. */
+@media (max-width: 575px) {
+    .new-container > .row > .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
 }

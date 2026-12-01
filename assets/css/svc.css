@@ -165,6 +165,7 @@
     overflow: hidden;
 }
 
+.svc-why.is-white { background: #fff; }
 .svc-why-img {
     flex: 0 0 44%;
     position: relative;
@@ -249,6 +250,86 @@
     .svc-stat-num { font-size: 30px; }
 }
 
+
+/* =====================================================================
+   Figma match (generated service pages). New class names only, so the
+   hand-built pages that use .svc-icon-box / .mad-* are not affected.
+   ===================================================================== */
+
+/* Hero text sits on the same 1280px column as the sections below (Figma) */
+.svc-hero > .container { max-width: 1280px; padding-left: 16px; padding-right: 16px; }
+
+/* List item icons: plain 20px icon, or 36px light-red box (ecommerce/Atlanta pages) */
+.svc-item .svc-ico { width: 20px; height: 20px; flex-shrink: 0; }
+.svc-ibox {
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    border-radius: 4px;
+    background: var(--svc-red-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.svc-item .svc-ibox img { width: 16px; height: 16px; }
+.svc-bi { color: var(--svc-red); font-size: 20px; line-height: 1; flex-shrink: 0; }
+
+/* White sections: grey cards/items. Grey sections: white (rule above). Dark: dark cards. */
+.svc-dark .svc-item {
+    background: var(--svc-dark-card);
+    border-color: var(--svc-dark-border);
+    color: #fff;
+}
+.svc-dark .svc-item .svc-ico[src$="check1.svg"] { filter: brightness(0) invert(1); }
+.svc-dark .svc-callout { background: transparent; border-color: transparent; color: #fff; }
+.svc-dark .svc-callout.is-bar { background: var(--svc-dark-card); border-color: var(--svc-dark-border); }
+
+/* Step label ("Step 1", "Week 1–2"): red on light, white on dark */
+.svc-step-label { color: var(--svc-red); font-weight: 700; margin-bottom: 12px; }
+.svc-dark .svc-step-label { color: #fff; }
+
+/* Callout with red bar on the left (grey box, left aligned) */
+.svc-callout.is-bar {
+    position: relative;
+    text-align: left;
+    background: var(--svc-grey);
+    border: 1px solid var(--svc-border);
+    padding: 20px 24px 20px 48px;
+}
+.svc-callout.is-bar::before {
+    content: "";
+    position: absolute;
+    left: 24px;
+    top: 50%;
+    width: 6px;
+    height: 32px;
+    transform: translateY(-50%);
+    background: var(--svc-red);
+}
+.svc-grey .svc-callout.is-bar { background: var(--svc-grey); }
+
+/* "Why choose" list: red check instead of bullets */
+.svc-why-body ul.svc-checks li { display: flex; align-items: center; gap: 12px; }
+.svc-why-body ul.svc-checks li::before {
+    content: "";
+    flex: 0 0 14px;
+    height: 11px;
+    background: url('../images/icons/svc/single-check.svg') no-repeat center / contain;
+}
+
+/* Stats on the dark band: number above, label below, title case */
+.svc-dark .svc-stat-label { text-transform: none; letter-spacing: 0; color: #fff; }
+
+/* Card lists: normal weight; on dark cards a red check instead of a bullet */
+.svc-card.is-step ul { font-weight: 400; }
+.svc-dark .svc-card ul { list-style: none; padding-left: 0; }
+.svc-dark .svc-card li { display: flex; align-items: baseline; gap: 10px; }
+.svc-dark .svc-card li::before {
+    content: "";
+    flex: 0 0 14px;
+    height: 11px;
+    background: url('../images/icons/svc/single-check.svg') no-repeat center / contain;
+}
 
 /* =====================================================================
    Mobile App Design page – NEW classes ("mad-" prefix)

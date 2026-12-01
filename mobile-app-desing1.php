@@ -694,8 +694,9 @@ Get your app optimized for better performance and stronger user engagement.</p>
     <?php
     $testimonials_heading = 'What Clients Say About Our Page Speed Optimization Service?';
     $testimonials_subheading = 'Businesses trust us to improve website speed, user experience, and search performance. Let you see what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 
@@ -734,7 +735,7 @@ Get your app optimized for better performance and stronger user engagement.</p>
     $faq_items = [
         [
             'q' => 'What is mobile app optimization?',
-            'a' => 'Mobile app optimization involves improving an app's performance, usability, search visibility, store presence, and user experience.',
+            'a' => 'Mobile app optimization involves improving an app’s performance, usability, search visibility, store presence, and user experience.',
         ],
         [
             'q' => 'Why should I optimize my mobile app?',

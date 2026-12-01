@@ -92,9 +92,9 @@
         <div class="new-container">
             <div class="ss-a-heading ppc-main-heading text-center">
                 <h2 class="fw-semibold">
-                    Is Your Content Failing to Generate
+                    Is Your <span class="text-crimson">Content Failing</span> to Generate
                     <br>
-                    <span class="text-crimson">Leads and Sales?</span>
+                    Leads and Sales?
                 </h2>
                 <div class="text-center">
                 <p class="fw-medium mt-4 p-xsm text-center ppc-struggling-size">Many businesses publish content regularly but still struggle to see measurable results.
@@ -176,8 +176,8 @@
         <div class="new-container">
             <div class="ss-a-heading">
                 <h2 class="fw-semibold">
-                    A Content Marketing Agency Focused on
-                    <span class="text-crimson">Revenue Growth</span>
+                    <span class="text-crimson">A Content Marketing Agency</span> Focused on
+                    Revenue Growth
                 </h2>
             </div>
 
@@ -211,7 +211,7 @@
             <div class="row g-3">
                 <div class="ss-a-heading text-center">
                 <h2 class="fw-semibold ppc-matter">
-                   Our Content <span class="text-crimson">Marketing Performance Metrics</span>
+                   Our <span class="text-crimson">Content Marketing</span> Performance Metrics
                 </h2>
                 <p class="fw-medium mt-4 ppc-result p-xsm">We focus on creating content that generates real business growth.
                 </p>
@@ -249,7 +249,7 @@
 
 
     <!-- Businesses investing in content marketing grow faster section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
@@ -289,7 +289,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-black">Content Is the Engine Behind <span class="text-crimson">Sustainable Growth</span></h2>
+                <h2 class="fw-bold text-black"><span class="text-crimson">Content Is the Engine</span> Behind Sustainable Growth</h2>
                 <p class="pt-2 fw-normal p-16">A strong content strategy helps businesses:</p>
             </div>
             </div>
@@ -330,7 +330,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-crimson">Smarter Content Strategies <span class="text-black">Backed by Data and AI</span></h2>
+                <h2 class="fw-bold">Smarter <span class="text-crimson">Content Strategies</span> Backed by Data and AI</h2>
                 <p class="pt-2 fw-normal p-16">Modern content marketing requires more than creativity. It requires data. Our team uses advanced AI tools and analytics platforms to improve content performance and efficiency.</p>
             </div>
             </div>
@@ -459,7 +459,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">Content That Supports Every Stage of the <span class="text-crimson">Buyer Journey</span></h2>
+                <h2 class="fw-bold text-black">Content That <span class="text-crimson">Supports Every Stage</span> of the Buyer Journey</h2>
             </div>
             </div>
 
@@ -516,7 +516,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-white">How Our <span class="text-crimson">Content Marketing Services Generate More Revenue?</span></h2>
+                <h2 class="fw-bold text-white">How Our <span class="text-crimson">Content Marketing Services</span> Generate More Revenue?</h2>
             </div>
             </div>
 
@@ -578,7 +578,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">Our <span class="text-crimson">Content Marketing Process</span></h2>
+                <h2 class="fw-bold text-black">Our Content <span class="text-crimson">Marketing Process</span></h2>
             </div>
             </div>
 
@@ -673,7 +673,7 @@
                 </div>
                 <div class="why-choose-us">
                     <h2 class="mb-3 fw-semibold text-black">
-                        Why Choose Iynix Digital As Your <span class="text-crimson">
+                        Why Choose Iynix Digital As <span class="text-crimson">Your 
                             Content Marketing Agency?</span></h2>
                     <ul class="ss-b-list p-16 mb-4">
                         <li>Experienced Content Strategists</li>
@@ -787,10 +787,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Content Marketing Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Content Marketing Services?';
     $testimonials_subheading = 'Businesses trust our content marketing agency because we focus on measurable growth rather than vanity metrics. Let you see what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 

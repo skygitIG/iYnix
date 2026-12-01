@@ -28,13 +28,13 @@
     <!-- Hero Section -->
     <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/android-app-development-atlanta/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
-            <div class="container d-flex flex-column justify-content-center hero-banner-text m-0" style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Android App Development in Atlanta for <span class="text-crimson">Businesses Serving Local Customers</span></h1>
+            <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
+                <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Android App Development in Atlanta</span> for Businesses Serving Local Customers</h1>
                 <p class="fw-medium text-light">Build an Android app around the way your Atlanta business works.</p>
                 <p class="fw-medium text-light">Your customers may already use your website, call your team, visit your location, or contact you through ads and social media. An Android app gives them a simpler way to return, book, order, request, manage, or track something they already need from your business.</p>
-                <div class="container d-flex gap-3 flex-wrap">
-                    <button class="btn btn-secondary mt-5" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Consultation</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent mt-5" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Let’s Discuss Your App</button></a>
+                <div class="d-flex gap-3 flex-wrap mt-5">
+                    <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Consultation</button>
+                    <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Let’s Discuss Your App</button>
                 </div>
             </div>
         </div>
@@ -49,14 +49,14 @@
                 <p class="svc-sub p-text-21">For example, your customers may need to:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Book a service</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Request a quote</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Place an order</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Schedule an appointment</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Track a service or delivery</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Make a payment</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Manage an account</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Check membership details</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Book a service</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Request a quote</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Place an order</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Schedule an appointment</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Track a service or delivery</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Make a payment</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Manage an account</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Check membership details</span></div></div>
             </div>
             <div class="svc-callout"><p class="p-16">We use these requirements to define the role of the Android app within your business.</p></div>
         </div>
@@ -70,21 +70,21 @@
                 <p class="svc-intro p-xsm">A customer who books the same service every few weeks should not start from the beginning each time. A customer who regularly orders may want a quicker way to repeat it. Your app can be planned around:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Rebooking</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Reordering</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Saved customer information</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Saved preferences</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Account access</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Previous orders</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Appointment history</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Rebooking</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Reordering</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Saved customer information</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Saved preferences</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Account access</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Previous orders</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Appointment history</span></div></div>
             </div>
             <img src="assets/images/services/android-app-development-atlanta/wide.webp" class="svc-wide-img mt-5" alt="Android app for repeat customers">
-            <div class="svc-callout"><p class="p-16">The goal is to make the actions existing customers already take easier on mobile.</p></div>
+            <div class="svc-callout is-plain"><p class="p-16">The goal is to make the actions existing customers already take easier on mobile.</p></div>
         </div>
     </section>
 
     <!-- Android App Developer Atlanta Businesses Can Work With on Local Service Journeys -->
-    <section class="section-gap">
+    <section class="section-gap svc-dark">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Android App Developer Atlanta Businesses Can Work With on <span class="text-crimson">Local Service Journeys</span></h2>
@@ -95,30 +95,30 @@
     </section>
 
     <!-- Android Apps for Atlanta Businesses With Multiple Locations -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Android Apps for Atlanta Businesses With <span class="text-crimson">Multiple Locations</span></h2>
                 <p class="svc-intro p-xsm">A business with several Atlanta-area locations may need customers to interact with the right branch, team, or service area. The app may help a customer:</p>
             </div>
             <div class="row g-4">
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Select a nearby location</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Find branch information</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Choose available services</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Book with a specific location</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Check local availability</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Select a pickup location</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Request service within a defined area</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Contact the appropriate branch</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Select a nearby location</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Find branch information</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Choose available services</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Book with a specific location</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Check local availability</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Select a pickup location</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Request service within a defined area</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Contact the appropriate branch</span></div></div>
             </div>
         </div>
     </section>
 
     <!-- Android App Development for Atlanta Businesses Moving Existing Services to Mobile -->
-    <section class="section-gap">
+    <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Android App Development for Atlanta Businesses Moving <span class="text-crimson">Existing Services to Mobile</span></h2>
+                <h2 class="svc-h2">Android App Development for Atlanta Businesses <span class="text-crimson">Moving Existing Services to Mobile</span></h2>
                 <p class="svc-intro p-xsm">You may already have a process that works through your website, phone, email, or staff. The question is whether part of it should be easier through an Android app.</p>
             </div>
             <div class="row g-4">
@@ -136,102 +136,102 @@
     </section>
 
     <!-- Android Apps for Atlanta Businesses With Field Teams -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Android Apps for Atlanta Businesses With <span class="text-crimson">Field Teams</span></h2>
                 <p class="svc-intro p-xsm">Employees who spend most of their day away from the office need information while working with customers. Depending on the business, this could include:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Customer details</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Job information</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Appointment schedules</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Service records</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Task updates</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Photos</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Notes</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Customer details</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Job information</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Appointment schedules</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Service records</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Task updates</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Photos</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Notes</span></div></div>
             </div>
         </div>
     </section>
 
     <!-- Android App Development Company Atlanta Businesses Can Connect With Existing Software -->
-    <section class="section-gap">
+    <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Android App Development Company Atlanta Businesses Can Connect With <span class="text-crimson">Existing Software</span></h2>
+                <h2 class="svc-h2">Android App Development Company Atlanta Businesses Can <span class="text-crimson">Connect With Existing Software</span></h2>
                 <p class="svc-intro p-xsm">The Android app should fit into your existing setup rather than create another disconnected process. It may exchange information with:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Your website</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>CRM</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Ecommerce platform</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Booking system</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Payment platform</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Customer database</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Inventory system</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Your website</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>CRM</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Ecommerce platform</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Booking system</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Payment platform</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Customer database</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Inventory system</span></div></div>
             </div>
-            <div class="svc-callout"><p class="p-16">We first understand what information needs to move between systems and who needs access to it.</p></div>
+            <div class="svc-callout is-plain"><p class="p-16">We first understand what information needs to move between systems and who needs access to it.</p></div>
         </div>
     </section>
 
     <!-- Android Apps for Atlanta Businesses With an Existing Website -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Android Apps for Atlanta Businesses With an <span class="text-crimson">Existing Website</span></h2>
                 <p class="svc-intro p-xsm">Your website keeps handling search traffic, business information, and new enquiries. The app can focus on actions existing customers perform more often:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Managing an account</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Booking</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Ordering</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Tracking</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Reordering</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Making payments</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Managing an account</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Booking</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Ordering</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Tracking</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Reordering</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Making payments</span></div></div>
             </div>
-            <div class="svc-callout"><p class="p-16">This gives the app a clear role instead of turning every website page into a mobile screen.</p></div>
+            <div class="svc-callout is-plain"><p class="p-16">This gives the app a clear role instead of turning every website page into a mobile screen.</p></div>
         </div>
     </section>
 
     <!-- Android App Development Atlanta for Businesses Expanding Their Customer Experience -->
-    <section class="section-gap">
+    <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Android App Development Atlanta for Businesses Expanding <span class="text-crimson">Their Customer Experience</span></h2>
+                <h2 class="svc-h2">Android App Development Atlanta for Businesses <span class="text-crimson">Expanding Their Customer Experience</span></h2>
                 <p class="svc-intro p-xsm">A person may first discover your business through Google, local search, an ad, social media, or your website. After becoming a customer, they need a quicker way to interact. Your app can support that through:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Customer accounts</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Repeat purchases</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Bookings</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Service requests</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Order updates</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Customer notifications</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Customer accounts</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Repeat purchases</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Bookings</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Service requests</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Order updates</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Customer notifications</span></div></div>
             </div>
         </div>
     </section>
 
     <!-- Improve an Existing Android App Around What Atlanta Customers Actually Use -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Improve an Existing Android App Around What <span class="text-crimson">Atlanta Customers Actually Use</span></h2>
+                <h2 class="svc-h2">Improve an Existing Android App Around <span class="text-crimson">What Atlanta Customers Actually Use</span></h2>
                 <p class="svc-intro p-xsm">You may have added services, changed your process, or introduced systems the original app was never designed for. Instead of replacing everything, we look at:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Frequently used screens</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Customer journeys</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Account areas</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Booking flows</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Ordering flows</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Service requests</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Frequently used screens</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Customer journeys</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Account areas</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Booking flows</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Ordering flows</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Service requests</span></div></div>
             </div>
-            <div class="svc-callout"><p class="p-16">The work then focuses on the parts of the app that need to change.</p></div>
+            <div class="svc-callout is-plain"><p class="p-16">The work then focuses on the parts of the app that need to change.</p></div>
         </div>
     </section>
 
     <!-- Android App Developer Atlanta Businesses Can Bring In Before Development Starts -->
-    <section class="section-gap">
+    <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Android App Developer Atlanta Businesses Can Bring In <span class="text-crimson">Before Development Starts</span></h2>
@@ -263,44 +263,44 @@
     </section>
 
     <!-- How We Approach an Android App Project for an Atlanta Business -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">How We Approach an Android App Project for an <span class="text-crimson">Atlanta Business</span></h2>
+                <h2 class="svc-h2">How We <span class="text-crimson">Approach an Android App Project</span> for an Atlanta Business</h2>
             </div>
             <div class="row g-4">
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">01</span></div>
+                    <div class="svc-step-label">Step 1</div>
                     <div class="svc-card-title p-xsm">Understand the Customer Journey</div>
                     <p class="p-16">How customers discover, contact, buy from, book with, or receive services from you.</p>
                 </div></div>
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">02</span></div>
+                    <div class="svc-step-label">Step 2</div>
                     <div class="svc-card-title p-xsm">Find the Mobile Opportunity</div>
                     <p class="p-16">Which part of that journey makes sense to move into an Android app.</p>
                 </div></div>
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">03</span></div>
+                    <div class="svc-step-label">Step 3</div>
                     <div class="svc-card-title p-xsm">Define the Users and Actions</div>
                     <p class="p-16">Who will use the app and what they need to accomplish.</p>
                 </div></div>
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">04</span></div>
+                    <div class="svc-step-label">Step 4</div>
                     <div class="svc-card-title p-xsm">Map the Required Experience</div>
                     <p class="p-16">The main screens and actions organized around user needs.</p>
                 </div></div>
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">05</span></div>
+                    <div class="svc-step-label">Step 5</div>
                     <div class="svc-card-title p-xsm">Plan the Business Connections</div>
                     <p class="p-16">The websites, software, and databases the app needs to work with.</p>
                 </div></div>
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">06</span></div>
+                    <div class="svc-step-label">Step 6</div>
                     <div class="svc-card-title p-xsm">Build Around the Requirements</div>
                     <p class="p-16">Development follows the business requirements defined for the project.</p>
                 </div></div>
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">07</span></div>
+                    <div class="svc-step-label">Step 7</div>
                     <div class="svc-card-title p-xsm">Review and Improve</div>
                     <p class="p-16">We review the key customer and employee flows and refine them.</p>
                 </div></div>
@@ -314,10 +314,10 @@
             <div class="svc-why">
                 <div class="svc-why-img"><img src="assets/images/services/ios-app-development-atlanta/why.webp" alt="App developers"></div>
                 <div class="svc-why-body">
-                    <h2 class="svc-h2">Why Choose Iynix Digital for <span class="text-crimson">Android App Development in Atlanta?</span></h2>
+                    <h2 class="svc-h2"><span class="text-crimson">Why Choose Iynix Digital</span> for Android App Development in Atlanta?</h2>
                     <p class="p-16">Your app should make sense for your customers and your business. We bring design, development, and digital marketing experience together so the app fits your wider digital strategy.</p>
                     <p class="p-16">Businesses work with us for:</p>
-                    <ul class="p-16"><li>Business-focused app planning</li><li>App design and development</li><li>UI and UX support</li><li>Customer journey planning</li><li>Existing app improvements</li><li>Business system integrations</li><li>Mobile experiences for different business models</li><li>Marketing and website integration</li><li>Ongoing development support</li><li>Clear project communication</li></ul>
+                    <ul class="p-16 svc-checks"><li>Business-focused app planning</li><li>App design and development</li><li>UI and UX support</li><li>Customer journey planning</li><li>Existing app improvements</li><li>Business system integrations</li><li>Mobile experiences for different business models</li><li>Marketing and website integration</li><li>Ongoing development support</li><li>Clear project communication</li></ul>
                 </div>
             </div>
         </div>
@@ -325,10 +325,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Businesses Say About Working With Iynix';
+    $testimonials_heading = 'What Businesses Say About <span class="text-crimson">Working With Iynix</span>';
     $testimonials_subheading = 'Businesses trust us to build apps around how they actually work.';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
     <!-- CTA SECTION -->

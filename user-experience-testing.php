@@ -93,7 +93,7 @@
             <div class="ss-a-heading ppc-main-heading text-center">
                 <h2 class="fw-semibold">
                     Are Visitors Leaving
-                    <span class="text-crimson">Your Website Without Taking Action?</span>
+                    Your <span class="text-crimson">Website Without Taking Action?</span>
                 </h2>
                 <div class="text-center">
                 <p class="fw-medium mt-4 p-xsm text-center ppc-struggling-size">If your website is hard to use, visitors often leave before viewing your products or services.
@@ -228,7 +228,7 @@
 
 
     <!-- Our complete UX testing services section start  -->
-    <section class="section-gap ppc-complete-wrap">
+    <section class="section-gap ppc-complete-wrap fx-white">
         <div class="new-container">
             <div class="row g-3">
                 <div class="col-lg-12 col-md-12">
@@ -415,7 +415,7 @@
 
 
     <!-- How does Iynix improve user experience section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
@@ -673,10 +673,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Do Clients Say About Our User Experience Testing?';
+    $testimonials_heading = '<span class="text-crimson">What Do Clients Say</span> About Our User Experience Testing?';
     $testimonials_subheading = 'Businesses trust our user experience testing services because they provide clear insights into how customers interact with their websites.';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 

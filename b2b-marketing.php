@@ -28,13 +28,13 @@
     <!-- Hero Section -->
     <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/b2b-marketing/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
-            <div class="container d-flex flex-column justify-content-center hero-banner-text m-0" style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Grow Your Business With Smart <span class="text-crimson">B2B Marketing Services</span></h1>
+            <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
+                <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Grow Your Business</span> With Smart B2B Marketing Services</h1>
                 <p class="fw-medium text-light">Reach the right businesses, generate more qualified leads, and increase your sales with our result-driven B2B marketing services.</p>
                 <p class="fw-medium text-light">We help businesses connect with decision-makers through SEO, content marketing, paid advertising, and lead generation strategies that deliver real results.</p>
-                <div class="container d-flex gap-3 flex-wrap">
-                    <button class="btn btn-secondary mt-5" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Marketing Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent mt-5" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to Our Experts</button></a>
+                <div class="d-flex gap-3 flex-wrap mt-5">
+                    <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Marketing Audit</button>
+                    <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to Our Experts</button>
                 </div>
             </div>
         </div>
@@ -51,14 +51,14 @@
                 <p class="svc-sub p-text-21">You may be facing problems like:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Not getting enough business leads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Website traffic is low</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Competitors rank higher on Google</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Your website gets visitors, but very few enquiries</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Paid ads cost too much but don’t bring results</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Your marketing doesn’t give a good return on investment</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Not getting enough business leads</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Website traffic is low</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Competitors rank higher on Google</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Your website gets visitors, but very few enquiries</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Paid ads cost too much but don’t bring results</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Your marketing doesn’t give a good return on investment</span></div></div>
             </div>
-            <div class="svc-callout is-plain"><p class="p-16">If this sounds familiar, don’t worry. Our team is here to help.</p></div>
+            <div class="svc-callout"><p class="p-16">If this sounds familiar, don’t worry. Our team is here to help.</p></div>
         </div>
     </section>
 
@@ -66,7 +66,7 @@
     <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">B2B Marketing Services That Help <span class="text-crimson">Your Business Grow</span></h2>
+                <h2 class="svc-h2"><span class="text-crimson">B2B Marketing Services</span> That Help Your Business Grow</h2>
                 <p class="svc-intro p-xsm">Growing a business is not just about getting more website visitors. You need to reach the right people, build trust, and turn visitors into customers.</p>
                 <p class="svc-intro p-xsm">At Iynix Digital, we create simple and effective business-to-business marketing strategies based on your business goals. From SEO and content marketing to paid advertising and lead generation, we use the right marketing channels to help your business grow.</p>
                 <p class="svc-intro p-xsm">Whether you’re a startup, SaaS company, manufacturer, or service provider, our team creates a B2B marketing strategy that delivers real business results.</p>
@@ -76,21 +76,21 @@
     </section>
 
     <!-- Stats -->
-    <section class="ppc-stats-section">
+    <section class="section-gap svc-dark">
         <div class="new-container">
-            <div class="ppc-stats-wrap">
-                <div class="text-center pt-5"><h2 class="svc-h2">Our Performance <span class="text-crimson">Metrics</span></h2></div>
-                <div class="row g-0 justify-content-center">
-                    <div class="col-lg-4 col-6"><div class="ppc-stat-item"><h2>500K+</h2><p class="accent">QUALIFIED BUSINESS LEADS</p></div></div>
-                    <div class="col-lg-4 col-6"><div class="ppc-stat-item"><h2>95M+</h2><p class="accent">ORGANIC WEBSITE VISITORS</p></div></div>
-                    <div class="col-lg-4 col-6"><div class="ppc-stat-item"><h2>500+</h2><p class="accent">SUCCESSFUL CAMPAIGNS MANAGED</p></div></div>
-                </div>
+            <div class="svc-head text-center">
+                <h2 class="svc-h2">Our <span class="text-crimson">Performance Metrics</span></h2>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6"><div class="svc-stat-box"><div class="svc-stat-num">500K+</div><p class="svc-stat-label p-16">Qualified Business Leads</p></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-stat-box"><div class="svc-stat-num">95M+</div><p class="svc-stat-label p-16">Organic Website Visitors</p></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-stat-box"><div class="svc-stat-num">500+</div><p class="svc-stat-label p-16">Successful Campaigns Managed</p></div></div>
             </div>
         </div>
     </section>
 
     <!-- Our B2B Marketing Services -->
-    <section class="section-gap">
+    <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Our <span class="text-crimson">B2B Marketing Services</span></h2>
@@ -133,7 +133,7 @@
     </section>
 
     <!-- Why Your Business Needs B2B Marketing? -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Why Your Business Needs <span class="text-crimson">B2B Marketing?</span></h2>
@@ -141,14 +141,14 @@
                 <p class="svc-sub p-text-21">With our B2B marketing services, you can:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Generate more qualified leads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Reach business decision-makers</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Increase website traffic</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Improve Google rankings</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Build trust with potential customers</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Increase sales opportunities</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Improve marketing ROI</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Grow your business faster</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Generate more qualified leads</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Reach business decision-makers</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Increase website traffic</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve Google rankings</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Build trust with potential customers</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Increase sales opportunities</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve marketing ROI</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Grow your business faster</span></div></div>
             </div>
         </div>
     </section>
@@ -162,31 +162,31 @@
                 <p class="svc-sub p-text-21">We use AI to:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Understand customer behavior</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Create personalized marketing campaigns</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Improve ad performance</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Analyze campaign performance faster</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Understand customer behavior</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Create personalized marketing campaigns</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve ad performance</span></div></div>
+                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Analyze campaign performance faster</span></div></div>
             </div>
         </div>
     </section>
 
     <!-- How Does Iynix Digital Help Grow Your Business? -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap svc-dark">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">How Does Iynix Digital Help <span class="text-crimson">Grow Your Business?</span></h2>
                 <p class="svc-intro p-xsm">Our process focuses on three simple steps.</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">1. Attract the Right Audience</div>
                     <ul class="p-16"><li>SEO</li><li>Content Marketing</li><li>Google Ads</li><li>LinkedIn Marketing</li></ul>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">2. Convert Visitors Into Leads</div>
                     <ul class="p-16"><li>Landing Page Optimization</li><li>Strong Call-to-Actions</li><li>CRO</li><li>Better User Experience</li></ul>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">3. Turn Leads Into Customers</div>
                     <ul class="p-16"><li>Email Marketing</li><li>Lead Nurturing</li><li>Remarketing</li><li>Performance Tracking</li></ul>
                 </div></div>
@@ -198,29 +198,29 @@
     <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Our B2B <span class="text-crimson">Marketing Process</span></h2>
+                <h2 class="svc-h2">Our <span class="text-crimson">B2B Marketing Process</span></h2>
             </div>
             <div class="row g-4">
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Week 1–2</span><span class="svc-num">01</span></div>
+                    <div class="svc-step-label">Week 1–2</div>
                     <div class="svc-card-title p-xsm">Business Research</div>
                     <p class="p-16">We understand your business, competitors, target audience, and current marketing performance.</p>
                     <ul class="p-16"><li>Website audit</li><li>Competitor research</li><li>Keyword research</li></ul>
                 </div></div>
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Week 3–4</span><span class="svc-num">02</span></div>
+                    <div class="svc-step-label">Week 3–4</div>
                     <div class="svc-card-title p-xsm">Strategy Planning</div>
                     <p class="p-16">We create a custom B2B marketing strategy based on your business goals.</p>
                     <ul class="p-16"><li>Marketing roadmap</li><li>Audience planning</li><li>Campaign planning</li></ul>
                 </div></div>
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Week 5–6</span><span class="svc-num">03</span></div>
+                    <div class="svc-step-label">Week 5–6</div>
                     <div class="svc-card-title p-xsm">Campaign Launch</div>
                     <p class="p-16">We launch SEO, advertising, and content marketing campaigns.</p>
                     <ul class="p-16"><li>SEO implementation</li><li>Paid advertising</li><li>Content publishing</li></ul>
                 </div></div>
                 <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Week 7–8</span><span class="svc-num">04</span></div>
+                    <div class="svc-step-label">Week 7–8</div>
                     <div class="svc-card-title p-xsm">Optimization &amp; Growth</div>
                     <p class="p-16">We monitor performance and improve campaigns for better results.</p>
                     <ul class="p-16"><li>Performance tracking</li><li>Campaign optimization</li><li>ROI improvement</li></ul>
@@ -237,33 +237,33 @@
                 <div class="svc-why-body">
                     <h2 class="svc-h2">Why Choose Iynix Digital as Your <span class="text-crimson">B2B Agency?</span></h2>
                     <p class="p-16">Businesses choose us because we focus on delivering measurable growth.</p>
-                    <ul class="p-16"><li>Experienced marketing professionals</li><li>Customized marketing strategies</li><li>AI-powered marketing solutions</li><li>Transparent reporting</li><li>Data-driven decisions</li><li>Dedicated support</li><li>Long-term business growth</li><li>Results-focused approach</li></ul>
+                    <ul class="p-16 svc-checks"><li>Experienced marketing professionals</li><li>Customized marketing strategies</li><li>AI-powered marketing solutions</li><li>Transparent reporting</li><li>Data-driven decisions</li><li>Dedicated support</li><li>Long-term business growth</li><li>Results-focused approach</li></ul>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Advanced Tools We Use -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Advanced <span class="text-crimson">Tools We Use</span></h2>
+                <h2 class="svc-h2"><span class="text-crimson">Advanced Tools</span> We Use</h2>
                 <p class="svc-intro p-xsm">We use industry-leading tools to analyze performance, improve campaigns, and deliver better marketing results.</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Social Media Management Tools</div>
                     <ul class="p-16"><li>Meta Business Suite</li><li>Hootsuite</li><li>Buffer</li><li>Sprout Social</li></ul>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Analytics &amp; Reporting Tools</div>
                     <ul class="p-16"><li>Google Analytics</li><li>Looker Studio</li><li>Meta Insights</li><li>LinkedIn Analytics</li></ul>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Creative Tools</div>
                     <ul class="p-16"><li>Canva</li><li>Adobe Creative Suite</li><li>CapCut</li><li>Figma</li></ul>
                 </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-3 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">AI-Powered Marketing Tools</div>
                     <ul class="p-16"><li>ChatGPT</li><li>Jasper</li><li>SEMrush</li><li>Brandwatch</li></ul>
                 </div></div>
@@ -273,10 +273,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our B2B Marketing Services?';
+    $testimonials_heading = 'What <span class="text-crimson">Clients Say</span> About Our B2B Marketing Services?';
     $testimonials_subheading = 'Businesses trust us to bring in qualified leads and real pipeline growth. See what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
     <!-- CTA SECTION -->
@@ -284,7 +285,7 @@
         <div class="container">
             <div class="ss-cta-box text-center">
                 <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Let’s Build a B2B Marketing Strategy <span class="text-crimson">That Delivers Results</span></h2>
+                <h2 class="ss-cta-heading mb-3">Let’s Build a <span class="text-crimson">B2B Marketing Strategy</span> That Delivers Results</h2>
                 <p class="ss-cta-text mx-auto">Whether you want more leads, better visibility, or higher sales, our team is ready to help your business grow.</p>
                 <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
                     <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Marketing Audit</button>

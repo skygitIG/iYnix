@@ -313,7 +313,7 @@
             <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-black">Our <span class="text-crimson">End-to-End Flutter App Development </span> Services</h2>
+                <h2 class="fw-bold text-black">Our End-to-End <span class="text-crimson">Flutter App Development</span>  Services</h2>
                 <p class="pt-2 fw-normal p-16">Every successful mobile application begins with the right strategy. Our complete Flutter app development service covers every phase of development, ensuring your application is ready to perform from day one.</p>
             </div>
             </div>
@@ -848,10 +848,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Flutter App Development Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Flutter App Development Services?';
     $testimonials_subheading = 'Businesses trust us to build fast, reliable Flutter apps that work beautifully on Android and iOS. See what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 

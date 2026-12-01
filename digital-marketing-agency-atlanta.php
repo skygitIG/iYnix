@@ -28,13 +28,13 @@
     <!-- Hero Section -->
     <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/digital-marketing-agency-atlanta/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
-            <div class="container d-flex flex-column justify-content-center hero-banner-text m-0" style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Digital Marketing Agency in Atlanta That Helps You <span class="text-crimson">Get Found and Get Leads</span></h1>
+            <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
+                <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Digital Marketing Agency in Atlanta</span> That Helps You Get Found and Get Leads</h1>
                 <p class="fw-medium text-light">Your customers are already searching for businesses like yours. The question is whether they find you or a competitor.</p>
                 <p class="fw-medium text-light">Iynix Digital is a digital marketing agency in Atlanta helping businesses improve their online presence, reach local customers, and turn online searches into enquiries and sales. We look at your business, your customers, your service area, and your current marketing before planning the work.</p>
-                <div class="container d-flex gap-3 flex-wrap">
-                    <button class="btn btn-secondary mt-5" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Marketing Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent mt-5" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Speak With Our Team</button></a>
+                <div class="d-flex gap-3 flex-wrap mt-5">
+                    <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Marketing Audit</button>
+                    <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Speak With Our Team</button>
                 </div>
             </div>
         </div>
@@ -49,14 +49,14 @@
                 <p class="svc-sub p-text-21">Common problems include:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Your business doesn’t show up in local searches</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Competitors appear above you on Google Maps</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Website traffic doesn’t turn into calls or forms</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Ad spend without clear results</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Few or outdated Google reviews</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Social media that doesn’t bring in customers</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Your business doesn’t show up in local searches</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Competitors appear above you on Google Maps</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Website traffic doesn’t turn into calls or forms</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Ad spend without clear results</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Few or outdated Google reviews</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Social media that doesn’t bring in customers</span></div></div>
             </div>
-            <div class="svc-callout is-plain"><p class="p-16">These problems need different fixes. We first identify where your current marketing loses potential customers.</p></div>
+            <div class="svc-callout"><p class="p-16">These problems need different fixes. We first identify where your current marketing loses potential customers.</p></div>
         </div>
     </section>
 
@@ -64,28 +64,28 @@
     <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Atlanta Is a Competitive Market. <span class="text-crimson">Your Marketing Needs a Clear Focus.</span></h2>
+                <h2 class="svc-h2">Atlanta Is a <span class="text-crimson">Competitive Market</span>. Your Marketing Needs a Clear Focus.</h2>
                 <p class="svc-intro p-xsm">Atlanta has a large mix of local businesses, national brands, startups, ecommerce companies, professional firms, and service providers. A broad marketing plan does not fit every business.</p>
                 <p class="svc-intro p-xsm">A company serving customers across Metro Atlanta needs a different plan from a business selling products across the United States.</p>
                 <p class="svc-sub p-text-21">Your marketing plan should account for:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Your location</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Your service area</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Your customer type</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Local search demand</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Competitor activity</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Your sales process</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Your average customer value</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Your current traffic sources</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Your advertising budget</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Your location</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Your service area</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Your customer type</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Local search demand</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Competitor activity</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Your sales process</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Your average customer value</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Your current traffic sources</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Your advertising budget</span></div></div>
             </div>
             <img src="assets/images/services/digital-marketing-agency-atlanta/wide.webp" class="svc-wide-img mt-5" alt="Atlanta skyline">
         </div>
     </section>
 
     <!-- Where Your Customers Look for You Online -->
-    <section class="section-gap">
+    <section class="section-gap svc-dark">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Where Your Customers <span class="text-crimson">Look for You Online</span></h2>
@@ -94,21 +94,21 @@
                 <p class="svc-sub p-text-21">We work across:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Google Search</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Google Maps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Paid search</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Social platforms</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Your website</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Email</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Content</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Online directories</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Google Search</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Google Maps</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Paid search</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Social platforms</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Your website</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Email</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Content</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Online directories</span></div></div>
             </div>
-            <div class="svc-callout"><p class="p-16">The goal is to connect these touchpoints with your wider business goals.</p></div>
+            <div class="svc-callout is-plain"><p class="p-16">The goal is to connect these touchpoints with your wider business goals.</p></div>
         </div>
     </section>
 
     <!-- Get More From Atlanta Local Searches -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Get More From <span class="text-crimson">Atlanta Local Searches</span></h2>
@@ -117,21 +117,21 @@
                 <p class="svc-sub p-text-21">We work on:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Google Business Profile</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Local landing pages</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Atlanta service keywords</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Location-based website content</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Local citations</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Review signals</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Internal linking</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>On-page SEO</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Local search tracking</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Google Business Profile</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Local landing pages</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Atlanta service keywords</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Location-based website content</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Local citations</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Review signals</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Internal linking</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>On-page SEO</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Local search tracking</span></div></div>
             </div>
         </div>
     </section>
 
     <!-- Turn Google Searches Into Business Enquiries -->
-    <section class="section-gap">
+    <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Turn Google Searches Into <span class="text-crimson">Business Enquiries</span></h2>
@@ -139,63 +139,63 @@
                 <p class="svc-sub p-text-21">We review your:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Service pages</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Landing pages</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Contact forms</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Phone calls to action</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Navigation</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Page structure</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Lead forms</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Mobile experience</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Service pages</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Landing pages</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Contact forms</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Phone calls to action</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Navigation</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Page structure</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Lead forms</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile experience</span></div></div>
             </div>
-            <div class="svc-callout"><p class="p-16">We then identify areas where visitors drop off and make practical changes.</p></div>
+            <div class="svc-callout is-plain"><p class="p-16">We then identify areas where visitors drop off and make practical changes.</p></div>
         </div>
     </section>
 
     <!-- Paid Advertising for Atlanta Customers -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Paid Advertising for <span class="text-crimson">Atlanta Customers</span></h2>
+                <h2 class="svc-h2"><span class="text-crimson">Paid Advertising</span> for Atlanta Customers</h2>
                 <p class="svc-intro p-xsm">Paid search puts your business in front of people searching for specific products and services. Our PPC campaigns focus on relevant searches, locations, audiences, landing pages, and conversion tracking.</p>
                 <p class="svc-sub p-text-21">Campaign work includes:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Google Ads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Search campaigns</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Remarketing</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Keyword research</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Ad testing</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Location targeting</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Landing page reviews</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Conversion tracking</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Campaign reporting</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Google Ads</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Search campaigns</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Remarketing</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Keyword research</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Ad testing</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Location targeting</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Landing page reviews</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Conversion tracking</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Campaign reporting</span></div></div>
             </div>
         </div>
     </section>
 
     <!-- Build a Stronger Local Presence Beyond Google -->
-    <section class="section-gap">
+    <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Build a Stronger Local Presence <span class="text-crimson">Beyond Google</span></h2>
+                <h2 class="svc-h2">Build a <span class="text-crimson">Stronger Local Presence</span> Beyond Google</h2>
                 <p class="svc-intro p-xsm">People also use social platforms to research businesses and products. Your social presence should give people a reason to visit your website, contact your business, or remember your brand.</p>
                 <p class="svc-sub p-text-21">We help with:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Content planning</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Social posts</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Audience targeting</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Paid social</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Profile management</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Content promotion</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Performance tracking</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Content planning</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Social posts</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Audience targeting</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Paid social</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Profile management</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Content promotion</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Performance tracking</span></div></div>
             </div>
         </div>
     </section>
 
     <!-- Your Website Should Support Your Marketing -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">Your Website Should <span class="text-crimson">Support Your Marketing</span></h2>
@@ -204,70 +204,70 @@
                 <p class="svc-sub p-text-21">Our work includes:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Business websites</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Service websites</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Landing pages</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Ecommerce stores</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>WordPress websites</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Shopify websites</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Mobile layouts</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Lead-focused pages</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Business websites</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Service websites</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Landing pages</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Ecommerce stores</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>WordPress websites</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Shopify websites</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile layouts</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Lead-focused pages</span></div></div>
             </div>
         </div>
     </section>
 
     <!-- Content Based on What Your Customers Search -->
-    <section class="section-gap">
+    <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Content Based on What <span class="text-crimson">Your Customers Search</span></h2>
+                <h2 class="svc-h2">Content Based on <span class="text-crimson">What Your Customers Search</span></h2>
                 <p class="svc-intro p-xsm">Your customers ask questions before they buy. Those questions give your business opportunities to attract useful search traffic.</p>
                 <p class="svc-sub p-text-21">We create:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Service pages</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Location pages</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Blog articles</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Landing pages</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Buying guides</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Case studies</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Website copy</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Content plans</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Service pages</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Location pages</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Blog articles</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Landing pages</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Buying guides</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Case studies</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Website copy</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Content plans</span></div></div>
             </div>
-            <div class="svc-callout"><p class="p-16">Each piece targets a specific audience or search need.</p></div>
+            <div class="svc-callout is-plain"><p class="p-16">Each piece targets a specific audience or search need.</p></div>
         </div>
     </section>
 
     <!-- We Work With a Practical Plan for Your Atlanta Business! -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">We Work With a Practical Plan for <span class="text-crimson">Your Atlanta Business!</span></h2>
+                <h2 class="svc-h2">We Work With a <span class="text-crimson">Practical Plan</span> for Your Atlanta Business!</h2>
                 <p class="svc-intro p-xsm">We do not start by adding every possible marketing channel. We first look at where your business stands.</p>
             </div>
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">01</span></div>
+                    <div class="svc-step-label">Step 1</div>
                     <div class="svc-card-title p-xsm">Check Your Current Visibility</div>
                     <p class="p-16">We review your website, Google presence, rankings, traffic, advertising, content, and conversion paths.</p>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">02</span></div>
+                    <div class="svc-step-label">Step 2</div>
                     <div class="svc-card-title p-xsm">Find Local Search Opportunities</div>
                     <p class="p-16">We research searches connected to your services and the areas you serve.</p>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">03</span></div>
+                    <div class="svc-step-label">Step 3</div>
                     <div class="svc-card-title p-xsm">Set Marketing Priorities</div>
                     <p class="p-16">We decide which areas need attention first based on your goals and current performance.</p>
                 </div></div>
                 <div class="col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">04</span></div>
+                    <div class="svc-step-label">Step 4</div>
                     <div class="svc-card-title p-xsm">Start the Work</div>
                     <p class="p-16">Our team works on the agreed SEO, paid advertising, content, website, local search, or social media tasks.</p>
                 </div></div>
                 <div class="col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">05</span></div>
+                    <div class="svc-step-label">Step 5</div>
                     <div class="svc-card-title p-xsm">Measure Leads and Sales</div>
                     <p class="p-16">We track the numbers linked to your campaign and review where improvements are needed.</p>
                 </div></div>
@@ -276,40 +276,40 @@
     </section>
 
     <!-- A Digital Marketing Company in Atlanta for Different Business Models -->
-    <section class="section-gap">
+    <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">A Digital Marketing Company in Atlanta for <span class="text-crimson">Different Business Models</span></h2>
                 <p class="svc-intro p-xsm">Your marketing needs depend on how you make money. We support businesses such as:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Home service companies</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Healthcare businesses</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Professional services</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Construction companies</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Ecommerce brands</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Technology companies</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>B2B businesses</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Beauty brands</span></div></div>
-                <div class="col-md-6"><div class="svc-item is-plain p-16"><span>Real estate businesses</span></div></div>
-                <div class="col-md-6"><div class="svc-item is-plain p-16"><span>Local service providers</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Home service companies</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Healthcare businesses</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Professional services</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Construction companies</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Ecommerce brands</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Technology companies</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>B2B businesses</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Beauty brands</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Real estate businesses</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Local service providers</span></div></div>
             </div>
         </div>
     </section>
 
     <!-- When Your Business Needs More Than Traffic -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap svc-dark">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">When Your Business Needs <span class="text-crimson">More Than Traffic</span></h2>
                 <p class="svc-intro p-xsm">More website visitors do not always mean more customers. A campaign needs to attract people who fit your target market.</p>
             </div>
             <div class="row g-4">
-                <div class="col-md-6"><div class="svc-card is-white">
+                <div class="col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">For Lead Generation Businesses</div>
                     <ul class="p-16"><li>Relevant search terms</li><li>Location targeting</li><li>Landing page quality</li><li>Lead forms</li><li>Call tracking</li></ul>
                 </div></div>
-                <div class="col-md-6"><div class="svc-card is-white">
+                <div class="col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">For Ecommerce Businesses</div>
                     <ul class="p-16"><li>Product searches</li><li>Shopping traffic</li><li>Product pages</li><li>Paid campaigns</li><li>Checkout experience</li></ul>
                 </div></div>
@@ -326,38 +326,45 @@
                 <p class="svc-sub p-text-21">We track relevant data such as:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Organic traffic</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Search rankings</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Ad clicks</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Cost per lead</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Conversion rate</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Lead volume</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Calls and form fills</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Revenue from campaigns</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Organic traffic</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Search rankings</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Ad clicks</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Cost per lead</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Conversion rate</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Lead volume</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Calls and form fills</span></div></div>
+                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Revenue from campaigns</span></div></div>
             </div>
-            <div class="svc-callout"><p class="p-16">This helps you see which activities need more attention and which ones need changes.</p></div>
+            <div class="svc-callout is-plain"><p class="p-16">This helps you see which activities need more attention and which ones need changes.</p></div>
         </div>
     </section>
 
     <!-- What You Get When You Work With Our Digital Marketing Agency in Atlanta -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/shared/photos/why-choose-team.webp" alt="Iynix Digital team working together"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2">What You Get When You Work With Our <span class="text-crimson">Digital Marketing Agency in Atlanta</span></h2>
-                    <ul class="p-16"><li>A marketing plan based on your business</li><li>Local search support</li><li>SEO and paid advertising expertise</li><li>Website and landing page support</li><li>Content support</li><li>Campaign tracking</li><li>Regular reporting</li><li>A team working across connected marketing channels</li></ul>
-                </div>
+            <div class="svc-head">
+                <h2 class="svc-h2">What You Get When You Work With Our <span class="text-crimson">Digital Marketing Agency in Atlanta</span></h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>A marketing plan based on your business</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Local search support</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>SEO and paid advertising expertise</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Website and landing page support</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Content support</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Campaign tracking</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Regular reporting</span></div></div>
+                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>A team working across connected marketing channels</span></div></div>
             </div>
         </div>
     </section>
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'See What Our Clients Say!';
+    $testimonials_heading = 'See What <span class="text-crimson">Our Clients Say</span>!';
     $testimonials_subheading = 'Businesses trust us to bring in more local customers and better leads.';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
     <!-- CTA SECTION -->
@@ -365,7 +372,7 @@
         <div class="container">
             <div class="ss-cta-box text-center">
                 <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Start With a Free Review of Your <span class="text-crimson">Online Presence</span></h2>
+                <h2 class="ss-cta-heading mb-3">Start With a <span class="text-crimson">Free Review</span> of Your Online Presence</h2>
                 <p class="ss-cta-text mx-auto mb-2">You do not need to guess where your marketing is falling short. Our free marketing audit looks at your website, search presence, traffic, advertising, and conversion opportunities.</p>
                 <p class="ss-cta-text mx-auto">You get a clearer picture of what needs attention before deciding on the next step.</p>
                 <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">

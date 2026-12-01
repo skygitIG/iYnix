@@ -92,9 +92,9 @@
         <div class="new-container">
             <div class="ss-a-heading ppc-main-heading text-center">
                 <h2 class="fw-semibold">
-                    Is Your Ecommerce Store Struggling to Generate
+                    Is Your <span class="text-crimson">Ecommerce Store Struggling</span> to Generate
                     <br>
-                    <span class="text-crimson">Consistent Sales?</span>
+                    Consistent Sales?
                 </h2>
                 <div class="text-center">
                 <p class="fw-medium mt-4 p-xsm text-center ppc-struggling-size">Many online stores attract visitors but fail to convert them into customers.
@@ -176,8 +176,8 @@
         <div class="new-container">
             <div class="ss-a-heading">
                 <h2 class="fw-semibold">
-                    Ecommerce Marketing Services Built for
-                    <span class="text-crimson">Sustainable Growth</span>
+                    <span class="text-crimson">Ecommerce Marketing Services</span> Built for
+                    Sustainable Growth
                 </h2>
             </div>
 
@@ -210,7 +210,7 @@
             <div class="row g-3">
                 <div class="ss-a-heading text-center">
                 <h2 class="fw-semibold ppc-matter">
-                   Our Ecommerce <span class="text-crimson">Performance Metrics</span>
+                   Our <span class="text-crimson">Ecommerce</span> Performance Metrics
                 </h2>
                 <p class="fw-medium mt-4 ppc-result p-xsm">We focus on delivering measurable growth that directly impacts your bottom line.
                 </p>
@@ -248,7 +248,7 @@
 
 
     <!-- Benefits of working with ecommerce agency section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
@@ -289,11 +289,11 @@
 
 
     <!-- Why ecommerce marketing matters section start  -->
-    <section class="section-gap ppc-smarter-campaign">
+    <section class="section-gap ppc-smarter-campaign fx-white">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-black">Why <span class="text-crimson">Ecommerce Marketing Matters?</span></h2>
+                <h2 class="fw-bold text-black">Why <span class="text-crimson">Ecommerce Marketing</span> Matters?</h2>
                 <p class="pt-2 fw-normal p-16">Customers research products online before making purchasing decisions. A strong ecommerce marketing strategy ensures your products appear where customers are searching, browsing, and shopping.</p>
                 <p class="pt-4 fw-bold p-16"><i>Our strategies help businesses:</i></p>
             </div>
@@ -334,7 +334,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-crimson">Advanced Ecommerce Marketing <span class="text-black">Powered by Data and AI</span></h2>
+                <h2 class="fw-bold">Advanced <span class="text-crimson">Ecommerce Marketing</span> Powered by Data and AI</h2>
                 <p class="pt-2 fw-normal p-16">Modern ecommerce success depends on understanding customer behavior and making smarter marketing decisions.</p>
             </div>
             </div>
@@ -528,7 +528,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">Our <span class="text-crimson">Ecommerce Marketing Process</span></h2>
+                <h2 class="fw-bold text-black">Our Ecommerce <span class="text-crimson">Marketing Process</span></h2>
             </div>
             </div>
 
@@ -623,7 +623,7 @@
                 </div>
                 <div class="why-choose-us">
                     <h2 class="mb-3 fw-semibold text-black">
-                        Why Choose Iynix Digital As Your <span class="text-crimson">
+                        Why Choose Iynix Digital As <span class="text-crimson">Your 
                             Ecommerce Agency?</span></h2>
                     <ul class="ss-b-list p-16 mb-4">
                         <li>Experienced Ecommerce Marketing Specialists</li>
@@ -743,10 +743,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Ecommerce Marketing Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Ecommerce Marketing Services?';
     $testimonials_subheading = 'Our clients trust us to deliver growth-focused ecommerce marketing campaigns that generate real business results. Let you see what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 

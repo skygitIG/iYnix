@@ -33,7 +33,7 @@
 
             <div class="container d-flex flex-column justify-content-center hero-banner-text m-0"
                 style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-crimson h1-sm fw-bold">Build Android and iOS Apps Faster with a Trusted <span class="text-light">  React Native App Development Company</span>
+                <h1 class="mt-4 my-3 dt h1-sm fw-bold">Build Android and iOS Apps Faster with a Trusted <span class="text-light">  <span class="text-crimson">React Native App Development Company</span></span>
                 </h1>
                 <p class="fw-medium text-light">Your customers expect a fast, smooth, and reliable mobile experience. You need an app that works well on Android and iOS without spending time and money on two separate projects.
                 Our React Native app development services help you launch high-quality mobile applications from a single codebase. Whether you are a startup building your first product or an established business expanding your digital services, we develop mobile apps that support your goals today and scale as your business grows.
@@ -133,8 +133,8 @@
                 <div class="col-lg-4 col-md-6 col-sm-6">
                   <div class="drive-business-box">
                     <img class="ppc-number" src="assets/images/icons/checkicon.svg" alt="">
-                    <p class="fw-bolder p-xsm mt-3">Large Ecosystem and Community</p>
-                    <p class="ppc-box-description mt-3">Backed by Meta and a huge developer community, React Native offers thousands of ready-made libraries and tools that speed up development.</p>
+                    <p class="fw-bolder p-xsm mt-3">Simpler Updates and Maintenance</p>
+                    <p class="ppc-box-description mt-3">With one shared codebase, bug fixes and new features reach Android and iOS users together, which keeps long-term maintenance simpler and cheaper.</p>
                   </div>  
                 </div>
 
@@ -575,10 +575,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our React Native App Development Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our React Native App Development Services?';
     $testimonials_subheading = 'Businesses trust us to build reliable React Native apps that work smoothly on Android and iOS. See what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 

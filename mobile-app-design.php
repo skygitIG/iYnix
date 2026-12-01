@@ -66,7 +66,7 @@
     </section>
 
     <!-- An App Design Company That Starts With the User (White) -->
-    <section class="section-gap sec-white">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="svc-head">
                 <h2 class="svc-h2">An <span class="text-crimson">App Design Company</span> That Starts With the User</h2>
@@ -138,7 +138,7 @@
                     <li><img src="assets/images/icons/svc/double-check.svg" alt=""><span>Lower the cost of later changes</span></li>
                 </ul>
             </div>
-            <div class="mad-callout-left"><p class="p-16">Working with an experienced social media marketing agency for small businesses and enterprise brands ensures your campaigns are optimized for growth and profitability.</p></div>
+            <div class="mad-callout-left"><p class="p-16">A well-designed app saves time and money for both your users and your development team.</p></div>
         </div>
     </section>
 
@@ -187,7 +187,7 @@
     <section class="section-gap sec-white">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Types of <span class="text-crimson">Mobile Apps</span> We Design</h2>
+                <h2 class="svc-h2">Types of <span class="text-crimson">Mobile Apps We Design</span></h2>
                 <p class="svc-intro p-xsm">We design apps for different industries and business models, including:</p>
             </div>
             <div class="row g-4">
@@ -316,10 +316,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our App Design Services';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our App Design Services';
     $testimonials_subheading = 'Some businesses come to us with an app idea. Others already have an app but know the experience could be better. We work with both and focus on making the product easier for people to use.';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
     <!-- CTA SECTION -->
@@ -327,7 +328,7 @@
         <div class="container">
             <div class="ss-cta-box text-center">
                 <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Have an <span class="text-crimson">App Idea?</span></h2>
+                <h2 class="ss-cta-heading mb-3">Have <span class="text-crimson">an App</span> Idea?</h2>
                 <p class="ss-cta-text mx-auto mb-2">You do not need to have every screen figured out before speaking with a designer.</p>
                 <p class="ss-cta-text mx-auto">Tell us what the app needs to do, who will use it, and what you want to achieve. We can help turn that idea into user flows, screens, and a working prototype.</p>
                 <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">

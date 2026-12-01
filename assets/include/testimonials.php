@@ -10,8 +10,9 @@ if (!isset($testimonials_heading)) {
 if (!isset($testimonials_subheading)) {
     $testimonials_subheading = 'Reviews from our satisfied clients';
 }
+// $testimonials_bg = 'grey' gives the #f7f7f7 section with white cards (Figma).
 ?>
-<section class="rev-slider-section section-gap-top">
+<section class="rev-slider-section section-gap-top<?php echo (isset($testimonials_bg) && $testimonials_bg === 'grey') ? ' is-grey' : ''; ?>">
     <div class="container">
 
         <h2 class="mb-3 fw-semibold text-black text-center"><?php echo $testimonials_heading; ?></h2>

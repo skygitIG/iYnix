@@ -33,7 +33,7 @@
 
             <div class="container d-flex flex-column justify-content-center hero-banner-text m-0"
                 style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Page Speed Optimization Services That Improve Rankings, Traffic &amp; <span class="text-crimson">Conversions</span>
+                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Page Speed Optimization Services</span> That Improve Rankings, Traffic &amp; Conversions
                 </h1>
                 <p class="fw-medium text-light">A slow website drives visitors away, lowers search rankings, and reduces conversions. Our page speed optimization services help businesses improve website performance, reduce loading times, and create a faster experience across desktop and mobile devices.
                 </p>
@@ -94,7 +94,7 @@
         <div class="new-container">
             <div class="ss-a-heading ppc-main-heading text-center">
                 <h2 class="fw-semibold">
-                    Is Poor <span class="text-crimson">Website Performance Hurting Your Business?</span>
+                    Is <span class="text-crimson">Poor Website Performance</span> Hurting Your Business?
                 </h2>
                 <div class="text-center">
                 <p class="fw-medium mt-4 p-xsm text-center ppc-struggling-size">If your website loads slowly, visitors often leave before viewing your products or services.
@@ -176,8 +176,8 @@
         <div class="new-container">
             <div class="ss-a-heading">
                 <h2 class="fw-semibold">
-                    Professional Page Speed Optimization Services for
-                    <span class="text-crimson">Faster Websites</span>
+                    <span class="text-crimson">Professional Page Speed Optimization Services</span> for
+                    Faster Websites
                 </h2>
             </div>
 
@@ -211,7 +211,7 @@
             <div class="row g-3">
                 <div class="ss-a-heading text-center">
                 <h2 class="fw-semibold ppc-matter">
-                   The <span class="text-crimson">Results We Have Delivered!</span>
+                   <span class="text-crimson">The Results</span> We Have Delivered!
                 </h2>
                 <p class="fw-medium mt-4 ppc-result p-xsm">We focus on measurable improvements that help businesses grow online.
                 </p>
@@ -253,7 +253,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-black">Why Page Speed Optimization Matters for <span class="text-crimson">Your Business?</span></h2>
+                <h2 class="fw-bold text-black">Why <span class="text-crimson">Page Speed Optimization Matters</span> for Your Business?</h2>
                 <p class="pt-2 fw-normal p-16">Consumers expect websites to load quickly. When a website takes too long to load, visitors often leave before interacting with your content.</p>
                 <p class="pt-4 fw-bold p-16"><i>A fast website helps you:</i></p>
             </div>
@@ -294,7 +294,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-crimson">How Website Speed Optimization <span class="text-black">Improves User Experience?</span></h2>
+                <h2 class="fw-bold">How <span class="text-crimson">Website Speed Optimization Improves</span> User Experience?</h2>
                 <p class="pt-2 fw-normal p-16">Visitors want information immediately. Slow websites create frustration and increase abandonment rates.</p>
                 <p class="pt-4 fw-bold p-16"><i>Website speed optimization improves:</i></p>
             </div>
@@ -329,7 +329,7 @@
 
 
     <!-- How page speed optimization helps SEO section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
@@ -372,7 +372,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-crimson">AI-Powered Website Speed Optimization <span class="text-black">for Better Performance</span></h2>
+                <h2 class="fw-bold"><span class="text-crimson">AI-Powered</span> Website Speed Optimization for Better Performance</h2>
                 <p class="pt-2 fw-normal p-16">Modern website optimization requires more than basic adjustments.</p>
                 <p class="pt-2 fw-normal p-16">Our specialists combine advanced tools, technical expertise, and data analysis to identify the exact issues affecting your website.</p>
                 <p class="pt-4 fw-bold p-16"><i>We use technology and performance data to:</i></p>
@@ -410,7 +410,7 @@
 
 
     <!-- Common website performance issues section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
@@ -514,11 +514,11 @@
 
 
     <!-- Our complete site speed optimization services section start  -->
-    <section class="section-gap ppc-complete-wrap">
+    <section class="section-gap ppc-complete-wrap fx-white">
         <div class="new-container">
             <div class="row g-3">
                 <div class="col-lg-12 col-md-12">
-                    <h2 class="fw-bold text-crimson">Our <span class="text-black">Complete Site Speed Optimization Services</span></h2>
+                    <h2 class="fw-bold">Our Complete <span class="text-crimson">Site Speed Optimization</span> Services</h2>
                 </div>
 
                 <div class="row g-4 mt-5">
@@ -621,11 +621,11 @@
 
 
     <!-- Improve performance without redesigning section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-black">How Do We Help Improve Website Performance <span class="text-crimson">Without Redesigning Your Website?</span></h2>
+                <h2 class="fw-bold text-black">How Do We Help Improve <span class="text-crimson">Website Performance</span> Without Redesigning Your Website?</h2>
                 <p class="pt-2 fw-normal p-16">Many businesses assume they need a new website to improve performance.</p>
                 <p class="pt-2 fw-normal p-16">In most cases, targeted website speed optimization delivers major improvements without requiring a complete redesign.</p>
                 <p class="pt-4 fw-bold p-16"><i>We focus on:</i></p>
@@ -661,11 +661,11 @@
 
 
     <!-- Site speed optimization process section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-dark">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">How Our Site Speed Optimization Process <span class="text-crimson">Improves Website Performance?</span></h2>
+                <h2 class="fw-bold text-white">How Our <span class="text-crimson">Site Speed Optimization Process</span> Improves Website Performance?</h2>
             </div>
             </div>
 
@@ -736,7 +736,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">Our Site Speed <span class="text-crimson">Optimization Framework</span></h2>
+                <h2 class="fw-bold text-black">Our Site <span class="text-crimson">Speed Optimization</span> Framework</h2>
             </div>
             </div>
 
@@ -854,10 +854,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Page Speed Optimization Service?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Page Speed Optimization Service?';
     $testimonials_subheading = 'Businesses trust us to improve website speed, user experience, and search performance. Let you see what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 

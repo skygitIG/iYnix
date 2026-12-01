@@ -137,18 +137,18 @@
         <div class="psinv-box">
             <h3 class="psinv-label">Benefits Include:</h3>
             <ul class="psinv-list">
-                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Discover high-intent content opportunities</li>
-                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Identify trending topics</li>
-                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Analyze competitor content strategies</li>
-                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Predict content performance</li>
-                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Improve content optimization</li>
-                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Personalize audience messaging</li>
-                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Enhance content distribution strategies</li>
-                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Enhance content distribution strategies</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Precise audience targeting</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Fast, measurable results</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Flexible budgets</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Retargeting interested visitors</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Lead forms inside the platform</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Visual, scroll-stopping formats</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Detailed performance data</li>
+                <li class="psinv-item"><i class="bi bi-check2-all psinv-icon"></i>Easy testing and scaling</li>
             </ul>
         </div>
 
-        <p class="psinv-outro">Partnering with the best social media marketing agency ensures every advertising dollar works harder for your business.</p>
+        <p class="psinv-outro">Partnering with an experienced social media ad agency makes every advertising dollar work harder for your business.</p>
     </div>
 </section>
 
@@ -178,19 +178,17 @@
     <section class="psai-section section-gap">
     <div class="psai-inner">
         <h2 class="psai-heading">AI-Powered <span class="psai-accent">Social Media Advertising</span> Optimization</h2>
-        <p class="psai-intro">Our HARO link building service works for businesses across many industries.</p>
+        <p class="psai-intro">We combine the platforms’ machine learning with our own analysis to spend your budget where it performs best.</p>
 
         <div class="psai-box">
-            <h3 class="psai-label">We Help:</h3>
+            <h3 class="psai-label">We use AI and automation to:</h3>
             <ul class="psai-list">
-                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>100% White Hat Link Building</li>
-                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Manual Outreach &amp; Editorial Placements</li>
-                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Relevant, High-Authority Backlinks</li>
-                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Relevant, High-Authority Backlinks</li>
-                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Natural Anchor Text Strategy</li>
-                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Regular Backlink Quality Monitoring</li>
-                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Google-Compliant SEO Practices</li>
-                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Google-Compliant SEO Practices</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Find high-converting audiences</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Test creatives and copy faster</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Optimize bids and budgets</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Predict campaign performance</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Spot creative fatigue early</li>
+                <li class="psai-item"><i class="bi bi-check2-all psai-icon"></i>Personalize ad messaging</li>
             </ul>
         </div>
     </div>
@@ -200,7 +198,7 @@
     <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Our Social Media <span class="text-crimson">Advertising Services</span></h2>
+                <h2 class="svc-h2">Our <span class="text-crimson">Social Media Advertising Services</span></h2>
             </div>
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
@@ -394,10 +392,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Social Media Advertising Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Social Media Advertising Services?';
     $testimonials_subheading = 'Businesses trust us to turn their ad budgets into leads and sales they can measure. See what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
     <!-- CTA SECTION -->

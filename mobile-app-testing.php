@@ -683,7 +683,7 @@
     <!-- Our site speed optimization framework section end  -->
 
     <!-- How page speed optimization helps SEO section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             
 
@@ -744,7 +744,7 @@
 
 
     <!-- How page speed optimization helps SEO section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             
 
@@ -773,10 +773,11 @@ Testing should start during development and continue as new features are added. 
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Mobile App Testing Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Mobile App Testing Services?';
     $testimonials_subheading = 'Businesses trust us to find bugs early, improve app stability, and launch with confidence. See what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 

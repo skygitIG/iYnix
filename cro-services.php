@@ -33,7 +33,7 @@
 
             <div class="container d-flex flex-column justify-content-center hero-banner-text m-0"
                 style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Conversion Rate Optimization Services That Turn More Visitors Into <span class="text-crimson">Paying Customers</span>
+                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Conversion Rate Optimization</span> Services That Turn More Visitors Into Paying Customers
                 </h1>
                 <p class="fw-medium text-light">Getting traffic is only half the battle. Our conversion rate optimization service helps you convert more website visitors into leads, sales, and customers without increasing your marketing budget. Using data, user behavior analysis, A/B testing, and AI conversion rate optimization, we remove friction from your website and maximize every visitor's value.
                 </p>
@@ -175,8 +175,8 @@
         <div class="new-container">
             <div class="ss-a-heading">
                 <h2 class="fw-semibold">
-                    Data Driven Conversion Rate Optimization That
-                    <span class="text-crimson">Delivers More Revenue</span>
+                    <span class="text-crimson">Data Driven Conversion Rate Optimization</span> That
+                    Delivers More Revenue
                 </h2>
             </div>
 
@@ -209,7 +209,7 @@
             <div class="row g-3">
                 <div class="ss-a-heading text-center">
                 <h2 class="fw-semibold ppc-matter">
-                   Our Conversion <span class="text-crimson">Optimization Results</span>
+                   Our Conversion Optimization Results
                 </h2>
                 <p class="fw-medium mt-4 ppc-result p-xsm">We believe every optimization should produce measurable business growth.
                 </p>
@@ -255,11 +255,11 @@
 
 
     <!-- Our conversion rate optimization services section start  -->
-    <section class="section-gap ppc-complete-wrap">
+    <section class="section-gap ppc-complete-wrap fx-white">
         <div class="new-container">
             <div class="row g-3">
                 <div class="col-lg-12 col-md-12">
-                    <h2 class="fw-bold text-crimson">Our <span class="text-black">Conversion Rate Optimization Services</span></h2>
+                    <h2 class="fw-bold">Our <span class="text-crimson">Conversion Rate Optimization</span> Services</h2>
                 </div>
 
                 <div class="row g-4 mt-5">
@@ -395,7 +395,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-crimson">Smarter Conversion Optimization <span class="text-black">With AI</span></h2>
+                <h2 class="fw-bold">Smarter Conversion Optimization <span class="text-crimson">With AI</span></h2>
                 <p class="pt-2 fw-normal p-16">Modern CRO is no longer based on guesswork. As an AI powered conversion rate optimization agency, we combine human expertise with intelligent automation to deliver faster and more accurate improvements.</p>
             </div>
             </div>
@@ -426,11 +426,11 @@
 
 
     <!-- How does our CRO service work section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">How Does Our <span class="text-crimson">Conversion Rate Optimization Service Work?</span></h2>
+                <h2 class="fw-bold text-black">How Does Our <span class="text-crimson">Conversion Rate Optimization Service</span> Work?</h2>
             </div>
             </div>
 
@@ -499,30 +499,35 @@
 
     <!-- Why choose Us SECTION -->
     <section class="section-gap">
-        <div class="container">
-            <div
-                class="container d-flex align-items-center gap-0 align-items-stretch flex-sm-column-reverse flex-column-reverse flex-lg-row">
+        <div class="new-container">
+            <div class="row">
+                <div class="ppc-service-headings">
+                <h2 class="fw-bold text-black">Why Do Businesses <span class="text-crimson">Trust Our CRO Experts?</span></h2>
+                <p class="pt-2 fw-normal p-16">Choosing the right conversion rate agency can significantly impact your online growth. Here's why businesses work with us:</p>
+            </div>
+            </div>
 
-                <div class="why-choose-us-img p-0">
-                    <img src="assets/images/shared/photos/Still-Confused.png" class="img-fluid" alt="">
+            <div class="row g-3 mt-2">
+                <div class="col-lg-6 col-md-6">
+                    <div class="ppc-checkicon">
+                        <ul>
+                            <li class="fw-medium mt-3 p-xsm ppc-text"><img src="assets/images/icons/icon-check.svg" alt=""> <span><strong>Experienced conversion rate experts</strong></span></li>
+                            <li class="fw-medium mt-3 p-xsm ppc-text"><img src="assets/images/icons/icon-check.svg" alt=""> <span><strong>Proven data driven methodology</strong></span></li>
+                            <li class="fw-medium mt-3 p-xsm ppc-text"><img src="assets/images/icons/icon-check.svg" alt=""> <span><strong>AI powered optimization</strong></span></li>
+                            <li class="fw-medium mt-3 p-xsm ppc-text"><img src="assets/images/icons/icon-check.svg" alt=""> <span><strong>Custom CRO strategies</strong></span></li>
+                            <li class="fw-medium mt-3 p-xsm ppc-text"><img src="assets/images/icons/icon-check.svg" alt=""> <span><strong>Continuous A/B testing</strong></span></li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="why-choose-us">
-                    <h2 class="mb-3 fw-semibold text-black">
-                        Why Do Businesses Trust Our <span class="text-crimson">
-                            CRO Experts?</span></h2>
-                    <p class="p-16 mb-3">Choosing the right conversion rate agency can significantly impact your online growth. Here's why businesses work with us:</p>
-                    <ul class="ss-b-list p-16 mb-4">
-                        <li>Experienced conversion rate experts</li>
-                        <li>Proven data driven methodology</li>
-                        <li>AI powered optimization</li>
-                        <li>Custom CRO strategies</li>
-                        <li>Continuous A/B testing</li>
-                        <li>Transparent reporting</li>
-                        <li>Industry-leading CRO tools</li>
-                        <li>Focus on measurable ROI</li>
-                        <li>Dedicated optimization specialists</li>
-                    </ul>
-
+                <div class="col-lg-6 col-md-6">
+                    <div class="ppc-checkicon">
+                        <ul>
+                            <li class="fw-medium mt-3 p-xsm ppc-text"><img src="assets/images/icons/icon-check.svg" alt=""> <span><strong>Transparent reporting</strong></span></li>
+                            <li class="fw-medium mt-3 p-xsm ppc-text"><img src="assets/images/icons/icon-check.svg" alt=""> <span><strong>Industry-leading CRO tools</strong></span></li>
+                            <li class="fw-medium mt-3 p-xsm ppc-text"><img src="assets/images/icons/icon-check.svg" alt=""> <span><strong>Focus on measurable ROI</strong></span></li>
+                            <li class="fw-medium mt-3 p-xsm ppc-text"><img src="assets/images/icons/icon-check.svg" alt=""> <span><strong>Dedicated optimization specialists</strong></span></li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
@@ -696,10 +701,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Conversion Rate Optimization Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Conversion Rate Optimization Services?';
     $testimonials_subheading = 'Businesses trust our conversion rate optimization agency because we focus on measurable revenue growth, not vanity metrics. Let you see what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 

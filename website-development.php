@@ -33,7 +33,7 @@
 
             <div class="container d-flex flex-column justify-content-center hero-banner-text m-0"
                 style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Build High-Performing Websites With a Leading <span class="text-crimson">Website Development Company</span>
+                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Build High-Performing Websites With a <span class="text-crimson">Leading Website Development Company</span>
                 </h1>
                 <p class="fw-medium text-light">Your website is more than just an online presence; it's your most valuable digital asset. As a trusted website development company, we create fast, secure, responsive, and conversion-focused websites that help businesses generate leads, increase sales, and strengthen their online brand.
                 </p>
@@ -101,7 +101,7 @@
         <div class="new-container">
             <div class="ss-a-heading ppc-main-heading text-center">
                 <h2 class="fw-semibold">
-                    Is Your <span class="text-crimson">Website Holding Your Business Back?</span>
+                    Is Your <span class="text-crimson">Website</span> Holding Your Business Back?
                 </h2>
                 <div class="text-center">
                 <p class="fw-medium mt-4 p-xsm text-center ppc-struggling-size">Many businesses lose valuable customers because their websites fail to provide a great user experience or rank well on search engines.
@@ -244,7 +244,7 @@
             <div class="row g-3">
                 <div class="ss-a-heading text-center">
                 <h2 class="fw-semibold ppc-matter">
-                   Our Website <span class="text-crimson">Development Performance Metrics</span>
+                   Our <span class="text-crimson">Website Development</span> Performance Metrics
                 </h2>
             </div>
             </div>
@@ -582,7 +582,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">Website <span class="text-crimson">Solutions for Every Industry</span></h2>
+                <h2 class="fw-bold text-black"><span class="text-crimson">Website Solutions</span> for Every Industry</h2>
                 <p class="pt-2 fw-normal p-xsm">Our website building agency develops industry-specific websites that align with your audience and business objectives.</p>
             </div>
             </div>
@@ -692,7 +692,7 @@
 
 
     <!-- Best practices section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
@@ -745,7 +745,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">How Do We Build Websites <span class="text-crimson">That Drive Business Growth?</span></h2>
+                <h2 class="fw-bold text-black">How Do <span class="text-crimson">We Build Websites</span> That Drive Business Growth?</h2>
             </div>
             </div>
 
@@ -900,10 +900,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Website Design Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Website Design Services?';
     $testimonials_subheading = 'Businesses choose our website development company because we focus on delivering measurable business outcomes, not just visually appealing websites. Let you see what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 
@@ -917,7 +918,7 @@
                 </div>
                 <h2 class="ss-cta-heading mb-3">
                     Ready to Build a Website <br>
-                    <span class="text-crimson">That Grows Your Business?</span>
+                    That <span class="text-crimson">Grows Your Business?</span>
                 </h2>
                 <p class="ss-cta-subheading mb-2">A professionally designed website can become your most valuable marketing asset.</p>
                 <p class="ss-cta-text mx-auto">Partner with a trusted website development agency to build a fast, secure, SEO-friendly website that attracts customers and drives measurable business growth.

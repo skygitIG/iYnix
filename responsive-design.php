@@ -28,13 +28,13 @@
     <!-- Hero Section -->
     <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/responsive-design/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
-            <div class="container d-flex flex-column justify-content-center hero-banner-text m-0" style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Responsive Web Design for a Better Experience <span class="text-crimson">on Every Screen</span></h1>
+            <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
+                <h1 class="my-3 dt text-light h1-sm fw-bold">Responsive Web Design for a <span class="text-crimson">Better Experience on Every Screen</span></h1>
                 <p class="fw-medium text-light">Your website may look great on a desktop and still be frustrating to use on a phone. Small text, awkward menus, oversized images, or buttons that are hard to tap can quickly turn visitors away.</p>
                 <p class="fw-medium text-light">Our responsive design services help you avoid these problems. We design websites that adjust to phones, tablets, laptops, and desktop screens without losing the look or usability of the site.</p>
-                <div class="container d-flex gap-3 flex-wrap">
-                    <button class="btn btn-secondary mt-5" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Responsive Design Consultation</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent mt-5" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Web Design Expert</button></a>
+                <div class="d-flex gap-3 flex-wrap mt-5">
+                    <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Responsive Design Consultation</button>
+                    <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Web Design Expert</button>
                 </div>
             </div>
         </div>
@@ -46,22 +46,22 @@
     <section class="section-gap">
         <div class="new-container">
             <div class="svc-head text-center">
-                <h2 class="svc-h2">Does Your Website Look <span class="text-crimson">Right on a Phone?</span></h2>
+                <h2 class="svc-h2">Does Your Website <span class="text-crimson">Look Right on a Phone?</span></h2>
                 <p class="svc-intro p-xsm">Open your website on a phone and check it yourself. Can you read everything easily? Can you tap the buttons? Can you find the menu without thinking about it?</p>
                 <p class="svc-intro p-xsm">If the answer is no, your visitors may be having the same problem.</p>
                 <p class="svc-sub p-text-21">Common issues include:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Text that feels too small</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Buttons that are difficult to tap</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Images going outside the screen</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Menus that are confusing on mobile</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Pages that need horizontal scrolling</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Forms that are uncomfortable to fill out</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Slow-loading mobile pages</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Content getting pushed too far down</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Different layouts behaving badly on tablets</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/alert.svg" alt=""></span><span>Important information being hard to find</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Text that feels too small</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Buttons that are difficult to tap</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Images going outside the screen</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Menus that are confusing on mobile</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Pages that need horizontal scrolling</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Forms that are uncomfortable to fill out</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Slow-loading mobile pages</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Content getting pushed too far down</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Different layouts behaving badly on tablets</span></div></div>
+                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Important information being hard to find</span></div></div>
             </div>
             <div class="svc-callout is-plain"><p class="p-16">These small problems add up. A visitor who cannot use your website comfortably may simply close it and move on.</p></div>
         </div>
@@ -71,22 +71,22 @@
     <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Responsive Web Design That <span class="text-crimson">Adapts to Real Users</span></h2>
+                <h2 class="svc-h2">Responsive Web Design <span class="text-crimson">That Adapts to Real Users</span></h2>
                 <p class="svc-intro p-xsm">Responsive web design is not about squeezing a desktop page onto a phone.</p>
                 <p class="svc-intro p-xsm">A good responsive site changes where needed. Columns can stack, images can resize, menus can change, and buttons can become easier to tap. The content stays useful without making the visitor work for it.</p>
                 <p class="svc-intro p-xsm">As a responsive web design company, we look at your website from the user’s side before deciding how the layout should behave.</p>
                 <p class="svc-sub p-text-21">We work on:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Flexible page layouts</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Mobile navigation menus</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Readable typography</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Responsive images</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Tap-friendly buttons</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Mobile-friendly forms</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Content order on small screens</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Tablet layouts</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Mobile page speed</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Flexible page layouts</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile navigation menus</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Readable typography</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Responsive images</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Tap-friendly buttons</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile-friendly forms</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Content order on small screens</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Tablet layouts</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile page speed</span></div></div>
             </div>
         </div>
     </section>
@@ -95,23 +95,23 @@
     <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Why Does <span class="text-crimson">Responsive Design Matter?</span></h2>
+                <h2 class="svc-h2">Why Does Responsive <span class="text-crimson">Design Matter?</span></h2>
                 <p class="svc-intro p-xsm">Think about the last time you opened a website on your phone and had to zoom in just to read something. Most people will not spend long trying to figure it out.</p>
                 <p class="svc-intro p-xsm">A responsive website removes that friction.</p>
                 <p class="svc-sub p-text-21">It can help you provide:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Easier mobile browsing</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Cleaner page layouts</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Simple navigation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Better readability</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Consistent branding</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Easier form completion</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Better engagement</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Fewer mobile usability issues</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>A smoother experience across devices</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Easier mobile browsing</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Cleaner page layouts</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Simple navigation</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Better readability</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Consistent branding</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Easier form completion</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Better engagement</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Fewer mobile usability issues</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>A smoother experience across devices</span></div></div>
             </div>
-            <div class="svc-callout"><p class="p-16">There is also a practical benefit. You can manage one website instead of maintaining separate desktop and mobile versions.</p></div>
+            <div class="svc-callout is-plain"><p class="p-16">There is also a practical benefit. You can manage one website instead of maintaining separate desktop and mobile versions.</p></div>
         </div>
     </section>
 
@@ -122,59 +122,59 @@
                 <h2 class="svc-h2">Our <span class="text-crimson">Responsive Design Services</span></h2>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Responsive Web Design</div>
                     <p class="p-16">We design pages that can change with the screen instead of forcing one fixed layout everywhere.</p>
                     <p class="p-16">For example, a three-column section on desktop may become one column on a phone. A large menu may turn into a compact mobile menu. Images can scale down without losing their purpose.</p>
                     <p class="p-16 svc-lead">We pay attention to:</p>
                     <ul class="p-16"><li>Page layouts</li><li>Content order</li><li>Typography</li><li>Images</li><li>Buttons</li><li>Forms</li><li>Navigation</li><li>Spacing</li></ul>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Mobile Responsive Web Design</div>
                     <p class="p-16">A phone does not give users much space. That changes how a page should be designed.</p>
                     <p class="p-16">We keep important information easy to see and make common actions simple to complete.</p>
                     <p class="p-16 svc-lead">This may involve:</p>
                     <ul class="p-16"><li>Cleaner mobile menus</li><li>Larger tap areas</li><li>Better text sizing</li><li>Shorter content blocks</li><li>Mobile-friendly forms</li><li>Proper image sizing</li><li>Easy-to-find CTAs</li><li>Better spacing</li></ul>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Responsive Website Design Service</div>
                     <p class="p-16">Building a new website? We can plan the responsive experience before the first page is designed.</p>
                     <p class="p-16 svc-lead">We consider how your content will behave on:</p>
                     <ul class="p-16"><li>Smartphones</li><li>Tablets</li><li>Laptops</li><li>Desktop monitors</li></ul>
                     <p class="p-16">This saves you from making expensive layout fixes after development.</p>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Responsive Web Development</div>
                     <p class="p-16">A responsive design still needs solid development behind it.</p>
                     <p class="p-16">Our responsive web development work turns the approved designs into working pages that adjust properly as the screen changes.</p>
                     <p class="p-16 svc-lead">We handle:</p>
                     <ul class="p-16"><li>Flexible layouts</li><li>Responsive components</li><li>Mobile menus</li><li>Image behavior</li><li>Browser compatibility</li><li>Screen-size testing</li><li>Mobile performance</li><li>Front-end improvements</li></ul>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Mobile-Friendly Web Design</div>
                     <p class="p-16">Mobile-friendly web design is about removing little frustrations.</p>
                     <p class="p-16">Visitors should not have to pinch the screen to read a heading. They should not need to zoom in before tapping a form field.</p>
                     <p class="p-16">We look at these details throughout the design instead of treating mobile as a final step.</p>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Responsive Site Design</div>
                     <p class="p-16">Before designing a page, we think about what happens when the available space gets smaller.</p>
                     <p class="p-16">Where will the navigation go? Which content should come first? How should the images behave? What happens to a wide table?</p>
                     <p class="p-16">Answering these questions early leads to a much cleaner responsive site.</p>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Responsive Website Redesign</div>
                     <p class="p-16">If your existing website was built years ago, there is a good chance it was designed around desktop screens.</p>
                     <p class="p-16">We can update it without throwing away everything that already works.</p>
                     <p class="p-16 svc-lead">A responsive redesign may include:</p>
                     <ul class="p-16"><li>New mobile layouts</li><li>Better navigation</li><li>Cleaner page structure</li><li>Improved typography</li><li>Responsive images</li><li>Mobile-friendly forms</li><li>Better spacing</li><li>Faster page loading</li></ul>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Responsive UI Design</div>
                     <p class="p-16">A button that works well on a desktop may not feel right on a phone. The same applies to menus, forms, cards, tables, and other interface elements.</p>
                     <p class="p-16">We adjust these details so the interface remains comfortable to use at different sizes.</p>
                 </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-white">
+                <div class="col-lg-4 col-md-6"><div class="svc-card">
                     <div class="svc-card-title p-xsm">Responsive Website Optimization</div>
                     <p class="p-16">Already have a responsive site but still seeing problems?</p>
                     <p class="p-16">We can check the website on different devices and look for things that are easy to miss during normal desktop browsing.</p>
@@ -209,10 +209,10 @@
     </section>
 
     <!-- Responsive Design for Different Businesses -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">Responsive Design for <span class="text-crimson">Different Businesses</span></h2>
+                <h2 class="svc-h2">Responsive Design <span class="text-crimson">for Different Businesses</span></h2>
                 <p class="svc-intro p-xsm">The right layout depends on what your business does and what your visitors need to do on the website.</p>
                 <p class="svc-intro p-xsm">We have worked with websites in areas such as:</p>
             </div>
@@ -234,62 +234,62 @@
     </section>
 
     <!-- How We Keep Responsive Websites Easy to Use -->
-    <section class="section-gap">
+    <section class="section-gap svc-grey">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">How We Keep Responsive Websites <span class="text-crimson">Easy to Use</span></h2>
+                <h2 class="svc-h2">How We Keep Responsive <span class="text-crimson">Websites Easy to Use</span></h2>
                 <p class="svc-intro p-xsm">We do not follow a single layout and force every website into it.</p>
                 <p class="svc-intro p-xsm">Instead, we pay attention to a few basics:</p>
             </div>
             <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Text that is readable without zooming</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Buttons large enough to tap</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Menus that are simple on small screens</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Important content placed first</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Images that scale without breaking the layout</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Forms that are easy to complete on a phone</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>No horizontal scrolling</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Fast loading on mobile networks</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-icon-box"><img src="assets/images/icons/svc/check.svg" alt=""></span><span>Consistent design across devices</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Text that is readable without zooming</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Buttons large enough to tap</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Menus that are simple on small screens</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Important content placed first</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Images that scale without breaking the layout</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Forms that are easy to complete on a phone</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>No horizontal scrolling</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Fast loading on mobile networks</span></div></div>
+                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Consistent design across devices</span></div></div>
             </div>
-            <div class="svc-callout"><p class="p-16">The aim is simple. Someone should be able to use your website without thinking about the device they are using.</p></div>
+            <div class="svc-callout is-plain"><p class="p-16">The aim is simple. Someone should be able to use your website without thinking about the device they are using.</p></div>
         </div>
     </section>
 
     <!-- How Do We Build a Responsive Website? -->
-    <section class="section-gap svc-grey">
+    <section class="section-gap">
         <div class="new-container">
             <div class="svc-head">
-                <h2 class="svc-h2">How Do We Build a <span class="text-crimson">Responsive Website?</span></h2>
+                <h2 class="svc-h2">How Do We Build <span class="text-crimson">a Responsive Website?</span></h2>
             </div>
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">01</span></div>
+                    <div class="svc-step-label">Step 1</div>
                     <div class="svc-card-title p-xsm">Look at Your Existing Website</div>
                     <p class="p-16">We first understand your website, audience, content, and current mobile experience. If you already have a website, we look for the areas causing problems.</p>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">02</span></div>
+                    <div class="svc-step-label">Step 2</div>
                     <div class="svc-card-title p-xsm">Plan the Layout</div>
                     <p class="p-16">We decide how your pages should change as the screen gets smaller. This includes content order, navigation, images, columns, forms, and other important elements.</p>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">03</span></div>
+                    <div class="svc-step-label">Step 3</div>
                     <div class="svc-card-title p-xsm">Design the Screens</div>
                     <p class="p-16">We create the layouts and make sure the mobile, tablet, and desktop versions work together rather than looking like three different websites.</p>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">04</span></div>
+                    <div class="svc-step-label">Step 4</div>
                     <div class="svc-card-title p-xsm">Develop the Website</div>
                     <p class="p-16">Once the design is approved, our developers build the responsive layouts and interactions.</p>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">05</span></div>
+                    <div class="svc-step-label">Step 5</div>
                     <div class="svc-card-title p-xsm">Test It Properly</div>
                     <p class="p-16">We check the website at different screen sizes and look for things such as broken layouts, awkward spacing, hard-to-tap buttons, and unreadable text.</p>
                 </div></div>
                 <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="d-flex justify-content-between align-items-center mb-3"><span class="svc-tag">Step</span><span class="svc-num">06</span></div>
+                    <div class="svc-step-label">Step 6</div>
                     <div class="svc-card-title p-xsm">Launch</div>
                     <p class="p-16">After the final checks, we launch the website. We can also continue helping with updates, fixes, and improvements.</p>
                 </div></div>
@@ -298,15 +298,15 @@
     </section>
 
     <!-- Why Choose Iynix for Responsive Web Design? -->
-    <section class="section-gap">
+    <section class="section-gap svc-grey">
         <div class="new-container">
-            <div class="svc-why">
+            <div class="svc-why is-white">
                 <div class="svc-why-img"><img src="assets/images/shared/photos/why-choose-team.webp" alt="Iynix Digital team working together"></div>
                 <div class="svc-why-body">
-                    <h2 class="svc-h2">Why Choose Iynix for <span class="text-crimson">Responsive Web Design?</span></h2>
+                    <h2 class="svc-h2">Why Choose Iynix <span class="text-crimson">for Responsive Web Design?</span></h2>
                     <p class="p-16">You need a team that understands how people actually use websites on phones, tablets, and desktops, and can turn that into clean, working layouts.</p>
                     <p class="p-16">With Iynix Digital, you get:</p>
-                    <ul class="p-16"><li>Mobile-first planning</li><li>Responsive UI and UX design</li><li>Responsive web development</li><li>Real device and screen-size testing</li><li>Mobile page speed improvements</li><li>SEO-friendly structure</li><li>Conversion-focused layouts</li><li>Clear project communication</li><li>Launch support</li><li>Ongoing updates and fixes</li></ul>
+                    <ul class="p-16 svc-checks"><li>Mobile-first planning</li><li>Responsive UI and UX design</li><li>Responsive web development</li><li>Real device and screen-size testing</li><li>Mobile page speed improvements</li><li>SEO-friendly structure</li><li>Conversion-focused layouts</li><li>Clear project communication</li><li>Launch support</li><li>Ongoing updates and fixes</li></ul>
                     <p class="p-16 fw-semibold">We focus on a website that feels comfortable to use on every screen your customers use.</p>
                 </div>
             </div>
@@ -315,10 +315,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Responsive Web Design Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Responsive Web Design Services?';
     $testimonials_subheading = 'Our clients come to us when their website needs a better mobile experience, a cleaner layout, or a complete responsive redesign. See what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
     <!-- CTA SECTION -->
@@ -326,7 +327,7 @@
         <div class="container">
             <div class="ss-cta-box text-center">
                 <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Does Your Website Need a <span class="text-crimson">Responsive Makeover?</span></h2>
+                <h2 class="ss-cta-heading mb-3">Does Your Website Need <span class="text-crimson">a Responsive Makeover?</span></h2>
                 <p class="ss-cta-text mx-auto mb-2">Take a look at your website on your phone.</p>
                 <p class="ss-cta-text mx-auto mb-2">If you have to zoom, scroll sideways, hunt for the menu, or struggle to complete a form, it is probably time for an update.</p>
                 <p class="ss-cta-text mx-auto">Our responsive web design team can review your current site and show you where the experience can be improved.</p>

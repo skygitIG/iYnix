@@ -33,7 +33,7 @@
 
             <div class="container d-flex flex-column justify-content-center hero-banner-text m-0"
                 style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-crimson h1-sm fw-bold">Build Powerful iOS Apps <span class="text-light"> That Drive Business Growth</span>
+                <h1 class="mt-4 my-3 dt h1-sm fw-bold"><span class="text-crimson">Build Powerful iOS Apps</span> <span class="text-light"> That Drive Business Growth</span>
                 </h1>
                 <p class="fw-medium text-light">Turn your app idea into a high-performing iPhone and iPad application with our expert iOS app development services. We help startups, enterprises, and growing businesses build secure, scalable, and feature-rich iOS applications that deliver seamless user experiences and measurable business results.
                 </p>
@@ -791,10 +791,11 @@ future-ready.</p>
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our App Design and Development Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our iOS App Development Services?';
     $testimonials_subheading = 'Businesses choose our website and app design company because we deliver innovative mobile applications that improve user engagement, streamline business operations, and generate measurable ROI.';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 
@@ -807,8 +808,8 @@ future-ready.</p>
                     <img src="assets/images/shared/cta/Frame.svg" alt="">
                 </div>
                 <h2 class="ss-cta-heading mb-3">
-                    Let's Build an iOS App <br>
-                    <span class="text-crimson">That Sets Your Business Apart!</span>
+                    <span class="text-crimson">Let's Build an iOS App</span> <br>
+                    That Sets Your Business Apart!
                 </h2>
                
                 <p class="ss-cta-text mx-auto">Whether you're launching a new mobile application, digitizing business operations, or modernizing an existing solution, choosing the right development partner is essential for success.

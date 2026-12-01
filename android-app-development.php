@@ -617,10 +617,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our App Design and Development Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Android App Development Services?';
     $testimonials_subheading = 'Businesses choose our website and app design company because we deliver innovative mobile applications that improve user engagement, streamline business operations, and generate measurable ROI.';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 

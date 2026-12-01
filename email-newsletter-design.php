@@ -229,10 +229,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Email Newsletter Design Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Email Newsletter Design Services?';
     $testimonials_subheading = 'Businesses trust us to create newsletters their subscribers actually read and click. See what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
     <!-- CTA SECTION -->

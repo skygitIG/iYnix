@@ -92,8 +92,8 @@
         <div class="new-container">
             <div class="ss-a-heading ppc-main-heading text-center">
                 <h2 class="fw-semibold">
-                    Do You Know How Visitors
-                    <span class="text-crimson">Actually Use Your Website?</span>
+                    <span class="text-crimson">Do You Know How Visitors</span>
+                    Actually Use Your Website?
                 </h2>
                 <div class="text-center">
                 <p class="fw-medium mt-4 p-xsm text-center ppc-struggling-size">Most businesses only see what happens at the end of a visit, not what led visitors to leave without converting.
@@ -175,8 +175,8 @@
         <div class="new-container">
             <div class="ss-a-heading">
                 <h2 class="fw-semibold">
-                    User Behavior Analytics That Turns Visitor Data Into
-                    <span class="text-crimson">Business Growth</span>
+                    <span class="text-crimson">User Behavior Analytics</span> That Turns Visitor Data Into
+                    Business Growth
                 </h2>
             </div>
 
@@ -210,7 +210,7 @@
             <div class="row g-3">
                 <div class="ss-a-heading text-center">
                 <h2 class="fw-semibold ppc-matter">
-                   Helping <span class="text-crimson">Businesses Understand Their Users</span>
+                   <span class="text-crimson">Helping Businesses</span> Understand Their Users
                 </h2>
                 <p class="fw-medium mt-4 ppc-result p-xsm">We focus on measurable improvements that help businesses grow online.
                 </p>
@@ -242,11 +242,11 @@
 
 
     <!-- Our complete user behavior analytics services section start  -->
-    <section class="section-gap ppc-complete-wrap">
+    <section class="section-gap ppc-complete-wrap fx-white">
         <div class="new-container">
             <div class="row g-3">
                 <div class="col-lg-12 col-md-12">
-                    <h2 class="fw-bold text-crimson">Our Complete <span class="text-black">User Behavior Analytics Services</span></h2>
+                    <h2 class="fw-bold">Our Complete <span class="text-crimson">User Behavior Analytics Services</span></h2>
                 </div>
 
                 <div class="row g-4 mt-5">
@@ -353,7 +353,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-black">Why Does Your Business Need <span class="text-crimson">User Behavior Analytics?</span></h2>
+                <h2 class="fw-bold text-black">Why Does Your Business <span class="text-crimson">Need User Behavior Analytics?</span></h2>
                 <p class="pt-2 fw-normal p-16">Understanding how visitors behave on your website is the foundation of every effective conversion strategy. Without this insight, improvements are based on guesswork instead of real data.</p>
                 <p class="pt-4 fw-bold p-16"><i>Our insights help businesses:</i></p>
             </div>
@@ -394,7 +394,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-service-headings">
-                <h2 class="fw-bold text-crimson">Smarter User Behavior Analysis <span class="text-black">Powered by Data &amp; AI</span></h2>
+                <h2 class="fw-bold">Smarter User Behavior Analysis <span class="text-crimson">Powered by Data &amp; AI</span></h2>
                 <p class="pt-2 fw-normal p-16">Successful optimization requires understanding both your website and your visitors. We combine expert analysis with AI powered insights to uncover hidden behavior patterns.</p>
                 <p class="pt-4 fw-bold p-16"><i>Our analysis process includes:</i></p>
             </div>
@@ -429,7 +429,7 @@
 
 
     <!-- How does Iynix Digital turn visitor data into growth section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
@@ -488,7 +488,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">How We <span class="text-crimson">Analyze User Behavior on Your Website?</span></h2>
+                <h2 class="fw-bold text-black">How We <span class="text-crimson">Analyze User Behavior</span> on Your Website?</h2>
             </div>
             </div>
 
@@ -608,7 +608,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-crimson">Advanced Tools Powering Our <span class="text-black">User Behavior Analytics</span></h2>
+                <h2 class="fw-bold"><span class="text-crimson">Advanced Tools Powering</span> Our User Behavior Analytics</h2>
                 <p class="pt-2 fw-normal p-xsm">To perform comprehensive user behavior analytics, we use industry leading tracking, heatmap, and session recording tools that help uncover hidden opportunities for improving website conversions.</p>
             </div>
             </div>
@@ -679,10 +679,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Do Clients Say About Our User Behavior Analytics?';
+    $testimonials_heading = '<span class="text-crimson">What Do Clients Say</span> About Our User Behavior Analytics?';
     $testimonials_subheading = 'Businesses trust our user behavior analytics services because they provide clear insights into how customers interact with their websites.';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 

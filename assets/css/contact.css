@@ -165,3 +165,14 @@ a { text-decoration: none; }
   .ct-sub-form { flex-direction: column; }
   .ct-btn-dark { padding: 11px 18px; font-size: 14px; }
 }
+/* Live enquiry form (same LeadConnector form as the site popup) */
+.ct-form-frame { display: block; width: 100%; height: 860px; border: 0; }
+/* g-5 gutter (48px) is wider than the 20px container padding: caused 4px side-scroll on phones */
+@media (max-width: 991px) { .ct-contact .ct-container > .row { --bs-gutter-x: 40px; } }
+
+/* g-5 gutter (48px) was wider than the 20px container padding at tablet/small-laptop widths → 4px horizontal scroll. */
+@media (max-width: 1199px) {
+    .ct-container > .row.g-5 {
+        --bs-gutter-x: 2.5rem;
+    }
+}

@@ -33,7 +33,7 @@
 
             <div class="container d-flex flex-column justify-content-center hero-banner-text m-0"
                 style="max-width: 777px;">
-                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Build High-Performing Mobile Apps With Our <span class="text-crimson">App Design and Development Services</span>
+                <h1 class="mt-4 my-3 dt text-light h1-sm fw-bold">Build High-Performing Mobile Apps With <span class="text-crimson">Our App Design and Development Services</span>
                 </h1>
                 <p class="fw-medium text-light">Turn your app idea into a powerful digital product with our app design and development services. As a leading app design company, we create intuitive UI/UX designs, scalable mobile applications, and enterprise-grade solutions for startups, SMEs, and global businesses. From concept to launch, our team develops Android, iOS, and cross-platform applications that deliver exceptional user experiences and measurable business growth.
                 </p>
@@ -92,8 +92,8 @@
         <div class="new-container">
             <div class="ss-a-heading ppc-main-heading text-center">
                 <h2 class="fw-semibold">
-                    Is Your Business Missing Opportunities Because You Don't Have the
-                    <span class="text-crimson">Right Mobile App?</span>
+                    Is Your Business Missing Opportunities Because You <span class="text-crimson">Don't Have the
+                    Right Mobile App?</span>
                 </h2>
                 <div class="text-center">
                 <p class="fw-medium mt-4 p-xsm text-center ppc-struggling-size">Many businesses struggle to create mobile experiences that users actually enjoy. Common challenges include:
@@ -193,7 +193,7 @@
             <div class="row g-3">
                 <div class="ss-a-heading text-center">
                 <h2 class="fw-semibold ppc-matter">
-                   Our <span class="text-crimson">Performance Metrics</span>
+                   Our Performance Metrics
                 </h2>
                 <p class="fw-medium mt-4 ppc-result p-xsm">Our success is measured by the results we deliver.
                 </p>
@@ -225,11 +225,11 @@
 
 
     <!-- Our app design and development services section start  -->
-    <section class="section-gap ppc-complete-wrap">
+    <section class="section-gap ppc-complete-wrap fx-white">
         <div class="new-container">
             <div class="row g-3">
                 <div class="col-lg-12 col-md-12">
-                    <h2 class="fw-bold text-crimson">Our <span class="text-black">App Design and Development Services</span></h2>
+                    <h2 class="fw-bold">Our <span class="text-crimson">App Design and Development</span> Services</h2>
                 </div>
 
                 <div class="row g-4 mt-5">
@@ -354,7 +354,7 @@
 
 
     <!-- How does Iynix build successful apps section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
@@ -421,7 +421,7 @@
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings text-center">
-                <h2 class="fw-bold text-black">Our <span class="text-crimson">Step-by-Step App Development Process</span></h2>
+                <h2 class="fw-bold text-black">Our <span class="text-crimson">Step-by-Step</span> App Development Process</h2>
             </div>
             </div>
 
@@ -535,10 +535,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our App Design and Development Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our App Design and Development Services?';
     $testimonials_subheading = 'Businesses choose our website and app design company because we deliver innovative mobile applications that improve user engagement, streamline business operations, and generate measurable ROI.';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 

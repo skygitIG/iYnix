@@ -57,7 +57,7 @@ Get your app optimized for better performance and stronger user engagement.</p>
     <section class="section-gap">
         <div class="new-container">
             <div class="ss-a-heading ppc-main-heading text-center">
-                <h2 class="fw-semibold">Is Your Mobile App <span class="text-crimson">Losing Users? </span>
+                <h2 class="fw-semibold">Is Your <span class="text-crimson">Mobile App</span> Losing Users? 
                 </h2>
                 <div class="text-center">
                 <p class="fw-medium mt-4 p-xsm text-center ppc-struggling-size">Check whether your app is facing any of these problems:
@@ -466,7 +466,7 @@ Get your app optimized for better performance and stronger user engagement.</p>
     <!-- Android and iOS section end  -->
 
     <!-- We Optimize section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             <div class="row" g-3>
                 <div class="ppc-roi-headings">
@@ -634,7 +634,7 @@ Get your app optimized for better performance and stronger user engagement.</p>
     <!-- Mobile App Optimization Process section end  -->
 
     <!--  Optimize Your Mobile App section start  -->
-    <section class="section-gap">
+    <section class="section-gap fx-grey">
         <div class="new-container">
             
 
@@ -696,10 +696,11 @@ Get your app optimized for better performance and stronger user engagement.</p>
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our Mobile App Optimization Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Mobile App Optimization Services?';
     $testimonials_subheading = 'Businesses trust us to make their apps faster, easier to find, and easier to use. See what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 

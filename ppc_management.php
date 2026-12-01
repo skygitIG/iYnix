@@ -875,10 +875,11 @@
 
     <!-- Testimonials Section -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our PPC Management Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our PPC Management Services?';
     $testimonials_subheading = 'Businesses trust Iynix Digital because we focus on results.';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
     <!-- Testimonials Section End -->
 

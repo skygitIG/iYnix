@@ -239,10 +239,11 @@
 
     <!-- ================= TESTIMONIALS ================= -->
     <?php
-    $testimonials_heading = 'What Clients Say About Our HARO Link Building Services?';
+    $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our HARO Link Building Services?';
     $testimonials_subheading = 'Businesses trust us because we focus on building real authority instead of chasing short-term links. See what they said!';
+    $testimonials_bg = 'grey';
     include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
     <!-- ================= CTA ================= -->
