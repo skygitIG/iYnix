@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="assets/css/custom.css">
     <link rel="stylesheet" href="assets/css/services.css">
     <link rel="stylesheet" href="assets/css/svc.css">
+    <link rel="stylesheet" href="assets/css/fz.css">
 </head>
 
 <body class="service-page">
@@ -43,189 +44,73 @@
     <?php include 'assets/include/brands-loop.php'; ?>
 
     <!-- Finding It Difficult to Generate Quality Business Leads? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2">Finding It Difficult to Generate <span class="text-crimson">Quality Business Leads?</span></h2>
-                <p class="svc-intro p-xsm">Many businesses struggle to reach the right customers online.</p>
-                <p class="svc-sub p-text-21">You may be facing problems like:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Not getting enough business leads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Website traffic is low</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Competitors rank higher on Google</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Your website gets visitors, but very few enquiries</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Paid ads cost too much but don’t bring results</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Your marketing doesn’t give a good return on investment</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">If this sounds familiar, don’t worry. Our team is here to help.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700 text-center">Finding It Difficult to Generate <span class="text-crimson">Quality Business Leads?</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><p class="fz-t16 fz-w400 fz-mut text-center">Many businesses struggle to reach the right customers online.</p><p class="fz-t16 fz-w400 fz-mut text-center">You may be facing problems like:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w500">Not getting enough business leads</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w500">Website traffic is low</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w500">Competitors rank higher on Google</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w500">Your website gets visitors, but very few enquiries</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w500">Paid ads cost too much but don't bring results</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w500">Your marketing doesn't give a good return on investment</p></div></div></div>
+            <div class="fz-f fz-h fz-pad fz-jc fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-center">If this sounds familiar, don't worry. Our team is here to help.</p></div>
         </div>
     </section>
 
     <!-- B2B Marketing Services That Help Your Business Grow -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">B2B Marketing Services</span> That Help Your Business Grow</h2>
-                <p class="svc-intro p-xsm">Growing a business is not just about getting more website visitors. You need to reach the right people, build trust, and turn visitors into customers.</p>
-                <p class="svc-intro p-xsm">At Iynix Digital, we create simple and effective business-to-business marketing strategies based on your business goals. From SEO and content marketing to paid advertising and lead generation, we use the right marketing channels to help your business grow.</p>
-                <p class="svc-intro p-xsm">Whether you’re a startup, SaaS company, manufacturer, or service provider, our team creates a B2B marketing strategy that delivers real business results.</p>
-            </div>
-            <img src="assets/images/services/b2b-marketing/wide.webp" class="svc-wide-img" alt="B2B marketing analytics">
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700"><span class="text-crimson">B2B Marketing Services</span> That Help Your Business Grow</h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Growing a business is not just about getting more website visitors. You need to reach the right people, build trust, and turn visitors into customers.</p><p class="fz-t16 fz-w400 fz-mut">Our B2B marketing services help businesses attract more qualified leads, improve online visibility, and increase sales.</p><p class="fz-t16 fz-w400 fz-mut">At Iynix Digital, we create simple and effective business-to-business marketing strategies based on your business goals. From SEO and content marketing to paid advertising and lead generation, we use the right marketing channels to help your business grow.</p><p class="fz-t16 fz-w400 fz-mut">Whether you're a startup, SaaS company, manufacturer, or service provider, our team creates a B2B marketing strategy that delivers real business results.</p></div>
+            <div class="fz-img" style="--w:1280px;aspect-ratio:1280/320;border-radius:12px"><img src="assets/images/services/b2b-marketing/wide.webp" alt="" loading="lazy"></div>
         </div>
     </section>
 
-    <!-- Stats -->
-    <section class="section-gap svc-dark">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2">Our <span class="text-crimson">Performance Metrics</span></h2>
-            </div>
-            <div class="row g-4 justify-content-center">
-                <div class="col-lg-4 col-md-6"><div class="svc-stat-box"><div class="svc-stat-num">500K+</div><p class="svc-stat-label p-16">Qualified Business Leads</p></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-stat-box"><div class="svc-stat-num">95M+</div><p class="svc-stat-label p-16">Organic Website Visitors</p></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-stat-box"><div class="svc-stat-num">500+</div><p class="svc-stat-label p-16">Successful Campaigns Managed</p></div></div>
-            </div>
+    <!-- Our Performance Metrics -->
+    <section class="section-gap fz-sec svc-dark fz-dark">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700 text-center">Our <span class="text-crimson">Performance Metrics</span></h2>
+            <p class="fz-t16 fz-w400 fz-soft text-center">We focus on helping businesses generate better leads, increase visibility, and achieve long-term growth.</p>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t32 fz-w800 text-crimson text-center"><span class="text-crimson">500K+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Qualified Business Leads</p></div><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t32 fz-w800 text-crimson text-center"><span class="text-crimson">95M+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Organic Website Visitors</p></div><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t32 fz-w800 text-crimson text-center"><span class="text-crimson">500+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Successful Campaigns Managed</p></div></div>
         </div>
     </section>
 
     <!-- Our B2B Marketing Services -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our <span class="text-crimson">B2B Marketing Services</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">B2B Marketing Strategy</div>
-                    <p class="p-16">We study your business, competitors, target audience, and industry to create a plan that helps you achieve your goals.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">B2B Lead Generation</div>
-                    <p class="p-16">As a trusted B2B lead generation agency, we help you attract businesses looking for your products or services and generate leads more likely to become customers.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Search Engine Optimization (SEO)</div>
-                    <p class="p-16">We improve your website, optimize keywords, and create SEO-friendly content so potential customers can find you on Google.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Content Marketing</div>
-                    <p class="p-16">We create SEO blogs, website content, landing pages, case studies, and guides that educate your audience and generate leads.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">B2B Advertising</div>
-                    <p class="p-16">We reach business decision-makers through Google Ads, LinkedIn Ads, display ads, and remarketing campaigns.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Conversion Rate Optimization (CRO)</div>
-                    <p class="p-16">We improve your website and landing pages so more visitors become enquiries and customers.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Email Marketing &amp; Automation</div>
-                    <p class="p-16">Stay connected with potential customers through personalized emails and automated campaigns that generate more sales.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">LinkedIn Marketing</div>
-                    <p class="p-16">We help you build your brand, connect with decision-makers, and generate quality business leads on LinkedIn.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Our <span class="text-crimson">B2B Marketing Services</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">B2B Marketing Strategy</h3><p class="fz-t16 fz-w400 fz-mut">A successful campaign starts with a strong B2B marketing strategy. We study your business, competitors, target audience, and industry to create a plan that helps you achieve your goals.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">B2B Lead Generation</h3><p class="fz-t16 fz-w400 fz-mut">As a trusted B2B lead generation agency, we help you attract businesses that are looking for your products or services. Our goal is to generate high-quality leads that are more likely to become customers.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Search Engine Optimization (SEO)</h3><p class="fz-t16 fz-w400 fz-mut">Our SEO services help your business rank higher on Google so potential customers can easily find you. We improve your website, optimize keywords, and create SEO-friendly content to increase organic traffic.</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Content Marketing</h3><p class="fz-t16 fz-w400 fz-mut">Content helps businesses build trust and attract customers. We create SEO blogs, website content, landing pages, case studies, and guides that educate your audience and generate leads.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">B2B Advertising</h3><p class="fz-t16 fz-w400 fz-mut">Our B2B advertising services help you reach business decision-makers through Google Ads, LinkedIn Ads, display ads, and remarketing campaigns.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Conversion Rate Optimization (CRO)</h3><p class="fz-t16 fz-w400 fz-mut">Getting visitors is only the first step. We improve your website and landing pages so more visitors become enquiries and customers.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Email Marketing &amp; Automation</h3><p class="fz-t16 fz-w400 fz-mut">Stay connected with potential customers through personalized emails and automated campaigns that help generate more sales.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">LinkedIn Marketing</h3><p class="fz-t16 fz-w400 fz-mut">LinkedIn is one of the best platforms for B2B businesses. We help you build your brand, connect with decision-makers, and generate quality business leads.</p></div></div></div>
         </div>
     </section>
 
     <!-- Why Your Business Needs B2B Marketing? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Your Business Needs <span class="text-crimson">B2B Marketing?</span></h2>
-                <p class="svc-intro p-xsm">Today’s business buyers search online before making a decision. A smart business-to-business marketing strategy helps you reach them at the right time.</p>
-                <p class="svc-sub p-text-21">With our B2B marketing services, you can:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Generate more qualified leads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Reach business decision-makers</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Increase website traffic</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve Google rankings</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Build trust with potential customers</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Increase sales opportunities</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve marketing ROI</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Grow your business faster</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Why Your Business Needs <span class="text-crimson">B2B Marketing?</span></h2>
+            <p class="fz-t16 fz-w400 fz-mut">Today's business buyers search online before making a decision. A smart business-to-business marketing strategy helps you reach them at the right time.</p>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">With our B2B marketing services, you can:</p><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w500">Generate more qualified leads</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w500">Reach business decision-makers</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w500">Increase website traffic</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w500">Improve Google rankings</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w500">Build trust with potential customers</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w500">Increase sales opportunities</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w500">Improve marketing ROI</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w500">Grow your business faster</p></div></div></div>
         </div>
     </section>
 
     <!-- Get Smarter Marketing With AI -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Get Smarter Marketing <span class="text-crimson">With AI</span></h2>
-                <p class="svc-intro p-xsm">We combine AI tools with expert marketing strategies to help your business achieve better results.</p>
-                <p class="svc-sub p-text-21">We use AI to:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Understand customer behavior</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Create personalized marketing campaigns</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve ad performance</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Analyze campaign performance faster</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Get Smarter Marketing <span class="text-crimson">With AI</span></h2>
+            <p class="fz-t16 fz-w400 fz-mut">We combine AI tools with expert marketing strategies to help your business achieve better results.</p>
+            <div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800 text-crimson"><span class="text-crimson">We use AI to:</span></h3><div class="fz-f fz-h fz-fill fz-n2" style="--g:48px"><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><ul class="fz-list" style="--g:16px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Understand customer behavior</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Create personalized marketing campaigns</span></li></ul></div><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><ul class="fz-list" style="--g:16px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Improve ad performance</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Analyze campaign performance faster</span></li></ul></div></div></div>
         </div>
     </section>
 
     <!-- How Does Iynix Digital Help Grow Your Business? -->
-    <section class="section-gap svc-dark">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">How Does Iynix Digital Help <span class="text-crimson">Grow Your Business?</span></h2>
-                <p class="svc-intro p-xsm">Our process focuses on three simple steps.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">1. Attract the Right Audience</div>
-                    <ul class="p-16"><li>SEO</li><li>Content Marketing</li><li>Google Ads</li><li>LinkedIn Marketing</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">2. Convert Visitors Into Leads</div>
-                    <ul class="p-16"><li>Landing Page Optimization</li><li>Strong Call-to-Actions</li><li>CRO</li><li>Better User Experience</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">3. Turn Leads Into Customers</div>
-                    <ul class="p-16"><li>Email Marketing</li><li>Lead Nurturing</li><li>Remarketing</li><li>Performance Tracking</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-dark fz-dark">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">How Does Iynix Digital Help <span class="text-crimson">Grow Your Business?</span></h2>
+            <p class="fz-t16 fz-w400 fz-soft">Our process focuses on three simple steps.</p>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:32px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:40px;--pr:40px;--pb:40px;--pl:40px"><h3 class="fz-t20 fz-w700 text-white">1. Attract the Right Audience</h3><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><ul class="fz-list" style="--g:12px"><li class="fz-t16 fz-w400 fz-soft"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>SEO</span></li><li class="fz-t16 fz-w400 fz-soft"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Content Marketing</span></li><li class="fz-t16 fz-w400 fz-soft"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Google Ads</span></li><li class="fz-t16 fz-w400 fz-soft"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>LinkedIn Marketing</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:40px;--pr:40px;--pb:40px;--pl:40px"><h3 class="fz-t20 fz-w700 text-white">2. Convert Visitors Into Leads</h3><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><ul class="fz-list" style="--g:12px"><li class="fz-t16 fz-w400 fz-soft"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Landing Page Optimization</span></li><li class="fz-t16 fz-w400 fz-soft"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Strong Call-to-Actions</span></li><li class="fz-t16 fz-w400 fz-soft"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>CRO</span></li><li class="fz-t16 fz-w400 fz-soft"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Better User Experience</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:40px;--pr:40px;--pb:40px;--pl:40px"><h3 class="fz-t20 fz-w700 text-white">3. Turn Leads Into Customers</h3><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><ul class="fz-list" style="--g:12px"><li class="fz-t16 fz-w400 fz-soft"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Email Marketing</span></li><li class="fz-t16 fz-w400 fz-soft"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Lead Nurturing</span></li><li class="fz-t16 fz-w400 fz-soft"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Remarketing</span></li><li class="fz-t16 fz-w400 fz-soft"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Performance Tracking</span></li></ul></div></div></div>
         </div>
     </section>
 
     <!-- Our B2B Marketing Process -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our <span class="text-crimson">B2B Marketing Process</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 1–2</div>
-                    <div class="svc-card-title p-xsm">Business Research</div>
-                    <p class="p-16">We understand your business, competitors, target audience, and current marketing performance.</p>
-                    <ul class="p-16"><li>Website audit</li><li>Competitor research</li><li>Keyword research</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 3–4</div>
-                    <div class="svc-card-title p-xsm">Strategy Planning</div>
-                    <p class="p-16">We create a custom B2B marketing strategy based on your business goals.</p>
-                    <ul class="p-16"><li>Marketing roadmap</li><li>Audience planning</li><li>Campaign planning</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 5–6</div>
-                    <div class="svc-card-title p-xsm">Campaign Launch</div>
-                    <p class="p-16">We launch SEO, advertising, and content marketing campaigns.</p>
-                    <ul class="p-16"><li>SEO implementation</li><li>Paid advertising</li><li>Content publishing</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 7–8</div>
-                    <div class="svc-card-title p-xsm">Optimization &amp; Growth</div>
-                    <p class="p-16">We monitor performance and improve campaigns for better results.</p>
-                    <ul class="p-16"><li>Performance tracking</li><li>Campaign optimization</li><li>ROI improvement</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Our <span class="text-crimson">B2B Marketing Process</span></h2>
+            <div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Week 1–2</span></p><h3 class="fz-t20 fz-w700">Business Research</h3><p class="fz-t16 fz-w400 fz-mut">We understand your business, competitors, target audience, and current marketing performance.</p><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><p class="fz-t16 fz-w400 fz-mut">Website audit</p><p class="fz-t16 fz-w400 fz-mut">Competitor research</p><p class="fz-t16 fz-w400 fz-mut">Keyword research</p></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Week 3–4</span></p><h3 class="fz-t20 fz-w700">Strategy Planning</h3><p class="fz-t16 fz-w400 fz-mut">We create a custom B2B marketing strategy based on your business goals.</p><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><p class="fz-t16 fz-w400 fz-mut">Marketing roadmap</p><p class="fz-t16 fz-w400 fz-mut">Audience planning</p><p class="fz-t16 fz-w400 fz-mut">Campaign planning</p></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Week 5–6</span></p><h3 class="fz-t20 fz-w700">Campaign Launch</h3><p class="fz-t16 fz-w400 fz-mut">We launch SEO, advertising, and content marketing campaigns.</p><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><p class="fz-t16 fz-w400 fz-mut">SEO implementation</p><p class="fz-t16 fz-w400 fz-mut">Paid advertising</p><p class="fz-t16 fz-w400 fz-mut">Content publishing</p></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Week 7–8</span></p><h3 class="fz-t20 fz-w700">Optimization &amp; Growth</h3><p class="fz-t16 fz-w400 fz-mut">We monitor performance and improve campaigns for better results.</p><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><p class="fz-t16 fz-w400 fz-mut">Performance tracking</p><p class="fz-t16 fz-w400 fz-mut">Campaign optimization</p><p class="fz-t16 fz-w400 fz-mut">ROI improvement</p></div></div></div>
         </div>
     </section>
 
@@ -244,30 +129,11 @@
     </section>
 
     <!-- Advanced Tools We Use -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Advanced Tools</span> We Use</h2>
-                <p class="svc-intro p-xsm">We use industry-leading tools to analyze performance, improve campaigns, and deliver better marketing results.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Social Media Management Tools</div>
-                    <ul class="p-16"><li>Meta Business Suite</li><li>Hootsuite</li><li>Buffer</li><li>Sprout Social</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Analytics &amp; Reporting Tools</div>
-                    <ul class="p-16"><li>Google Analytics</li><li>Looker Studio</li><li>Meta Insights</li><li>LinkedIn Analytics</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Creative Tools</div>
-                    <ul class="p-16"><li>Canva</li><li>Adobe Creative Suite</li><li>CapCut</li><li>Figma</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">AI-Powered Marketing Tools</div>
-                    <ul class="p-16"><li>ChatGPT</li><li>Jasper</li><li>SEMrush</li><li>Brandwatch</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700"><span class="text-crimson">Advanced Tools</span> We Use</h2>
+            <p class="fz-t16 fz-w400 fz-mut">We use industry-leading tools to create and manage successful marketing campaigns.</p>
+            <div class="fz-f fz-v fz-fill" style="--g:40px;--vg:40px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:8px;--vg:8px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Social Media Management Tools</p><p class="fz-t16 fz-w400">Meta Business Suite<br>Hootsuite<br>Buffer<br>Sprout Social</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:8px;--vg:8px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Analytics &amp; Reporting Tools</p><p class="fz-t16 fz-w400">Google Analytics<br>Looker Studio<br>Meta Insights<br>LinkedIn Analytics</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:8px;--vg:8px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Creative Tools</p><p class="fz-t16 fz-w400">Canva<br>Adobe Creative Suite<br>CapCut<br>Figma</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:8px;--vg:8px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">AI-Powered Marketing Tools</p><p class="fz-t16 fz-w400">ChatGPT<br>Jasper<br>SEMrush<br>Brandwatch</p></div></div></div>
         </div>
     </section>
 

@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="assets/css/custom.css">
     <link rel="stylesheet" href="assets/css/services.css">
     <link rel="stylesheet" href="assets/css/svc.css">
+    <link rel="stylesheet" href="assets/css/fz.css">
 </head>
 
 <body class="service-page">
@@ -41,285 +42,110 @@
     </section>
 
     <!-- Looking for App Developers Atlanta Businesses Can Work With? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Looking for <span class="text-crimson">App Developers Atlanta</span> Businesses Can Work With?</h2>
-                <p class="svc-intro p-xsm">Building an app starts with understanding what the business needs from it. We look at your customers, services, existing systems, and goals before planning the app, so you avoid features users don’t need or an experience your team can’t manage.</p>
-                <p class="svc-sub p-text-21">We can help you define:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Who will use the app</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>What users need to accomplish</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which features should come first</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>How the app should connect with your business</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>What your team needs to manage</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>How customers should move through the app</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>What the first version needs to achieve</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700 text-center">Looking for App Developers <span class="text-crimson">Atlanta Businesses Can Work With?</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut text-center">Building an app starts with understanding what the business needs from it.</p><p class="fz-t16 fz-w400 fz-mut text-center">We look at your customers, services, existing systems, and goals before planning the app, so you avoid features users don’t need or an experience your team can’t manage.</p><p class="fz-t16 fz-w400 fz-mut text-center">We can help you define:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Who will use the app</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">What users need to accomplish</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Which features should come first</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">How the app should connect with your business</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">What your team needs to manage</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">How customers should move through the app</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">What the first version needs to achieve</p></div></div></div>
         </div>
     </section>
 
     <!-- App Development Atlanta Based on How Your Business Operates -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">App Development Atlanta Based on <span class="text-crimson">How Your Business Operates</span></h2>
-                <p class="svc-intro p-xsm">A service company may need bookings and requests. A restaurant may need ordering and reservations. A retailer may need product browsing and mobile purchases. Our projects are planned around these differences.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Local Service Businesses</div>
-                    <p class="p-16">Request services, schedule appointments, view updates, and communicate with your team.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Restaurants and Food Businesses</div>
-                    <p class="p-16">Ordering, reservations, customer accounts, loyalty programs, and order updates.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Healthcare and Professional Services</div>
-                    <p class="p-16">Book appointments, access information, manage accounts, and communicate with your business.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Retail and Ecommerce</div>
-                    <p class="p-16">Mobile browsing, accounts, purchases, order tracking, and customer communication.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Real Estate Businesses</div>
-                    <p class="p-16">Property searches, saved listings, inquiries, and appointments.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Startups and New Businesses</div>
-                    <p class="p-16">Turn an early product idea into a mobile experience that can be tested and refined.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">App Development Atlanta Based on <span class="text-crimson">How Your Business Operates</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">A service company may need bookings and requests. A restaurant may need ordering and reservations. A retailer may need product browsing and mobile purchases.</p><p class="fz-t16 fz-w400 fz-mut">Our projects are planned around these differences.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Local Service Businesses</h3><p class="fz-t16 fz-w400 fz-mut">Request services, schedule appointments, view updates, and communicate with your team.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Restaurants and Food Businesses</h3><p class="fz-t16 fz-w400 fz-mut">Ordering, reservations, customer accounts, loyalty programs, and order updates.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Healthcare and Professional Services</h3><p class="fz-t16 fz-w400 fz-mut">Book appointments, access information, manage accounts, and communicate with your business.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Retail and Ecommerce</h3><p class="fz-t16 fz-w400 fz-mut">Mobile browsing, accounts, purchases, order tracking, and customer communication.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Real Estate Businesses</h3><p class="fz-t16 fz-w400 fz-mut">Property searches, saved listings, inquiries, and appointments.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Startups and New Businesses</h3><p class="fz-t16 fz-w400 fz-mut">Turn an early product idea into a mobile experience that can be tested and refined.</p></div></div></div>
         </div>
     </section>
 
     <!-- Mobile App Development Atlanta for Customer-Facing Businesses -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Mobile App Development Atlanta for <span class="text-crimson">Customer-Facing Businesses</span></h2>
-                <p class="svc-intro p-xsm">Many businesses already have a website but need a more direct way to serve existing customers. Depending on your business, customers may be able to:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Book an appointment</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Request a service</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Place an order</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Make a payment</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Track an order or request</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Manage their account</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Save information</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Receive updates</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Contact your team</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Access services from their phone</span></div></div>
-            </div>
-            <img src="assets/images/services/app-development-atlanta/wide.webp" class="svc-wide-img mt-5" alt="Mobile app for Atlanta customers">
-            <div class="svc-callout is-plain"><p class="p-16">We plan these actions around the way your customers already interact with your business.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Mobile App Development Atlanta for <span class="text-crimson">Customer-Facing Businesses</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Many businesses already have a website but need a more direct way to serve existing customers.</p><p class="fz-t16 fz-w400 fz-mut">Depending on your business, customers may be able to:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Book an appointment</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Request a service</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Place an order</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Make a payment</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Track an order or request</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Manage their account</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Save information</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Receive updates</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Contact your team</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Access services from their phone</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">We plan these actions around the way your customers already interact with your business.</p></div>
+            <div class="fz-img" style="--w:1280px;aspect-ratio:1280/320;border-radius:12px"><img src="assets/images/services/app-development-atlanta/wide.webp" alt="" loading="lazy"></div>
         </div>
     </section>
 
     <!-- App Design Atlanta Around the Customer Journey -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">App Design Atlanta Around the <span class="text-crimson">Customer Journey</span></h2>
-                <p class="svc-intro p-xsm">Instead of starting with visual elements alone, we map the actions a customer needs to take, then structure the screens around those actions.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Example Journeys</div>
-                    <p class="p-16">For an Atlanta service business:</p>
-                    <p class="p-16">Service request → Customer details → Appointment → Team update → Service completion</p>
-                    <p class="p-16">For an ecommerce business:</p>
-                    <p class="p-16">Browse products → Product details → Cart → Checkout → Order tracking</p>
-                </div></div>
-                <div class="col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Our App Design Work Can Include</div>
-                    <ul class="p-16"><li>User flows</li><li>Screen planning</li><li>Wireframes</li><li>Navigation</li><li>Mobile interface design</li><li>Prototypes</li><li>Forms and checkout screens</li><li>Account areas and dashboards</li><li>Design systems</li><li>Existing app redesigns</li></ul>
-                </div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">The focus is on making important actions easy to find and complete.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">App Design Atlanta Around <span class="text-crimson">the Customer Journey</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Instead of starting with visual elements alone, we map the actions a customer needs to take, then structure the screens around those actions.</p><p class="fz-t16 fz-w400 fz-mut">For an Atlanta service business:</p></div>
+            <div class="fz-f fz-h fz-pad fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-crimson">Service request → Customer details → Appointment → Team update → Service completion</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">For an ecommerce business:</p></div>
+            <div class="fz-f fz-h fz-pad fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-crimson">Browse products → Product details → Cart → Checkout → Order tracking</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Our app design work can include:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">User flows</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Screen planning</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Wireframes</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Navigation</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Mobile interface design</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Prototypes</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Forms and checkout screens</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Account areas and dashboards</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Design systems</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Existing app redesigns</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">The focus is on making important actions easy to find and complete.</p></div>
         </div>
     </section>
 
     <!-- Apps for Businesses Serving Multiple Atlanta Locations -->
-    <section class="section-gap svc-dark">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Apps for Businesses Serving <span class="text-crimson">Multiple Atlanta Locations</span></h2>
-                <p class="svc-intro p-xsm">A customer may need to choose a branch, check availability, book an appointment, or find the closest location. We plan app experiences around:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Multiple locations</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Service areas</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Branch information</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Location selection</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Appointment availability</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Local inventory</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Delivery areas</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Team assignments</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Location-specific services</span></div></div>
-            </div>
+    <section class="section-gap fz-sec svc-dark fz-dark">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Apps for Businesses Serving <span class="text-crimson">Multiple Atlanta Locations</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-soft">A customer may need to choose a branch, check availability, book an appointment, or find the closest location.</p><p class="fz-t16 fz-w400 fz-soft">We plan app experiences around:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#242424;border:1px solid #333333;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500 text-white">Multiple locations</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#242424;border:1px solid #333333;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500 text-white">Service areas</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#242424;border:1px solid #333333;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500 text-white">Branch information</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#242424;border:1px solid #333333;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500 text-white">Location selection</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#242424;border:1px solid #333333;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500 text-white">Appointment availability</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#242424;border:1px solid #333333;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500 text-white">Local inventory</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#242424;border:1px solid #333333;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500 text-white">Delivery areas</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#242424;border:1px solid #333333;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500 text-white">Team assignments</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#242424;border:1px solid #333333;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500 text-white">Location-specific services</p></div></div></div>
         </div>
     </section>
 
     <!-- Mobile Apps for Atlanta Businesses Expanding Their Services -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Mobile Apps for Atlanta Businesses <span class="text-crimson">Expanding Their Services</span></h2>
-                <p class="svc-intro p-xsm">You may already have a website, customer portal, ecommerce store, or booking system. We help you plan the mobile experience when you want to:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Move an existing customer portal to mobile</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Add mobile ordering</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Add appointment booking</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Create a customer account area</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Introduce mobile payments</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Add customer notifications</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Give customers easier access to your services</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Extend an existing digital product to mobile</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">The goal is an app customers have a real reason to use, not just another digital channel.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Mobile Apps for Atlanta Businesses <span class="text-crimson">Expanding Their Services</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">You may already have a website, customer portal, ecommerce store, or booking system.</p><p class="fz-t16 fz-w400 fz-mut">We help you plan the mobile experience when you want to:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Move an existing customer portal to mobile</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Add mobile ordering</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Add appointment booking</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Create a customer account area</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Introduce mobile payments</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Add customer notifications</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Give customers easier access to your services</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Extend an existing digital product to mobile</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">The goal is an app customers have a real reason to use, not just another digital channel.</p></div>
         </div>
     </section>
 
     <!-- Improving an Existing App Used by Atlanta Customers -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Improving an Existing App</span> Used by Atlanta Customers</h2>
-                <p class="svc-intro p-xsm">Users may struggle to find features, complete forms, book services, place orders, or understand what to do next. We review your app for improvements across:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Navigation</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>User flows</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Screen layouts</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Forms</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Account areas</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Checkout</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>App performance</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">We then plan the redesign or development work around your most important requirements.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Improving an Existing App <span class="text-crimson">Used by Atlanta Customers</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Users may struggle to find features, complete forms, book services, place orders, or understand what to do next.</p><p class="fz-t16 fz-w400 fz-mut">We review your app for improvements across:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Navigation</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">User flows</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Screen layouts</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Forms</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Account areas</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Checkout</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">App performance</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">We then plan the redesign or development work around your most important requirements.</p></div>
         </div>
     </section>
 
     <!-- App Development Company Atlanta Businesses Can Work With on Existing Systems -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">App Development Company Atlanta Businesses Can Work With on <span class="text-crimson">Existing Systems</span></h2>
-                <p class="svc-intro p-xsm">Rather than treating the app as a separate system, we look at how it fits your existing setup. This may include connections with:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Your website</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>CRM</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Ecommerce platform</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Booking system</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Payment system</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Customer database</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Business software</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Analytics</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">Your team manages customer activity without unnecessary manual work between systems.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">App Development Company Atlanta Businesses Can Work With <span class="text-crimson">on Existing Systems</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Rather than treating the app as a separate system, we look at how it fits your existing setup.</p><p class="fz-t16 fz-w400 fz-mut">This may include connections with:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Your website</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">CRM</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Ecommerce platform</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Booking system</p></div></div><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Payment system</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Customer database</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Business software</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Analytics</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Your team manages customer activity without unnecessary manual work between systems.</p></div>
         </div>
     </section>
 
     <!-- Connecting Your Mobile App With Your Atlanta Marketing -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Connecting Your Mobile App With <span class="text-crimson">Your Atlanta Marketing</span></h2>
-                <p class="svc-intro p-xsm">Customers may first discover your business through Google, paid ads, social media, email, or your website. The app becomes the next stage of that relationship. We plan connections between your:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Website</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Local landing pages</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Paid campaigns</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Social media</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Email marketing</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Customer accounts</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Connecting Your Mobile App With <span class="text-crimson">Your Atlanta Marketing</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Customers may first discover your business through Google, paid ads, social media, email, or your website.</p><p class="fz-t16 fz-w400 fz-mut">The app becomes the next stage of that relationship.</p><p class="fz-t16 fz-w400 fz-mut">We plan connections between your:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Website</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Local landing pages</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Paid campaigns</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Social media</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Email marketing</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Customer accounts</p></div></div></div>
         </div>
     </section>
 
     <!-- App Developers Atlanta Businesses Can Bring In at Different Stages -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">App Developers Atlanta Businesses Can Bring In at <span class="text-crimson">Different Stages</span></h2>
-                <p class="svc-intro p-xsm">You do not need every part of your app figured out before contacting us.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">You Have an Idea</div>
-                    <p class="p-16">We turn it into a clear project with defined users, features, and priorities.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">You Have a Business Requirement</div>
-                    <p class="p-16">We turn the problem into a practical mobile experience.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">You Already Have App Designs</div>
-                    <p class="p-16">We work with existing designs and move the project into development.</p>
-                </div></div>
-                <div class="col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">You Have an Existing App</div>
-                    <p class="p-16">We identify areas that need redesign, development, or new functionality.</p>
-                </div></div>
-                <div class="col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">You Need the Next Version</div>
-                    <p class="p-16">We support the next stage of development based on your priorities.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">App Developers Atlanta Businesses Can Bring In <span class="text-crimson">at Different Stages</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">You do not need every part of your app figured out before contacting us.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">You Have an Idea</h3><p class="fz-t16 fz-w400 fz-mut">We turn it into a clear project with defined users, features, and priorities.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">You Have a Business Requirement</h3><p class="fz-t16 fz-w400 fz-mut">We turn the problem into a practical mobile experience.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">You Already Have App Designs</h3><p class="fz-t16 fz-w400 fz-mut">We work with existing designs and move the project into development.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">You Have an Existing App</h3><p class="fz-t16 fz-w400 fz-mut">We identify areas that need redesign, development, or new functionality.</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">You Need the Next Version</h3><p class="fz-t16 fz-w400 fz-mut">We support the next stage of development based on your priorities.</p></div></div></div>
         </div>
     </section>
 
     <!-- How We Handle App Design and Development Projects in Atlanta -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">How We Handle <span class="text-crimson">App Design and Development Projects</span> in Atlanta</h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 1</div>
-                    <div class="svc-card-title p-xsm">Understand Your Business</div>
-                    <p class="p-16">Your customers, services, digital systems, and reason for building the app.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 2</div>
-                    <div class="svc-card-title p-xsm">Define the Core Experience</div>
-                    <p class="p-16">The main users, actions, features, and requirements.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 3</div>
-                    <div class="svc-card-title p-xsm">Plan the Customer Journey</div>
-                    <p class="p-16">How users move through the app and where key actions happen.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 4</div>
-                    <div class="svc-card-title p-xsm">Design the App</div>
-                    <p class="p-16">Screens, layouts, navigation, and interactions around agreed flows.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 5</div>
-                    <div class="svc-card-title p-xsm">Build and Connect</div>
-                    <p class="p-16">We build the app and connect it with the systems your project needs.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 6</div>
-                    <div class="svc-card-title p-xsm">Review and Refine</div>
-                    <p class="p-16">We test the main user journeys and fix issues before launch.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 7</div>
-                    <div class="svc-card-title p-xsm">Prepare for Release</div>
-                    <p class="p-16">We prepare the app for release and support it through launch.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">How We Handle App Design and Development <span class="text-crimson">Projects in Atlanta</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Step 1</span></p><h3 class="fz-t24 fz-w700">Understand Your Business</h3><p class="fz-t16 fz-w400 fz-mut">Your customers, services, digital systems, and reason for building the app.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Step 2</span></p><h3 class="fz-t24 fz-w700">Define the Core Experience</h3><p class="fz-t16 fz-w400 fz-mut">The main users, actions, features, and requirements.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Step 3</span></p><h3 class="fz-t24 fz-w700">Plan the Customer Journey</h3><p class="fz-t16 fz-w400 fz-mut">How users move through the app and where key actions happen.</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Step 4</span></p><h3 class="fz-t24 fz-w700">Design the App</h3><p class="fz-t16 fz-w400 fz-mut">Screens, layouts, navigation, and interactions around agreed flows.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Step 5</span></p><h3 class="fz-t24 fz-w700">Build and Connect</h3><p class="fz-t16 fz-w400 fz-mut">We build the app and connect it with the systems your project needs.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Step 6</span></p><h3 class="fz-t24 fz-w700">Review and Refine</h3><p class="fz-t16 fz-w400 fz-mut">We test the main user journeys and fix issues before launch.</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Step 7</span></p><h3 class="fz-t24 fz-w700">Prepare for Release</h3><p class="fz-t16 fz-w400 fz-mut">We prepare the app for release and support it through launch.</p></div></div></div>
         </div>
     </section>
 

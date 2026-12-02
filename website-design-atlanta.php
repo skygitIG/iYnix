@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="assets/css/custom.css">
     <link rel="stylesheet" href="assets/css/services.css">
     <link rel="stylesheet" href="assets/css/svc.css">
+    <link rel="stylesheet" href="assets/css/fz.css">
 </head>
 
 <body class="service-page">
@@ -41,382 +42,157 @@
     </section>
 
     <!-- Is Your Website Built for Your Atlanta Customers? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Is Your Website Built for <span class="text-crimson">Your Atlanta Customers?</span></h2>
-                <p class="svc-intro p-xsm">A website can contain all the right information and still make it difficult for visitors to find what they need. Someone searching for a service in Atlanta may compare several businesses before deciding who to contact.</p>
-                <p class="svc-sub p-text-21">You may need to improve:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Service information</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Atlanta service areas</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Location details</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Contact options</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Quote request paths</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Appointment forms</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile navigation</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Calls to action</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">If your website has grown over several years, these areas may not work together. We review the structure and find where visitors get stuck.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700 text-center">Is Your Website Built for <span class="text-crimson">Your Atlanta Customers?</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut text-center">A website can contain all the right information and still make it difficult for visitors to find what they need.</p><p class="fz-t16 fz-w400 fz-mut text-center">Someone searching for a service in Atlanta may compare several businesses before deciding who to contact.</p><p class="fz-t16 fz-w400 fz-mut text-center">You may need to improve:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Service information</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Atlanta service areas</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Location details</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Contact options</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Quote request paths</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Appointment forms</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Mobile navigation</p></div><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Calls to action</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut text-center">If your website has grown over several years, these areas may not work together.</p><p class="fz-t16 fz-w400 fz-mut text-center">We review the structure and find where visitors get stuck.</p></div>
         </div>
     </section>
 
     <!-- Website Design Atlanta Businesses Can Build Around Their Market -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Website Design Atlanta Businesses Can <span class="text-crimson">Build Around Their Market</span></h2>
-                <p class="svc-intro p-xsm">Atlanta businesses do not all serve the same audience. A local contractor depends on enquiries from nearby communities. A medical practice needs patients to find the right provider or location. An ecommerce business may serve Atlanta alongside customers across the country.</p>
-                <p class="svc-sub p-text-21">We consider factors such as:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Where your customers are located</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which services generate the most enquiries</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>How customers find your business</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>What information they need before contacting you</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which pages matter most to the business</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Whether customers browse mainly on mobile</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Whether you serve one location or several</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which actions you want visitors to take</span></div></div>
-            </div>
-            <img src="assets/images/services/website-design-atlanta/wide.webp" class="svc-wide-img mt-5" alt="Atlanta website planning">
-            <div class="svc-callout is-plain"><p class="p-16">This gives your website a structure based on your business rather than a standard template.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Website Design Atlanta Businesses Can Build <span class="text-crimson">Around Their Market</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Atlanta businesses do not all serve the same audience.</p><p class="fz-t16 fz-w400 fz-mut">A local contractor depends on enquiries from nearby communities. A medical practice needs patients to find the right provider or location. An ecommerce business may serve Atlanta alongside customers across the country.</p><p class="fz-t16 fz-w400 fz-mut">We consider factors such as:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Where your customers are located</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Which services generate the most enquiries</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">How customers find your business</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">What information they need before contacting you</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Which pages matter most to the business</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Whether customers browse mainly on mobile</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Whether you serve one location or several</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Which actions you want visitors to take</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">This gives your website a structure based on your business rather than a standard template.</p></div>
+            <div class="fz-img" style="--w:1280px;aspect-ratio:1280/320;border-radius:12px"><img src="assets/images/services/website-design-atlanta/wide.webp" alt="" loading="lazy"></div>
         </div>
     </section>
 
     <!-- Web Design Company Atlanta Businesses Can Use for Local Growth -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Web Design Company Atlanta Businesses Can Use for <span class="text-crimson">Local Growth</span></h2>
-                <p class="svc-intro p-xsm">Choosing a web design company means looking beyond visual design. Your website also needs to support your sales process. A home service visitor wants the service, area, reviews, and contact option quickly. A B2B visitor needs to understand your solutions before requesting a consultation.</p>
-                <p class="svc-sub p-text-21">Our work can include:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Website planning</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Page structure</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Navigation planning</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Local landing pages</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Service page layouts</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Location page layouts</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Lead generation paths</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Contact flows</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Web Design Company Atlanta Businesses Can Use <span class="text-crimson">for Local Growth</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Choosing a web design company means looking beyond visual design.</p><p class="fz-t16 fz-w400 fz-mut">Your website also needs to support your sales process.</p><p class="fz-t16 fz-w400 fz-mut">A home service visitor wants the service, area, reviews, and contact option quickly. A B2B visitor needs to understand your solutions before requesting a consultation.</p><p class="fz-t16 fz-w400 fz-mut">Our work can include:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Website planning</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Page structure</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Navigation planning</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Local landing pages</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Service page layouts</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Location page layouts</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Lead generation paths</p></div><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Contact flows</p></div></div></div>
         </div>
     </section>
 
     <!-- UI/UX Design for Atlanta Websites -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">UI/UX Design</span> for Atlanta Websites</h2>
-                <p class="svc-intro p-xsm">A website can look great and still be difficult to use. UX focuses on how visitors move through the site, find information, complete forms, and reach important actions. UI focuses on the screens and interface elements they interact with.</p>
-                <p class="svc-sub p-text-21">Our website UI/UX work can cover:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Website navigation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Page hierarchy</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>User journeys</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Wireframes</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Page layouts</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile experiences</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Forms</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Buttons and calls to action</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">A local service website may need a shorter path from service page to quote request; an ecommerce site may need clearer product discovery and checkout.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700"><span class="text-crimson">UI/UX Design</span> for Atlanta Websites</h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">A website can look great and still be difficult to use.</p><p class="fz-t16 fz-w400 fz-mut">UX focuses on how visitors move through the site, find information, complete forms, and reach important actions. UI focuses on the screens and interface elements they interact with.</p><p class="fz-t16 fz-w400 fz-mut">Our website UI/UX work can cover:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Website navigation</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Page hierarchy</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">User journeys</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Wireframes</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Page layouts</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Mobile experiences</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Forms</p></div><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Buttons and calls to action</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">A local service website may need a shorter path from service page to quote request; an ecommerce site may need clearer product discovery and checkout.</p></div>
         </div>
     </section>
 
     <!-- Website Designers Atlanta Businesses Can Work With -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Website Designers Atlanta</span> Businesses Can Work With</h2>
-                <p class="svc-intro p-xsm">A local business website has different requirements from a national ecommerce store or a SaaS platform. We work with businesses launching a new website and those improving an existing one.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Local Service Businesses</div>
-                    <p class="p-16">Services, service areas, contact details, quote forms, reviews, and the information customers need before making contact.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Professional Businesses</div>
-                    <p class="p-16">Clear service sections, expertise pages, team information, case studies, and consultation paths.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Healthcare Businesses</div>
-                    <p class="p-16">Service information, provider details, locations, appointment paths, forms, and patient resources.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Ecommerce Businesses</div>
-                    <p class="p-16">Product discovery, categories, product information, shopping paths, and mobile experiences.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Technology and SaaS</div>
-                    <p class="p-16">Products, features, use cases, pricing, integrations, and demos without making visitors hunt.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Startups</div>
-                    <p class="p-16">A website structure built around your first customers, services, and planned growth.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Website Designers <span class="text-crimson">Atlanta Businesses Can Work With</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">A local business website has different requirements from a national ecommerce store or a SaaS platform.</p><p class="fz-t16 fz-w400 fz-mut">We work with businesses launching a new website and those improving an existing one.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Local Service Businesses</h3><p class="fz-t16 fz-w400 fz-mut">Services, service areas, contact details, quote forms, reviews, and the information customers need before making contact.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Professional Businesses</h3><p class="fz-t16 fz-w400 fz-mut">Clear service sections, expertise pages, team information, case studies, and consultation paths.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Healthcare Businesses</h3><p class="fz-t16 fz-w400 fz-mut">Service information, provider details, locations, appointment paths, forms, and patient resources.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Ecommerce Businesses</h3><p class="fz-t16 fz-w400 fz-mut">Product discovery, categories, product information, shopping paths, and mobile experiences.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Technology and SaaS</h3><p class="fz-t16 fz-w400 fz-mut">Products, features, use cases, pricing, integrations, and demos without making visitors hunt.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Startups</h3><p class="fz-t16 fz-w400 fz-mut">A website structure built around your first customers, services, and planned growth.</p></div></div></div>
         </div>
     </section>
 
     <!-- Web Design Atlanta for Businesses With Multiple Locations -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Web Design Atlanta for Businesses With <span class="text-crimson">Multiple Locations</span></h2>
-                <p class="svc-intro p-xsm">A business serving several Atlanta communities needs more than a list of city names. We help organize websites for businesses serving areas such as:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6"><div class="svc-item p-16"><i class="bi bi-geo-alt svc-bi" aria-hidden="true"></i><span>Downtown Atlanta</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><i class="bi bi-geo-alt svc-bi" aria-hidden="true"></i><span>Midtown</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><i class="bi bi-geo-alt svc-bi" aria-hidden="true"></i><span>Buckhead</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><i class="bi bi-geo-alt svc-bi" aria-hidden="true"></i><span>Sandy Springs</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><i class="bi bi-geo-alt svc-bi" aria-hidden="true"></i><span>Decatur</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><i class="bi bi-geo-alt svc-bi" aria-hidden="true"></i><span>Marietta</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><i class="bi bi-geo-alt svc-bi" aria-hidden="true"></i><span>Roswell</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><i class="bi bi-geo-alt svc-bi" aria-hidden="true"></i><span>Alpharetta</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><i class="bi bi-geo-alt svc-bi" aria-hidden="true"></i><span>Smyrna</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><i class="bi bi-geo-alt svc-bi" aria-hidden="true"></i><span>Dunwoody</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">Depending on the business, this may need location pages, service-area information, location-specific contact details, or links between services and locations.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Web Design Atlanta for Businesses <span class="text-crimson">With Multiple Locations</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">A business serving several Atlanta communities needs more than a list of city names.</p><p class="fz-t16 fz-w400 fz-mut">We help organize websites for businesses serving areas such as:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400">Downtown Atlanta</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400">Midtown</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400">Buckhead</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400">Sandy Springs</p></div></div><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400">Decatur</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400">Marietta</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400">Roswell</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400">Alpharetta</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400">Smyrna</p></div><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400">Dunwoody</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Depending on the business, this may need location pages, service-area information, location-specific contact details, or links between services and locations.</p></div>
         </div>
     </section>
 
     <!-- Local Website Structure for Atlanta Businesses -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Local Website Structure</span> for Atlanta Businesses</h2>
-                <p class="svc-intro p-xsm">A local customer often wants answers before they contact a business. They may want to know:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Do you serve my area?</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>What services do you provide?</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Where are you located?</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>How can I contact you?</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Can I request a quote?</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Can I book an appointment?</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">We structure the website to answer these questions at the right points in the customer journey.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Local Website Structure <span class="text-crimson">for Atlanta Businesses</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">A local customer often wants answers before they contact a business.</p><p class="fz-t16 fz-w400 fz-mut">They may want to know:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Do you serve my area?</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">What services do you provide?</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Where are you located?</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">How can I contact you?</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Can I request a quote?</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Can I book an appointment?</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">We structure the website to answer these questions at the right points in the customer journey.</p></div>
         </div>
     </section>
 
     <!-- Website Redesign for Atlanta Businesses -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2"><span class="text-crimson">Website Redesign</span> for Atlanta Businesses</h2>
-                <p class="svc-intro p-xsm">An old website does not always need to be replaced page by page. Sometimes the main problem is how existing information is organized.</p>
-                <p class="svc-sub p-text-21">We review websites for issues such as:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Complicated navigation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Outdated layouts</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Poor mobile usability</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Weak contact paths</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Difficult forms</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Confusing service information</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Unclear location information</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Pages with no clear next step</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Outdated branding</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">We then identify which areas need a redesign and which existing elements are still useful.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Website Redesign <span class="text-crimson">for Atlanta Businesses</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">An old website does not always need to be replaced page by page.</p><p class="fz-t16 fz-w400 fz-mut">Sometimes the main problem is how existing information is organized.</p><p class="fz-t16 fz-w400 fz-mut">We review websites for issues such as:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Complicated navigation</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Outdated layouts</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Poor mobile usability</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Weak contact paths</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Difficult forms</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Confusing service information</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Unclear location information</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Pages with no clear next step</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Outdated branding</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">We then identify which areas need a redesign and which existing elements are still useful.</p></div>
         </div>
     </section>
 
     <!-- Website Design for Atlanta Lead Generation -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Website Design for <span class="text-crimson">Atlanta Lead Generation</span></h2>
-                <p class="svc-intro p-xsm">For many local businesses, traffic only matters when visitors take the next step. We structure important pages around:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Quote request forms</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Consultation requests</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Appointment booking</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Contact forms</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Click-to-call actions</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Service enquiries</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">Calls to action should appear where visitors are most likely to need them.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Website Design for <span class="text-crimson">Atlanta Lead Generation</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">For many local businesses, traffic only matters when visitors take the next step.</p><p class="fz-t16 fz-w400 fz-mut">We structure important pages around:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Quote request forms</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Consultation requests</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Appointment booking</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Contact forms</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Click-to-call actions</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Service enquiries</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Calls to action should appear where visitors are most likely to need them.</p></div>
         </div>
     </section>
 
     <!-- Mobile Website Design for Atlanta Visitors -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Mobile Website Design</span> for Atlanta Visitors</h2>
-                <p class="svc-intro p-xsm">People visit your website while travelling, comparing local businesses, looking for directions, or trying to call you from their phones. We review:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile navigation</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Contact buttons</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Forms</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Page spacing</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Text readability</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Images</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Service information</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">Important actions should be accessible without zooming or scrolling through unnecessary sections.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Mobile Website Design <span class="text-crimson">for Atlanta Visitors</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">People visit your website while travelling, comparing local businesses, looking for directions, or trying to call you from their phones.</p><p class="fz-t16 fz-w400 fz-mut">We review:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Mobile navigation</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Contact buttons</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Forms</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Page spacing</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Text readability</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Images</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Service information</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Important actions should be accessible without zooming or scrolling through unnecessary sections.</p></div>
         </div>
     </section>
 
     <!-- Local Landing Pages for Atlanta Campaigns -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Local Landing Pages</span> for Atlanta Campaigns</h2>
-                <p class="svc-intro p-xsm">A local landing page gives visitors information directly relevant to what they searched for. A business may need separate pages for:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>A specific Atlanta service</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>A particular Metro Atlanta location</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>A seasonal offer</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>A paid advertising campaign</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>A specific customer group</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Local Landing Pages <span class="text-crimson">for Atlanta Campaigns</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">A local landing page gives visitors information directly relevant to what they searched for.</p><p class="fz-t16 fz-w400 fz-mut">A business may need separate pages for:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">A specific Atlanta service</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">A particular Metro Atlanta location</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">A seasonal offer</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">A paid advertising campaign</p></div><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">A specific customer group</p></div></div></div>
         </div>
     </section>
 
     <!-- Improving an Existing Atlanta Business Website -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Improving an Existing</span> Atlanta Business Website</h2>
-                <p class="svc-intro p-xsm">If your website brings traffic but not enough enquiries, replacing everything may not be the first step. We can review:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>High-traffic pages</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Service pages</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Location pages</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Contact pages</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Lead forms</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Navigation</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile layouts</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Calls to action</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">This focuses the work on areas with a clear business reason for change.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Improving an Existing <span class="text-crimson">Atlanta Business Website</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">If your website brings traffic but not enough enquiries, replacing everything may not be the first step.</p><p class="fz-t16 fz-w400 fz-mut">We can review:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">High-traffic pages</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Service pages</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Location pages</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Contact pages</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Lead forms</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Navigation</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Mobile layouts</p></div><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Calls to action</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">This focuses the work on areas with a clear business reason for change.</p></div>
         </div>
     </section>
 
     <!-- Website Design for Atlanta Businesses Going Through a Rebrand -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Website Design for Atlanta Businesses <span class="text-crimson">Going Through a Rebrand</span></h2>
-                <p class="svc-intro p-xsm">A rebrand can leave a gap between the new identity and the old website. We bring the website in line with the new direction:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Updated page layouts</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>New visual direction</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Revised navigation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Updated service presentation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>New calls to action</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>New image placement</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">The website should reflect where the business is now.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Website Design for Atlanta Businesses <span class="text-crimson">Going Through a Rebrand</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">A rebrand can leave a gap between the new identity and the old website.</p><p class="fz-t16 fz-w400 fz-mut">We bring the website in line with the new direction:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Updated page layouts</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">New visual direction</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Revised navigation</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Updated service presentation</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">New calls to action</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">New image placement</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">The website should reflect where the business is now.</p></div>
         </div>
     </section>
 
     <!-- Website Design Atlanta Businesses Can Connect With Their Marketing -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Website Design Atlanta Businesses Can <span class="text-crimson">Connect With Their Marketing</span></h2>
-                <p class="svc-intro p-xsm">Your SEO, paid ads, content, social media, and email all send people to your website. The destination page needs to match what the visitor expected. We consider how pages connect with:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>SEO landing pages</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Local SEO</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Google Ads campaigns</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Social media campaigns</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Lead generation campaigns</span></div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Website Design Atlanta Businesses Can Connect <span class="text-crimson">With Their Marketing</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Your SEO, paid ads, content, social media, and email all send people to your website.</p><p class="fz-t16 fz-w400 fz-mut">The destination page needs to match what the visitor expected.</p><p class="fz-t16 fz-w400 fz-mut">We consider how pages connect with:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">SEO landing pages</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Local SEO</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Google Ads campaigns</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Social media campaigns</p></div><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Lead generation campaigns</p></div></div></div>
         </div>
     </section>
 
     <!-- Website Designers Atlanta Businesses Can Bring In at Different Stages -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Website Designers Atlanta Businesses Can Bring In at <span class="text-crimson">Different Stages</span></h2>
-                <p class="svc-intro p-xsm">You do not need to start with a blank screen. We can join a project when you:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Are Planning a New Website</div>
-                    <p class="p-16">We establish the main pages, customer paths, navigation, and visual direction.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Already Have a Website</div>
-                    <p class="p-16">We review the current structure and identify areas to improve.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Are Expanding Into New Areas</div>
-                    <p class="p-16">We organize service-area and location information as you expand.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Are Adding New Services</div>
-                    <p class="p-16">We fit new service pages into the existing structure.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Are Rebranding</div>
-                    <p class="p-16">We update the website around the new business identity.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Are Preparing a Campaign</div>
-                    <p class="p-16">We create or restructure landing pages around the campaign and audience.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Website Designers Atlanta Businesses Can Bring In <span class="text-crimson">at Different Stages</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">You do not need to start with a blank screen.</p><p class="fz-t16 fz-w400 fz-mut">We can join a project when you:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Are Planning a New Website</h3><p class="fz-t16 fz-w400 fz-mut">We establish the main pages, customer paths, navigation, and visual direction.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Already Have a Website</h3><p class="fz-t16 fz-w400 fz-mut">We review the current structure and identify areas to improve.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Are Expanding Into New Areas</h3><p class="fz-t16 fz-w400 fz-mut">We organize service-area and location information as you expand.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Are Adding New Services</h3><p class="fz-t16 fz-w400 fz-mut">We fit new service pages into the existing structure.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Are Rebranding</h3><p class="fz-t16 fz-w400 fz-mut">We update the website around the new business identity.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Are Preparing a Campaign</h3><p class="fz-t16 fz-w400 fz-mut">We create or restructure landing pages around the campaign and audience.</p></div></div></div>
         </div>
     </section>
 
     <!-- Our Approach to Atlanta Website Projects -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our Approach to <span class="text-crimson">Atlanta Website Projects</span></h2>
-                <p class="svc-intro p-xsm">We keep the work focused on your business and customers.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 1</div>
-                    <div class="svc-card-title p-xsm">Review the Current Situation</div>
-                    <p class="p-16">We look at your business, existing website, audience, services, locations, and goals.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 2</div>
-                    <div class="svc-card-title p-xsm">Identify Customer Paths</div>
-                    <p class="p-16">We determine what visitors need to find and which actions matter most.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 3</div>
-                    <div class="svc-card-title p-xsm">Organize the Website</div>
-                    <p class="p-16">We plan the relationship between pages, services, locations, and conversion points.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 4</div>
-                    <div class="svc-card-title p-xsm">Design the Required Pages</div>
-                    <p class="p-16">We create layouts based on the agreed structure and your brand.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 5</div>
-                    <div class="svc-card-title p-xsm">Review the Experience</div>
-                    <p class="p-16">You review the designs and request changes before development.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 6</div>
-                    <div class="svc-card-title p-xsm">Prepare for Implementation</div>
-                    <p class="p-16">We provide approved layouts, components, assets, and supporting information for development.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Our Approach to <span class="text-crimson">Atlanta Website Projects</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">We keep the work focused on your business and customers.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">1. Review the Current Situation</h3><p class="fz-t16 fz-w400 fz-mut">We look at your business, existing website, audience, services, locations, and goals.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">2. Identify Customer Paths</h3><p class="fz-t16 fz-w400 fz-mut">We determine what visitors need to find and which actions matter most.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">3. Organize the Website</h3><p class="fz-t16 fz-w400 fz-mut">We plan the relationship between pages, services, locations, and conversion points.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">4. Design the Required Pages</h3><p class="fz-t16 fz-w400 fz-mut">We create layouts based on the agreed structure and your brand.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">5. Review the Experience</h3><p class="fz-t16 fz-w400 fz-mut">You review the designs and request changes before development.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">6. Prepare for Implementation</h3><p class="fz-t16 fz-w400 fz-mut">We provide approved layouts, components, assets, and supporting information for development.</p></div></div></div>
         </div>
     </section>
 

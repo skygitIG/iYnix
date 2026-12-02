@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="assets/css/custom.css">
     <link rel="stylesheet" href="assets/css/services.css">
     <link rel="stylesheet" href="assets/css/svc.css">
+    <link rel="stylesheet" href="assets/css/fz.css">
 </head>
 
 <body class="service-page">
@@ -43,245 +44,64 @@
     <?php include 'assets/include/brands-loop.php'; ?>
 
     <!-- Are Users Struggling With Your Product? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2">Are Users <span class="text-crimson">Struggling With Your Product?</span></h2>
-                <p class="svc-intro p-xsm">Users leave when they cannot find information, understand a process, or complete a task easily.</p>
-                <p class="svc-sub p-text-21">Your website or application may have:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Confusing navigation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Too many steps</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Unclear user flows</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Poor information structure</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Difficult forms</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Complicated checkout</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Weak onboarding</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Missing feedback</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Hard-to-find features</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Poor mobile usability</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Unclear error messages</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Repetitive actions</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Inconsistent page structures</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Unnecessary screens</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Difficult account management</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">UX design helps identify these issues and gives users a clearer path through your product.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700 text-center">Are Users <span class="text-crimson">Struggling With Your Product?</span></h2>
+            <p class="fz-t18 fz-w400 fz-mut text-center">Users leave when they cannot find information, understand a process, or complete a task easily.</p>
+            <h3 class="fz-t20 fz-w800 text-center">Your website or application may have:</h3>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Confusing navigation</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Too many steps</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Unclear user flows</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Poor information structure</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Difficult forms</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Complicated checkout</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Weak onboarding</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Missing feedback</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Hard-to-find features</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Poor mobile usability</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Unclear error messages</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Repetitive actions</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Inconsistent page structures</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Unnecessary screens</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Difficult account management</p></div></div></div>
+            <div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:rgba(216,31,40,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-center">UX design helps identify these issues and gives users a clearer path through your product.</p></div>
         </div>
     </section>
 
     <!-- A UX Agency Focused on User Needs -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">A UX Agency Focused on <span class="text-crimson">User Needs</span></h2>
-                <p class="svc-intro p-xsm">We start by understanding who your users are and what they need to get done. Then we shape the structure, flows, and screens around those tasks.</p>
-                <p class="svc-intro p-xsm">As a UX agency, we work from early research through wireframes, prototypes, and usability reviews, so your UI and development teams have a clear plan to build from.</p>
-                <p class="svc-sub p-text-21">Our work includes:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>User research</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>User journey mapping</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Information architecture</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>User flows</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Wireframes</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Interactive prototypes</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Usability testing</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>UX audits</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>UX redesign</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile UX planning</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>SaaS UX planning</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Accessibility reviews</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>UX documentation</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:24px;--vg:24px">
+            <h2 class="fz-t48 fz-w700">A UX Agency Focused on <span class="text-crimson">User Needs</span></h2>
+            <p class="fz-t18 fz-w400 fz-mut">We start by understanding who your users are and what they need to get done. Then we shape the structure, flows, and screens around those tasks.</p>
+            <p class="fz-t18 fz-w400 fz-mut">As a UX agency, we work from early research through wireframes, prototypes, and usability reviews, so your UI and development teams have a clear plan to build from.</p>
+            <h3 class="fz-t20 fz-w800">Our work includes:</h3>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">User research</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">User journey mapping</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Information architecture</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">User flows</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Wireframes</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Interactive prototypes</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Usability testing</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">UX audits</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">UX redesign</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Mobile UX planning</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">SaaS UX planning</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Accessibility reviews</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">UX documentation</p></div></div></div>
         </div>
     </section>
 
     <!-- Why Does UX Design Matter? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Does <span class="text-crimson">UX Design Matter?</span></h2>
-                <p class="svc-intro p-xsm">Users should not need instructions for every basic action inside your product.</p>
-                <p class="svc-sub p-text-21">A well-planned user experience helps users:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Find information faster</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Complete tasks with fewer steps</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Understand navigation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Fill out forms more easily</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Move through checkout</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Understand product features</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Complete onboarding</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Recover from errors</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Use the product across devices</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">UX design also gives your development team a clearer structure before development begins.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Why Does <span class="text-crimson">UX Design Matter?</span></h2>
+            <p class="fz-t18 fz-w400 fz-mut">Users should not need instructions for every basic action inside your product.</p>
+            <h3 class="fz-t20 fz-w800">A well-planned user experience helps users:</h3>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Find information faster</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Complete tasks with fewer steps</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Understand navigation</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Fill out forms more easily</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Move through checkout</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Understand product features</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Complete onboarding</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Recover from errors</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Use the product across devices</p></div></div></div>
+            <p class="fz-t18 fz-w400 fz-mut">UX design also gives your development team a clearer structure before development begins.</p>
         </div>
     </section>
 
     <!-- Our UI UX Design Services -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our <span class="text-crimson">UI UX Design Services</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">User Research</div>
-                    <p class="p-16">We start by learning about your users and their needs.</p>
-                    <p class="p-16 svc-lead">Our research process looks at:</p>
-                    <ul class="p-16"><li>Target users</li><li>User goals</li><li>Common tasks</li><li>User problems</li><li>Existing feedback</li><li>Product requirements</li><li>Competitor experiences</li></ul>
-                    <p class="p-16">Research findings help guide decisions about navigation, content, screens, and user flows.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">User Journey Mapping</div>
-                    <p class="p-16">A user journey shows how people move through your product.</p>
-                    <p class="p-16 svc-lead">We map:</p>
-                    <ul class="p-16"><li>Entry points</li><li>User goals</li><li>Key actions</li><li>Decision points</li><li>Friction areas</li><li>Completion points</li></ul>
-                    <p class="p-16">This helps your team understand where users face problems during important tasks.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Information Architecture</div>
-                    <p class="p-16">Information architecture determines how content and features are organised.</p>
-                    <p class="p-16 svc-lead">We work on:</p>
-                    <ul class="p-16"><li>Navigation structure</li><li>Page hierarchy</li><li>Content grouping</li><li>Categories</li><li>Menus</li><li>Search structure</li><li>Feature organisation</li></ul>
-                    <p class="p-16">A clear structure helps users find what they need without going through unnecessary screens.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">User Flow Design</div>
-                    <p class="p-16">User flows show the steps required to complete a task.</p>
-                    <p class="p-16 svc-lead">We create flows for:</p>
-                    <ul class="p-16"><li>Registration</li><li>Login</li><li>Onboarding</li><li>Search</li><li>Product selection</li><li>Checkout</li><li>Booking</li><li>Payments</li><li>Account management</li><li>Subscriptions</li><li>Support requests</li></ul>
-                    <p class="p-16">We remove unnecessary steps and organise actions in a logical order.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">UX Wireframing</div>
-                    <p class="p-16">Wireframes help define the structure of each screen before detailed UI design begins.</p>
-                    <p class="p-16 svc-lead">We use wireframes to plan:</p>
-                    <ul class="p-16"><li>Content placement</li><li>Navigation</li><li>Screen hierarchy</li><li>User actions</li><li>Forms</li><li>CTAs</li><li>Feature placement</li><li>Page structure</li></ul>
-                    <p class="p-16">This gives your team a clear view of the product before visual design starts.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Website UX Design</div>
-                    <p class="p-16">Your website needs to help visitors find information and take action.</p>
-                    <p class="p-16 svc-lead">Our UX web design services focus on:</p>
-                    <ul class="p-16"><li>Website structure</li><li>Navigation</li><li>Page hierarchy</li><li>User journeys</li><li>Landing pages</li><li>Forms</li><li>Product pages</li><li>Service pages</li><li>Checkout</li><li>Calls to action</li><li>Mobile usability</li></ul>
-                    <p class="p-16">We plan the experience around what visitors need to find and do.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Mobile UX Design</div>
-                    <p class="p-16">Mobile users interact with smaller screens and touch controls.</p>
-                    <p class="p-16 svc-lead">We plan mobile experiences around:</p>
-                    <ul class="p-16"><li>Touch interactions</li><li>Navigation</li><li>Screen order</li><li>User flows</li><li>Forms</li><li>Onboarding</li><li>Search</li><li>Checkout</li><li>Account management</li><li>Error handling</li></ul>
-                    <p class="p-16">The goal is to keep important actions easy to access on smaller screens.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">SaaS UX Design</div>
-                    <p class="p-16">SaaS products often contain many features and user roles.</p>
-                    <p class="p-16 svc-lead">Our UX services help organise:</p>
-                    <ul class="p-16"><li>Dashboards</li><li>User accounts</li><li>Admin panels</li><li>Reports</li><li>Settings</li><li>Data management</li><li>Subscriptions</li><li>Notifications</li><li>Search</li><li>Filters</li><li>User permissions</li></ul>
-                    <p class="p-16">We create structures that help users understand where features are located and how different sections connect.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">UX Audit</div>
-                    <p class="p-16">Already have a website or product?</p>
-                    <p class="p-16">Our UX audit reviews the current experience and identifies areas creating problems for users.</p>
-                    <p class="p-16 svc-lead">We review:</p>
-                    <ul class="p-16"><li>Navigation</li><li>User flows</li><li>Information architecture</li><li>Forms</li><li>Content structure</li><li>Mobile usability</li><li>Checkout</li><li>Onboarding</li><li>Error handling</li><li>Page hierarchy</li><li>Accessibility</li></ul>
-                    <p class="p-16">You receive clear recommendations based on the issues found during the review.</p>
-                </div></div>
-                <div class="col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">UX Redesign</div>
-                    <p class="p-16">An existing product does not always need a complete rebuild.</p>
-                    <p class="p-16">We review the current experience and identify areas needing improvement.</p>
-                    <p class="p-16 svc-lead">A UX redesign may focus on:</p>
-                    <ul class="p-16"><li>Navigation</li><li>User journeys</li><li>Page structure</li><li>Forms</li><li>Checkout</li><li>Onboarding</li><li>Search</li><li>Account management</li><li>Mobile experience</li><li>Feature organisation</li></ul>
-                    <p class="p-16">We focus on the areas creating the most difficulty for users.</p>
-                </div></div>
-                <div class="col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Usability Testing</div>
-                    <p class="p-16">We review how users interact with important parts of your product.</p>
-                    <p class="p-16 svc-lead">Testing may cover:</p>
-                    <ul class="p-16"><li>Navigation</li><li>Forms</li><li>Search</li><li>Checkout</li><li>Registration</li><li>Onboarding</li><li>Product selection</li><li>Account management</li><li>Key product features</li></ul>
-                    <p class="p-16">The findings help your team understand where users face confusion or delays.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:24px;--vg:24px">
+            <h2 class="fz-t48 fz-w700">Our <span class="text-crimson">UI UX Design Services</span></h2>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">User Research</h3><p class="fz-t16 fz-w400 fz-mut">We start by learning about your users and their needs.</p><p class="fz-t16 fz-w400 fz-mut">Our research process looks at:</p><p class="fz-t16 fz-w400 fz-mut">Target users<br>User goals<br>Common tasks<br>User problems<br>Existing feedback<br>Product requirements<br>Competitor experiences</p><p class="fz-t16 fz-w400 fz-mut">Research findings help guide decisions about navigation, content, screens, and user flows.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">User Journey Mapping</h3><p class="fz-t16 fz-w400 fz-mut">A user journey shows how people move through your product.</p><p class="fz-t16 fz-w400 fz-mut">We map:</p><p class="fz-t16 fz-w400 fz-mut">Entry points<br>User goals<br>Key actions<br>Decision points<br>Friction areas<br>Completion points</p><p class="fz-t16 fz-w400 fz-mut">This helps your team understand where users face problems during important tasks.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Information Architecture</h3><p class="fz-t16 fz-w400 fz-mut">Information architecture determines how content and features are organised.</p><p class="fz-t16 fz-w400 fz-mut">We work on:</p><p class="fz-t16 fz-w400 fz-mut">Navigation structure<br>Page hierarchy<br>Content grouping<br>Categories<br>Menus<br>Search structure<br>Feature organisation</p><p class="fz-t16 fz-w400 fz-mut">A clear structure helps users find what they need without going through unnecessary screens.</p></div></div>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">User Flow Design</h3><p class="fz-t16 fz-w400 fz-mut">User flows show the steps required to complete a task.</p><p class="fz-t16 fz-w400 fz-mut">We create flows for:</p><p class="fz-t16 fz-w400 fz-mut">Registration<br>Login<br>Onboarding<br>Search<br>Product selection<br>Checkout<br>Booking<br>Payments<br>Account management<br>Subscriptions<br>Support requests</p><p class="fz-t16 fz-w400 fz-mut">We remove unnecessary steps and organise actions in a logical order.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">UX Wireframing</h3><p class="fz-t16 fz-w400 fz-mut">Wireframes help define the structure of each screen before detailed UI design begins.</p><p class="fz-t16 fz-w400 fz-mut">We use wireframes to plan:</p><p class="fz-t16 fz-w400 fz-mut">Content placement<br>Navigation<br>Screen hierarchy<br>User actions<br>Forms<br>CTAs<br>Feature placement<br>Page structure</p><p class="fz-t16 fz-w400 fz-mut">This gives your team a clear view of the product before visual design starts.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Website UX Design</h3><p class="fz-t16 fz-w400 fz-mut">Your website needs to help visitors find information and take action.</p><p class="fz-t16 fz-w400 fz-mut">Our UX web design services focus on:</p><p class="fz-t16 fz-w400 fz-mut">Website structure<br>Navigation<br>Page hierarchy<br>User journeys<br>Landing pages<br>Forms<br>Product pages<br>Service pages<br>Checkout<br>Calls to action<br>Mobile usability</p><p class="fz-t16 fz-w400 fz-mut">We plan the experience around what visitors need to find and do.</p></div></div>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Mobile UX Design</h3><p class="fz-t16 fz-w400 fz-mut">Mobile users interact with smaller screens and touch controls.</p><p class="fz-t16 fz-w400 fz-mut">We plan mobile experiences around:</p><p class="fz-t16 fz-w400 fz-mut">Touch interactions<br>Navigation<br>Screen order<br>User flows<br>Forms<br>Onboarding<br>Search<br>Checkout<br>Account management<br>Error handling</p><p class="fz-t16 fz-w400 fz-mut">The goal is to keep important actions easy to access on smaller screens.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">SaaS UX Design</h3><p class="fz-t16 fz-w400 fz-mut">SaaS products often contain many features and user roles.</p><p class="fz-t16 fz-w400 fz-mut">Our UX services help organise:</p><p class="fz-t16 fz-w400 fz-mut">Dashboards<br>User accounts<br>Admin panels<br>Reports<br>Settings<br>Data management<br>Subscriptions<br>Notifications<br>Search<br>Filters<br>User permissions</p><p class="fz-t16 fz-w400 fz-mut">We create structures that help users understand where features are located and how different sections connect.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">UX Audit</h3><p class="fz-t16 fz-w400 fz-mut">Already have a website or product?</p><p class="fz-t16 fz-w400 fz-mut">Our UX audit reviews the current experience and identifies areas creating problems for users.</p><p class="fz-t16 fz-w400 fz-mut">We review:</p><p class="fz-t16 fz-w400 fz-mut">Navigation<br>User flows<br>Information architecture<br>Forms<br>Content structure<br>Mobile usability<br>Checkout<br>Onboarding<br>Error handling<br>Page hierarchy<br>Accessibility</p><p class="fz-t16 fz-w400 fz-mut">You receive clear recommendations based on the issues found during the review.</p></div></div>
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">UX Redesign</h3><p class="fz-t16 fz-w400 fz-mut">An existing product does not always need a complete rebuild.</p><p class="fz-t16 fz-w400 fz-mut">We review the current experience and identify areas needing improvement.</p><p class="fz-t16 fz-w400 fz-mut">A UX redesign may focus on:</p><p class="fz-t16 fz-w400 fz-mut">Navigation<br>User journeys<br>Page structure<br>Forms<br>Checkout<br>Onboarding<br>Search<br>Account management<br>Mobile experience<br>Feature organisation</p><p class="fz-t16 fz-w400 fz-mut">We focus on the areas creating the most difficulty for users.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Usability Testing</h3><p class="fz-t16 fz-w400 fz-mut">We review how users interact with important parts of your product.</p><p class="fz-t16 fz-w400 fz-mut">Testing may cover:</p><p class="fz-t16 fz-w400 fz-mut">Navigation<br>Forms<br>Search<br>Checkout<br>Registration<br>Onboarding<br>Product selection<br>Account management<br>Key product features</p><p class="fz-t16 fz-w400 fz-mut">The findings help your team understand where users face confusion or delays.</p></div></div>
         </div>
     </section>
 
     <!-- Types of Products We Design -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Types of <span class="text-crimson">Products We Design</span></h2>
-                <p class="svc-intro p-xsm">Our UX services cover different digital products and business needs.</p>
-                <p class="svc-intro p-xsm">We work on:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>E-commerce websites</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>SaaS platforms</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Mobile apps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Web applications</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Healthcare platforms</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Finance products</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Education platforms</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Booking platforms</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Food delivery products</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Marketplaces</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Business software</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Customer portals</span></div></div>
-                <div class="col-md-6"><div class="svc-item is-plain p-16"><span>Admin dashboards</span></div></div>
-                <div class="col-md-6"><div class="svc-item is-plain p-16"><span>Enterprise applications</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Types of <span class="text-crimson">Products We Design</span></h2>
+            <p class="fz-t18 fz-w400 fz-mut">Our UX services cover different digital products and business needs.</p>
+            <h3 class="fz-t20 fz-w800">We work on:</h3>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:16px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700">E-commerce websites</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700">SaaS platforms</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700">Mobile apps</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:16px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700">Web applications</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700">Healthcare platforms</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700">Finance products</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:16px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700">Education platforms</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700">Booking platforms</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700">Food delivery products</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:16px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700">Marketplaces</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700">Business software</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700">Customer portals</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:16px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700">Admin dashboards</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700">Enterprise applications</p></div></div></div>
         </div>
     </section>
 
     <!-- Our UX Design Process -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our <span class="text-crimson">UX Design Process</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 1</div>
-                    <div class="svc-card-title p-xsm">Discovery</div>
-                    <p class="p-16">We learn about your product, business goals, users, and current challenges.</p>
-                    <ul class="p-16"><li>Stakeholder interviews</li><li>Product review</li><li>Analytics review</li><li>Goals and constraints</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 2</div>
-                    <div class="svc-card-title p-xsm">User Research</div>
-                    <p class="p-16">We study your users to understand their needs, tasks, and frustrations.</p>
-                    <ul class="p-16"><li>User interviews</li><li>Surveys and feedback</li><li>Competitor review</li><li>User personas</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 3</div>
-                    <div class="svc-card-title p-xsm">Journeys and Architecture</div>
-                    <p class="p-16">We map user journeys and organise content and features into a clear structure.</p>
-                    <ul class="p-16"><li>Journey maps</li><li>Information architecture</li><li>Navigation structure</li><li>Feature grouping</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 4</div>
-                    <div class="svc-card-title p-xsm">User Flows and Wireframes</div>
-                    <p class="p-16">We plan the steps for key tasks and lay out each screen.</p>
-                    <ul class="p-16"><li>Task flows</li><li>Low-fidelity wireframes</li><li>Screen hierarchy</li><li>Feedback round</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 5</div>
-                    <div class="svc-card-title p-xsm">Prototype and Test</div>
-                    <p class="p-16">We build a clickable prototype and test it with real users.</p>
-                    <ul class="p-16"><li>Interactive prototype</li><li>Usability testing</li><li>Findings report</li><li>Design changes</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 6</div>
-                    <div class="svc-card-title p-xsm">Handoff and Support</div>
-                    <p class="p-16">We hand the validated UX over to UI design and development and stay involved during the build.</p>
-                    <ul class="p-16"><li>UX documentation</li><li>Annotated wireframes</li><li>Developer Q&amp;A</li><li>Post-launch review</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Our <span class="text-crimson">UX Design Process</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">01</h2></div><p class="fz-t18 fz-w800">Discovery</p><p class="fz-t16 fz-w400 fz-mut">We learn about your product, business goals, users, and current challenges.<br><br>Stakeholder interviews<br>Product review<br>Analytics review<br>Goals and constraints</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">02</h2></div><p class="fz-t18 fz-w800">User Research</p><p class="fz-t16 fz-w400 fz-mut">We study your users to understand their needs, tasks, and frustrations.<br><br>User interviews<br>Surveys and feedback<br>Competitor review<br>User personas</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">03</h2></div><p class="fz-t18 fz-w800">Journeys and Architecture</p><p class="fz-t16 fz-w400 fz-mut">We map user journeys and organise content and features into a clear structure.<br><br>Journey maps<br>Information architecture<br>Navigation structure<br>Feature grouping</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">04</h2></div><p class="fz-t18 fz-w800">User Flows and Wireframes</p><p class="fz-t16 fz-w400 fz-mut">We plan the steps for key tasks and lay out each screen.<br><br>Task flows<br>Low-fidelity wireframes<br>Screen hierarchy<br>Feedback round</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">05</h2></div><p class="fz-t18 fz-w800">Prototype and Test</p><p class="fz-t16 fz-w400 fz-mut">We build a clickable prototype and test it with real users.<br><br>Interactive prototype<br>Usability testing<br>Findings report<br>Design changes</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">06</h2></div><p class="fz-t18 fz-w800">Handoff and Support</p><p class="fz-t16 fz-w400 fz-mut">We hand the validated UX over to UI design and development and stay involved during the build.<br><br>UX documentation<br>Annotated wireframes<br>Developer Q&amp;A<br>Post-launch review</p></div></div></div>
         </div>
     </section>
 

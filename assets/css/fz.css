@@ -1,0 +1,141 @@
+/* ==========================================================================
+   fz.css: Figma auto-layout sections (service pages).
+   Each frame is a flex box; --g = gap, --pt/--pr/--pb/--pl = padding (from Figma).
+   Desktop follows Figma 1:1; tablet/phone wrap rows and scale spacing down.
+   ========================================================================== */
+.fz-sec { --fz-text: #101010; }
+.fz-sec .fz-f,
+.fz-sec .fz-v { display: flex; gap: var(--g, 0px); min-width: 0; }
+.fz-sec .fz-v { flex-direction: column; }
+.fz-sec .fz-h { flex-direction: row; align-items: stretch; }
+.fz-sec .fz-ac { align-items: center; }
+.fz-sec .fz-v.fz-ac > * { max-width: 100%; }
+.fz-sec .fz-jc { justify-content: center; }
+.fz-sec .fz-h > .fz-fill { flex: 1 1 0; }
+.fz-sec .fz-h > .fz-fixed { flex: 0 1 var(--w); }
+.fz-sec .fz-pad { padding: var(--pt) var(--pr) var(--pb) var(--pl); }
+.fz-sec .fz-inline { align-items: center; }
+
+/* Typography */
+.fz-sec h2, .fz-sec h3, .fz-sec p, .fz-sec ul { margin: 0; }
+.fz-sec h2, .fz-sec h3 { color: var(--fz-text); line-height: 1.2; }
+.fz-sec p, .fz-sec li { line-height: 1.6; color: var(--fz-text); }
+.fz-sec .fz-t48 { font-size: 48px !important; }
+.fz-sec .fz-t40 { font-size: 40px !important; }
+.fz-sec .fz-t32 { font-size: 32px !important; }
+.fz-sec .fz-t24 { font-size: 24px !important; line-height: 1.3; }
+.fz-sec .fz-t20 { font-size: 20px !important; line-height: 1.35; }
+.fz-sec .fz-t18 { font-size: 18px !important; }
+.fz-sec .fz-t16 { font-size: 16px !important; }
+.fz-sec .fz-t14 { font-size: 14px !important; }
+.fz-sec .fz-w300 { font-weight: 300; }
+.fz-sec .fz-w400 { font-weight: 400; }
+.fz-sec .fz-w500 { font-weight: 500; }
+.fz-sec .fz-w600 { font-weight: 600; }
+.fz-sec .fz-w700 { font-weight: 700; }
+.fz-sec .fz-w800 { font-weight: 800; }
+.fz-sec .fz-mut { color: #666 !important; }
+.fz-sec .fz-soft { color: #aaa !important; }
+.fz-sec .text-white { color: #fff !important; }
+.fz-sec .text-crimson { color: #d81f28 !important; }
+
+/* Lists: icon + text rows */
+.fz-sec .fz-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: var(--g, 10px); }
+.fz-sec .fz-list li { display: flex; align-items: flex-start; gap: 10px; }
+.fz-sec .fz-list li > span:last-child { flex: 1; min-width: 0; }
+.fz-sec .fz-dot { flex: 0 0 5px; width: 5px; height: 5px; border-radius: 50%; margin-top: calc(0.8em - 2px); }
+.fz-sec .fz-list .fz-ico { margin-top: 0.15em; }
+.fz-sec .fz-ico { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; }
+.fz-sec .fz-ico img { display: block; }
+.fz-sec .fz-ibox { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; border-radius: 4px; }
+.fz-sec .fz-bar { flex: 0 0 6px; width: 6px; align-self: stretch; min-height: 32px; border-radius: 1px; }
+
+/* Images */
+.fz-sec .fz-img { flex: 0 1 var(--w); max-width: 100%; overflow: hidden; }
+.fz-sec .fz-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Dark sections */
+.fz-dark h2, .fz-dark h3 { color: #fff; }
+
+/* ---------- Laptop ---------- */
+@media (max-width: 1399px) {
+    .fz-sec .fz-t48 { font-size: 42px !important; }
+    .fz-sec .fz-t40 { font-size: 36px !important; }
+}
+
+/* ---------- Tablet: 3-4 card rows become 2 per row, side-by-side blocks stack ---------- */
+@media (max-width: 991px) {
+    .fz-sec .fz-t48 { font-size: 34px !important; }
+    .fz-sec .fz-t40 { font-size: 32px !important; }
+    .fz-sec .fz-t32 { font-size: 28px !important; }
+    .fz-sec .fz-t24 { font-size: 21px !important; }
+    .fz-sec .fz-t18 { font-size: 17px !important; }
+    .fz-sec .fz-h { flex-wrap: wrap; }
+    .fz-sec .fz-h.fz-n3 > .fz-fill,
+    .fz-sec .fz-h.fz-n4 > .fz-fill { flex: 1 1 calc(50% - var(--g, 0px)); }
+    .fz-sec .fz-h.fz-n2 > .fz-fixed,
+    .fz-sec .fz-h.fz-n2 > .fz-img { flex: 1 1 100%; }
+    .fz-sec .fz-h.fz-n2:has(> .fz-img) > * { flex: 1 1 100%; }
+    .fz-sec .fz-h.fz-inline { flex-wrap: nowrap; }
+    .fz-sec .fz-pad { padding: min(var(--pt), 32px) min(var(--pr), 28px) min(var(--pb), 32px) min(var(--pl), 28px); }
+    .fz-sec .fz-v, .fz-sec .fz-f { gap: min(var(--g, 0px), 40px); }
+}
+
+/* ---------- Phone: everything in one column ---------- */
+@media (max-width: 767px) {
+    .fz-sec .fz-t48, .fz-sec .fz-t40 { font-size: 28px !important; }
+    .fz-sec .fz-t32 { font-size: 24px !important; }
+    .fz-sec .fz-t24 { font-size: 20px !important; }
+    .fz-sec .fz-t20 { font-size: 18px !important; }
+    .fz-sec .fz-t18 { font-size: 16px !important; }
+    .fz-sec .fz-h:not(.fz-inline) > * { flex: 1 1 100% !important; }
+    .fz-sec .fz-pad { padding: min(var(--pt), 24px) min(var(--pr), 20px) min(var(--pb), 24px) min(var(--pl), 20px); }
+    .fz-sec .fz-v, .fz-sec .fz-f { gap: min(var(--g, 0px), 28px); }
+    .fz-sec .fz-list { gap: min(var(--g, 10px), 10px); }
+}
+
+/* Icon + text rows (cards, callouts): text takes the remaining width */
+.fz-sec .fz-inline > p, .fz-sec .fz-inline > h3 { flex: 1 1 0; min-width: 0; }
+
+/* Icons sitting directly in a column (card header icons) stay at the left, like Figma */
+.fz-sec .fz-v > .fz-ico,
+.fz-sec .fz-v > .fz-ibox { align-self: flex-start; }
+.fz-sec .fz-v.fz-ac > .fz-ico,
+.fz-sec .fz-v.fz-ac > .fz-ibox { align-self: center; }
+
+/* Rows made only of text (two-column checklists): equal columns like Figma */
+.fz-sec .fz-h:not(.fz-inline) > p,
+.fz-sec .fz-h:not(.fz-inline) > h3 { flex: 1 1 0; min-width: 0; }
+@media (max-width: 575px) {
+    .fz-sec .fz-h:not(.fz-inline) > p { flex: 1 1 100%; }
+}
+
+/* Images stacked in a column: width-driven, height from aspect-ratio */
+.fz-sec .fz-v > .fz-img { flex: none; width: 100%; max-width: var(--w); }
+
+/* Comparison tables (rows of filled cells, no gap): keep columns on small screens */
+@media (max-width: 991px) {
+    .fz-sec .fz-h.fz-trow { flex-wrap: nowrap; }
+    .fz-sec .fz-h.fz-trow > * { flex: 1 1 0 !important; min-width: 0; }
+}
+@media (max-width: 767px) {
+    .fz-sec .fz-h.fz-trow > .fz-pad { padding: 10px 8px !important; }
+    .fz-sec .fz-h.fz-trow p, .fz-sec .fz-h.fz-trow h3 { font-size: 13px !important; line-height: 1.35; }
+}
+
+/* Short last row of a 3-column card grid: cards keep 1/3 width like Figma (no stretching) */
+.fz-sec .fz-h > .fz-c3 { flex: 0 1 calc((100% - 48px) / 3); }
+@media (max-width: 991px) {
+    .fz-sec .fz-h > .fz-c3 { flex: 1 1 calc(50% - var(--g, 0px)); }
+}
+
+/* Two-column checklists: an odd last item keeps half width */
+.fz-sec .fz-h > .fz-c2 { flex: 0 1 calc(50% - 12px); }
+/* Icon placed after the text in a row (e.g. step number left, icon right) sits at the far end */
+.fz-sec .fz-h > p + .fz-ico:last-child,
+.fz-sec .fz-h > h2 + .fz-ico:last-child { margin-left: auto; }
+
+/* Phone: when a row of cards wraps, use the same spacing as between rows (parent column gap) */
+@media (max-width: 767px) {
+    .fz-sec .fz-v > .fz-h:not(.fz-inline):not(.fz-trow) { row-gap: min(var(--vg, 16px), 28px); }
+}

@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="assets/css/custom.css">
     <link rel="stylesheet" href="assets/css/services.css">
     <link rel="stylesheet" href="assets/css/svc.css">
+    <link rel="stylesheet" href="assets/css/fz.css">
 </head>
 
 <body class="service-page">
@@ -43,205 +44,63 @@
     <?php include 'assets/include/brands-loop.php'; ?>
 
     <!-- Is Your Ecommerce Store Getting Traffic But Missing Sales? -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2">Is Your Ecommerce Store Getting Traffic But <span class="text-crimson">Missing Sales?</span></h2>
-                <p class="svc-intro p-xsm">A good product needs a good shopping experience. If your store looks outdated or feels difficult to use, visitors may leave before placing an order.</p>
-                <p class="svc-sub p-text-21">You may be dealing with:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>High website traffic but low sales</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Poor conversion rates</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Expensive advertising with limited returns</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Low product visibility on Google</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>High cart abandonment rates</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Increasing competition from larger brands</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">Our team identifies these issues and develops customized solutions that improve both user experience and business performance.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center">Is Your Ecommerce Store Getting Traffic But <span class="text-crimson">Missing Sales?</span></h2><p class="fz-t18 fz-w500 text-center">A good product needs a good shopping experience. If your store looks outdated or feels difficult to use, visitors may leave before placing an order.</p><p class="fz-t18 fz-w500 text-center">You may be dealing with:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">High website traffic but low sales</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Poor conversion rates</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Expensive advertising with limited returns</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Low product visibility on Google</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">High cart abandonment rates</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Increasing competition from larger brands</p></div></div></div>
+            <div class="fz-f fz-h fz-pad fz-jc fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-center">Our team identifies these issues and develops customized solutions that improve both user experience and business performance.</p></div>
         </div>
     </section>
 
     <!-- What Is Ecommerce Optimization? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">What Is <span class="text-crimson">Ecommerce Optimization?</span></h2>
-                <p class="svc-intro p-xsm">Ecommerce optimization is the process of improving your online store to attract qualified visitors, create a better shopping experience, and increase completed purchases.</p>
-                <p class="svc-intro p-xsm">Our approach covers both search visibility and customer experience.</p>
-                <p class="svc-sub p-text-21">We look at:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Search visibility</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Site speed</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Navigation and search</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Product pages</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile shopping experience</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Cart and checkout</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Trust signals</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Analytics and tracking</span></div></div>
-            </div>
-            <img src="assets/images/services/ecommerce-seo/wide.webp" class="svc-wide-img mt-5" alt="Online store optimization">
-            <div class="svc-callout is-plain"><p class="p-16">The goal is simple. Help more of your existing visitors become customers.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">What Is <span class="text-crimson">Ecommerce Optimization?</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Ecommerce optimization is the process of improving your online store to attract qualified visitors, create a better shopping experience, and increase completed purchases.</p><p class="fz-t16 fz-w400 fz-mut">Our approach covers both search visibility and customer experience.</p><p class="fz-t16 fz-w400 fz-mut">We look at:</p><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Search visibility</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Navigation and search</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Mobile shopping experience</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Trust signals</span></li></ul></div><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Site speed</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Product pages</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Cart and checkout</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Analytics and tracking</span></li></ul></div></div></div>
+            <div class="fz-img" style="--w:1280px;aspect-ratio:1280/320;border-radius:12px"><img src="assets/images/services/ecommerce-optimization/wide.webp" alt="" loading="lazy"></div>
+            <p class="fz-t16 fz-w400 fz-mut">The goal is simple. Help more of your existing visitors become customers.</p>
         </div>
     </section>
 
     <!-- Our E-Commerce Optimization Services -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our <span class="text-crimson">E-Commerce Optimization</span> Services</h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Ecommerce SEO Optimization</div>
-                    <p class="p-16">Increase your online visibility and attract shoppers actively searching for your products.</p>
-                    <p class="p-16 svc-lead">We optimize:</p>
-                    <ul class="p-16"><li>Product page SEO</li><li>Category and collection pages</li><li>Keyword research</li><li>Meta titles &amp; descriptions</li><li>Internal linking</li><li>Product schema markup</li><li>Image optimization</li><li>Technical SEO</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">E-commerce Website Optimization</div>
-                    <p class="p-16">We improve your website’s overall performance and usability.</p>
-                    <p class="p-16 svc-lead">We optimize:</p>
-                    <ul class="p-16"><li>Homepage layout</li><li>Navigation structure</li><li>Product filtering</li><li>Search functionality</li><li>Product discovery</li><li>Mobile responsiveness</li><li>Website speed</li><li>Accessibility</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Ecommerce Conversion Optimization</div>
-                    <p class="p-16">We help convert more visitors into paying customers by improving every stage of the buying process.</p>
-                    <p class="p-16 svc-lead">Our CRO services include:</p>
-                    <ul class="p-16"><li>User behavior analysis</li><li>Heatmap analysis</li><li>Session recordings</li><li>Landing page optimization</li><li>A/B testing</li><li>Trust signal implementation</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Product Page Optimization</div>
-                    <p class="p-16">Product pages do most of the selling. We make them clearer and more persuasive.</p>
-                    <p class="p-16 svc-lead">We improve:</p>
-                    <ul class="p-16"><li>Product titles and descriptions</li><li>Images and video</li><li>Pricing and offers</li><li>Reviews and social proof</li><li>Add-to-cart placement</li><li>Cross-sells and upsells</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Cart &amp; Checkout Optimization</div>
-                    <p class="p-16">Small checkout problems cause big revenue losses. We remove friction from the final steps.</p>
-                    <p class="p-16 svc-lead">We review:</p>
-                    <ul class="p-16"><li>Cart page layout</li><li>Checkout steps</li><li>Guest checkout</li><li>Payment options</li><li>Shipping clarity</li><li>Abandoned cart recovery</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Mobile Commerce Optimization</div>
-                    <p class="p-16">Most shoppers browse on their phones. We make mobile shopping fast and easy.</p>
-                    <p class="p-16 svc-lead">We focus on:</p>
-                    <ul class="p-16"><li>Mobile page speed</li><li>Tap-friendly buttons</li><li>Mobile filters and search</li><li>Mobile product galleries</li><li>Mobile checkout</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700">Our <span class="text-crimson">E-Commerce Optimization</span> Services</h2></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Ecommerce SEO Optimization</h3><p class="fz-t16 fz-w400 fz-mut">Increase your online visibility and attract shoppers actively searching for your products.</p><p class="fz-t16 fz-w700 fz-mut">We optimize:</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Product page SEO</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Category and collection pages</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Keyword research</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Meta titles &amp; descriptions</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Internal linking</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Product schema markup</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Image optimization</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Technical SEO</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">E-commerce Website Optimization</h3><p class="fz-t16 fz-w400 fz-mut">We improve your website's overall performance and usability.</p><p class="fz-t16 fz-w700 fz-mut">We optimize:</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Homepage layout</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Navigation structure</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Product filtering</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Search functionality</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Product discovery</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Mobile responsiveness</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Website speed</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Accessibility</span></li></ul></div></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Ecommerce Conversion Optimization</h3><p class="fz-t16 fz-w400 fz-mut">We help convert more visitors into paying customers by improving every stage of the buying process.</p><p class="fz-t16 fz-w700 fz-mut">Our CRO services include:</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>User behavior analysis</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Heatmap analysis</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Session recordings</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Landing page optimization</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>A/B testing</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Trust signal implementation</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Product Page Optimization</h3><p class="fz-t16 fz-w400 fz-mut">Product pages do most of the selling. We make them clearer and more persuasive.</p><p class="fz-t16 fz-w700 fz-mut">We improve:</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Product titles and descriptions</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Images and video</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Pricing and offers</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Reviews and social proof</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Add-to-cart placement</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Cross-sells and upsells</span></li></ul></div></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Cart &amp; Checkout Optimization</h3><p class="fz-t16 fz-w400 fz-mut">Small checkout problems cause big revenue losses. We remove friction from the final steps.</p><p class="fz-t16 fz-w700 fz-mut">We review:</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Cart page layout</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Checkout steps</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Guest checkout</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Payment options</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Shipping clarity</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Abandoned cart recovery</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Mobile Commerce Optimization</h3><p class="fz-t16 fz-w400 fz-mut">Most shoppers browse on their phones. We make mobile shopping fast and easy.</p><p class="fz-t16 fz-w700 fz-mut">We focus on:</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Mobile page speed</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Tap-friendly buttons</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Mobile filters and search</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Mobile product galleries</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Mobile checkout</span></li></ul></div></div></div></div>
         </div>
     </section>
 
     <!-- Conversion Ecommerce Strategies That Focus on Sales -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Conversion Ecommerce Strategies That Focus on Sales</h2>
-                <p class="svc-intro p-xsm">Your store affects how customers view your brand and how easily they complete a purchase. We focus on the changes most likely to increase revenue.</p>
-                <p class="svc-sub p-text-21">Our strategies help you achieve:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improved conversion opportunities</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Strong SEO</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile responsiveness</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Optimized product pages</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Easy checkout</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Higher average order value</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Fewer abandoned carts</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>More repeat purchases</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700">Conversion Ecommerce Strategies That Focus on Sales</h2><p class="fz-t16 fz-w400 fz-mut">Your store affects how customers view your brand and how easily they complete a purchase. We focus on the changes most likely to increase revenue.</p><p class="fz-t16 fz-w700 fz-mut">Our strategies help you achieve:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Improved conversion opportunities</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Strong SEO</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Mobile responsiveness</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Optimized product pages</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Easy checkout</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Higher average order value</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Fewer abandoned carts</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">More repeat purchases</p></div></div></div>
         </div>
     </section>
 
     <!-- How We Approach Increasing Conversion Rate in Ecommerce? -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">How <span class="text-crimson">We Approach Increasing Conversion</span> Rate in Ecommerce?</h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 1</div>
-                    <div class="svc-card-title p-xsm">Store Audit</div>
-                    <p class="p-16">We review your store’s SEO, speed, UX, and conversion funnel.</p>
-                    <ul class="p-16"><li>Funnel analysis</li><li>Speed and Core Web Vitals</li><li>UX review</li><li>SEO health check</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 2</div>
-                    <div class="svc-card-title p-xsm">Customer Behavior Research</div>
-                    <p class="p-16">We study how shoppers actually use your store.</p>
-                    <ul class="p-16"><li>Heatmaps</li><li>Session recordings</li><li>Drop-off points</li><li>Site search data</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 3</div>
-                    <div class="svc-card-title p-xsm">Prioritized Roadmap</div>
-                    <p class="p-16">We rank fixes by their expected impact on revenue.</p>
-                    <ul class="p-16"><li>Quick wins</li><li>High-impact tests</li><li>Technical fixes</li><li>Content updates</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 4</div>
-                    <div class="svc-card-title p-xsm">Implementation</div>
-                    <p class="p-16">We implement improvements across key pages and flows.</p>
-                    <ul class="p-16"><li>Product page updates</li><li>Navigation fixes</li><li>Checkout improvements</li><li>Speed optimization</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 5</div>
-                    <div class="svc-card-title p-xsm">A/B Testing</div>
-                    <p class="p-16">We test changes to confirm what really increases sales.</p>
-                    <ul class="p-16"><li>Test design</li><li>Experiment setup</li><li>Statistical analysis</li><li>Winning variants</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 6</div>
-                    <div class="svc-card-title p-xsm">Measure and Scale</div>
-                    <p class="p-16">We track results and roll out what works across the store.</p>
-                    <ul class="p-16"><li>Conversion rate</li><li>AOV and revenue</li><li>Cart abandonment</li><li>Monthly reporting</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:56px;--vg:56px">
+            <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center">How <span class="text-crimson">We Approach Increasing Conversion</span> Rate in Ecommerce?</h2></div>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step 1</span></p><h2 class="fz-t32 fz-w800">01</h2></div><p class="fz-t18 fz-w800">Store Audit</p><p class="fz-t16 fz-w400 fz-mut">We review your store's SEO, speed, UX, and conversion funnel.<br><br>Funnel analysis<br>Speed and Core Web Vitals<br>UX review<br>SEO health check</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step 2</span></p><h2 class="fz-t32 fz-w800">02</h2></div><p class="fz-t18 fz-w800">Customer Behavior Research</p><p class="fz-t16 fz-w400 fz-mut">We study how shoppers actually use your store.<br><br>Heatmaps<br>Session recordings<br>Drop-off points<br>Site search data</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step 3</span></p><h2 class="fz-t32 fz-w800">03</h2></div><p class="fz-t18 fz-w800">Prioritized Roadmap</p><p class="fz-t16 fz-w400 fz-mut">We rank fixes by their expected impact on revenue.<br><br>Quick wins<br>High-impact tests<br>Technical fixes<br>Content updates</p></div></div>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step 4</span></p><h2 class="fz-t32 fz-w800">04</h2></div><p class="fz-t18 fz-w800">Implementation</p><p class="fz-t16 fz-w400 fz-mut">We implement improvements across key pages and flows.<br><br>Product page updates<br>Navigation fixes<br>Checkout improvements<br>Speed optimization</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step 5</span></p><h2 class="fz-t32 fz-w800">05</h2></div><p class="fz-t18 fz-w800">A/B Testing</p><p class="fz-t16 fz-w400 fz-mut">We test changes to confirm what really increases sales.<br><br>Test design<br>Experiment setup<br>Statistical analysis<br>Winning variants</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step 6</span></p><h2 class="fz-t32 fz-w800">06</h2></div><p class="fz-t18 fz-w800">Measure and Scale</p><p class="fz-t16 fz-w400 fz-mut">We track results and roll out what works across the store.<br><br>Conversion rate<br>AOV and revenue<br>Cart abandonment<br>Monthly reporting</p></div></div>
         </div>
     </section>
 
     <!-- Why Should You Invest in Ecommerce Optimization? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Should You <span class="text-crimson">Invest in Ecommerce Optimization?</span></h2>
-                <p class="svc-intro p-xsm">Your website is often the first place customers interact with your brand. A confusing layout, slow page, or difficult checkout process can affect sales. Good optimization guides visitors from product discovery to purchase.</p>
-                <p class="svc-sub p-text-21">Optimization helps you:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Get more sales from existing traffic</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Lower your cost per acquisition</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Reduce cart abandonment</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Increase average order value</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve customer experience</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Grow repeat purchases</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Make better decisions with data</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Increase customer lifetime value</span></div></div>
-            </div>
-            <div class="svc-callout is-bar"><p class="p-16">Your website should make the next step clear at every stage.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700">Why Should You <span class="text-crimson">Invest in Ecommerce Optimization?</span></h2><p class="fz-t16 fz-w400 fz-mut">Your website is often the first place customers interact with your brand. A confusing layout, slow page, or difficult checkout process can affect sales. Good optimization guides visitors from product discovery to purchase.</p></div>
+            <div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800 text-crimson"><span class="text-crimson">Optimization helps you:</span></h3><div class="fz-f fz-h fz-fill fz-n2" style="--g:48px"><div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><ul class="fz-list" style="--g:20px"><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Get more sales from existing traffic</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Lower your cost per acquisition</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Reduce cart abandonment</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Increase average order value</span></li></ul></div><div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><ul class="fz-list" style="--g:20px"><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Improve customer experience</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Grow repeat purchases</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Make better decisions with data</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Increase customer lifetime value</span></li></ul></div></div></div>
+            <div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-bar" style="background:#d81f28"></span><p class="fz-t16 fz-w700 fz-mut">Your website should make the next step clear at every stage.</p></div>
         </div>
     </section>
 
     <!-- Tools We Use for Ecommerce Optimization -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Tools</span> We Use for Ecommerce Optimization</h2>
-                <p class="svc-intro p-xsm">We use industry-leading ecommerce and marketing tools to improve performance and drive measurable growth.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Google Analytics 4</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Google Merchant Center</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Google Ads</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Shopify</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>WooCommerce</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Klaviyo</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>SEMrush</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Ahrefs</span></div></div>
-                <div class="col-md-6"><div class="svc-item is-plain p-16"><span>Hotjar</span></div></div>
-                <div class="col-md-6"><div class="svc-item is-plain p-16"><span>Google Tag Manager</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:56px;--vg:56px">
+            <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center"><span class="text-crimson">Tools</span> We Use for Ecommerce Optimization</h2><p class="fz-t18 fz-w400 text-center">We use industry-leading ecommerce and marketing tools to improve performance and drive measurable growth.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Google Analytics 4</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Google Merchant Center</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Google Ads</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Shopify</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">WooCommerce</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Klaviyo</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">SEMrush</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Ahrefs</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Hotjar</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Google Tag Manager</p></div></div></div>
         </div>
     </section>
 

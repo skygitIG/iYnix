@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="assets/css/custom.css">
     <link rel="stylesheet" href="assets/css/services.css">
     <link rel="stylesheet" href="assets/css/svc.css">
+    <link rel="stylesheet" href="assets/css/fz.css">
 </head>
 
 <body class="service-page">
@@ -43,309 +44,95 @@
     <?php include 'assets/include/brands-loop.php'; ?>
 
     <!-- Are Users Struggling With Your Website or App? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2">Are Users Struggling With Your Website <span class="text-crimson">or App?</span></h2>
-                <p class="svc-intro p-xsm">Poor interactions often make a product harder to use. Users may click the wrong button, miss important information, or stop during a task.</p>
-                <p class="svc-sub p-text-21">Your product may have:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Buttons that do not look clickable</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>No feedback after an action</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Confusing navigation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Unclear form errors</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Missing loading states</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Hard-to-tap mobile controls</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Too many steps</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Inconsistent interactions</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Unexpected screen changes</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Hidden features</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Confusing menus</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Poor mobile gestures</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">Good interaction design gives users clear feedback after every important action.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700 text-center">Are Users Struggling With Your Website <span class="text-crimson">or App?</span></h2>
+            <p class="fz-t18 fz-w400 fz-mut">Poor interactions often make a product harder to use. Users may click the wrong button, miss important information, or stop during a task.<br>Your product may have:</p>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Buttons that do not look clickable</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">No feedback after an action</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Confusing navigation</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Unclear form errors</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Missing loading states</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Hard-to-tap mobile controls</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Too many steps</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Inconsistent interactions</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Unexpected screen changes</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Hidden features</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Confusing menus</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Poor mobile gestures</p></div></div></div>
+            <div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:rgba(216,31,40,0.07);border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-center">Good interaction design gives users clear feedback after every important action.</p></div>
         </div>
     </section>
 
     <!-- UX Interaction Design Focused on User Actions -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">UX <span class="text-crimson">Interaction Design</span> Focused on User Actions</h2>
-                <p class="svc-intro p-xsm">Interaction design sits between the user and your digital product.</p>
-                <p class="svc-intro p-xsm">Our UX interaction design process looks at what users do, what they see, and how the product responds.</p>
-                <p class="svc-sub p-text-21">We work on:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Click interactions</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Tap interactions</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Scrolling</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Navigation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Forms</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Menus</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Buttons</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Hover states</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Loading states</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Error states</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Success messages</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Transitions</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Microinteractions</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Gestures</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Screen changes</span></div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">UX <span class="text-crimson">Interaction Design</span> Focused on User Actions</h2>
+            <p class="fz-t18 fz-w400 fz-mut">Interaction design sits between the user and your digital product.<br>Our UX interaction design process looks at what users do, what they see, and how the product responds.<br>We work on:</p>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Click interactions</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Tap interactions</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Scrolling</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Navigation</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Forms</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Menus</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Buttons</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Hover states</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Loading states</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Error states</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Success messages</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Transitions</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Microinteractions</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Gestures</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Screen changes</p></div></div></div>
         </div>
     </section>
 
     <!-- What Is User Interaction Design? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">What Is User <span class="text-crimson">Interaction Design</span>?</h2>
-                <p class="svc-intro p-xsm">User interaction design focuses on how people interact with digital interfaces.</p>
-                <p class="svc-intro p-xsm">Every action needs a clear response.</p>
-                <p class="svc-sub p-text-21">For example:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>A button should show when a user selects it.</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>A form should show whether the information was accepted.</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>A menu should make available options easy to understand.</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>A loading state should tell users when a process is taking time.</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>An error message should explain what needs to change.</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">Our user interaction design work brings these details together into a consistent experience.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">What Is User <span class="text-crimson">Interaction Design</span>?</h2>
+            <p class="fz-t18 fz-w400 fz-mut">User interaction design focuses on how people interact with digital interfaces.<br>Every action needs a clear response.<br>For example:</p>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">A button should show when a user selects it.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">A form should show whether the information was accepted.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">A menu should make available options easy to understand.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-c3" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">A loading state should tell users when a process is taking time.</p></div><div class="fz-f fz-v fz-pad fz-c3" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">An error message should explain what needs to change.</p></div></div></div>
+            <div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#fff2f2;border-radius:8px;--pt:20px;--pr:24px;--pb:20px;--pl:24px"><p class="fz-t16 fz-w700 text-center">Our user interaction design work brings these details together into a consistent experience.</p></div>
         </div>
     </section>
 
     <!-- User Experience and Interaction Design -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">User Experience and <span class="text-crimson">Interaction Design</span></h2>
-                <p class="svc-intro p-xsm">UX focuses on the complete experience users have with your product. Interaction design focuses more closely on individual actions and responses within that experience.</p>
-                <p class="svc-intro p-xsm">Our user experience and interaction design process connects both areas.</p>
-                <p class="svc-sub p-text-21">We review:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>User journeys</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>User goals</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Task flows</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Navigation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Screen structure</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Interactive elements</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Feedback</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Error handling</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Accessibility</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile interactions</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">This gives your product a clear structure from the first action to task completion.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">User Experience and <span class="text-crimson">Interaction Design</span></h2>
+            <p class="fz-t18 fz-w400 fz-mut">UX focuses on the complete experience users have with your product. Interaction design focuses more closely on individual actions and responses within that experience.<br>Our user experience and interaction design process connects both areas.<br>We review:</p>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">User journeys</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">User goals</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Task flows</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Navigation</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Screen structure</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Interactive elements</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Feedback</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Error handling</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Accessibility</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Mobile interactions</p></div></div></div>
+            <div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#fff2f2;border-radius:8px;--pt:20px;--pr:24px;--pb:20px;--pl:24px"><p class="fz-t16 fz-w700 text-center">This gives your product a clear structure from the first action to task completion.</p></div>
         </div>
     </section>
 
     <!-- Our Interaction Design Services -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our <span class="text-crimson">Interaction Design</span> Services</h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Website Interaction Design</div>
-                    <p class="p-16">Your website needs clear interactions across pages and sections.</p>
-                    <p class="p-16 svc-lead">Our interaction design website services cover:</p>
-                    <ul class="p-16"><li>Navigation menus</li><li>Buttons</li><li>Forms</li><li>Dropdowns</li><li>Search</li><li>Filters</li><li>Tabs</li><li>Accordions</li><li>Hover states</li><li>Sliders</li><li>Modals</li><li>Notifications</li><li>Form validation</li><li>Loading states</li><li>Error messages</li></ul>
-                    <p class="p-16">We design each interaction around what users need to do.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Web Interaction Design</div>
-                    <p class="p-16">Web applications often require more interactions than standard websites.</p>
-                    <p class="p-16 svc-lead">Our web interaction design work includes:</p>
-                    <ul class="p-16"><li>Dashboards</li><li>Data tables</li><li>Filters</li><li>Search</li><li>Forms</li><li>Menus</li><li>User accounts</li><li>Notifications</li><li>Settings</li><li>Reports</li><li>Multi-step processes</li></ul>
-                    <p class="p-16">We plan how each action works and how the interface responds.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Interactive Website Design</div>
-                    <p class="p-16">An interactive website needs a clear reason behind each interaction.</p>
-                    <p class="p-16 svc-lead">We design:</p>
-                    <ul class="p-16"><li>Interactive navigation</li><li>Scroll interactions</li><li>Product selectors</li><li>Interactive forms</li><li>Filters</li><li>Search interfaces</li><li>Accordions</li><li>Tabs</li><li>Interactive cards</li><li>Pop-ups</li><li>Form feedback</li><li>Interactive content sections</li></ul>
-                    <p class="p-16">The focus stays on usability and task completion.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Mobile Interaction Design</div>
-                    <p class="p-16">Mobile users rely on taps, swipes, scrolling, and other touch actions.</p>
-                    <p class="p-16 svc-lead">Our mobile interaction design covers:</p>
-                    <ul class="p-16"><li>Tap targets</li><li>Gestures</li><li>Swiping</li><li>Scrolling</li><li>Mobile navigation</li><li>Bottom navigation</li><li>Forms</li><li>Onboarding</li><li>Alerts</li><li>Notifications</li><li>Loading states</li><li>Error handling</li></ul>
-                    <p class="p-16">We keep interactions comfortable on smaller screens.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Microinteraction Design</div>
-                    <p class="p-16">Small interface responses help users understand what happened after an action.</p>
-                    <p class="p-16 svc-lead">We design microinteractions for:</p>
-                    <ul class="p-16"><li>Button states</li><li>Toggle controls</li><li>Form validation</li><li>Notifications</li><li>Loading indicators</li><li>Progress indicators</li><li>Success messages</li><li>Error messages</li><li>Menu changes</li><li>Selection states</li></ul>
-                    <p class="p-16">Each response gives users useful information without adding unnecessary movement.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Interactive Prototypes</div>
-                    <p class="p-16">A prototype lets your team review interactions before development.</p>
-                    <p class="p-16 svc-lead">We create interactive prototypes for:</p>
-                    <ul class="p-16"><li>Navigation</li><li>Forms</li><li>Checkout</li><li>Onboarding</li><li>Search</li><li>Menus</li><li>Dashboards</li><li>Key product features</li><li>Mobile flows</li></ul>
-                    <p class="p-16">You can review how screens connect and how important actions behave before development starts.</p>
-                </div></div>
-                <div class="col-12"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Interaction Design Audit</div>
-                    <p class="p-16">Already have a website or app?</p>
-                    <p class="p-16">Our interaction design audit reviews how users interact with your product.</p>
-                    <p class="p-16 svc-lead">We look at:</p>
-                    <ul class="p-16"><li>Buttons</li><li>Navigation</li><li>Forms</li><li>Menus</li><li>Feedback</li><li>Loading states</li><li>Error messages</li><li>User flows</li><li>Mobile interactions</li><li>Accessibility</li><li>Screen transitions</li></ul>
-                    <p class="p-16">We identify areas where interactions create confusion or unnecessary steps.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w800">Our <span class="text-crimson">Interaction Design</span> Services</h2>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:16px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Website Interaction Design</h3><p class="fz-t16 fz-w400 fz-mut">Your website needs clear interactions across pages and sections.</p><p class="fz-t16 fz-w400 fz-mut">Our interaction design website services cover:</p><p class="fz-t16 fz-w400 fz-mut">Navigation menus<br>Buttons<br>Forms<br>Dropdowns<br>Search<br>Filters<br>Tabs<br>Accordions<br>Hover states<br>Sliders<br>Modals<br>Notifications<br>Form validation<br>Loading states<br>Error messages</p><p class="fz-t16 fz-w400 fz-mut">We design each interaction around what users need to do.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Web Interaction Design</h3><p class="fz-t16 fz-w400 fz-mut">Web applications often require more interactions than standard websites.</p><p class="fz-t16 fz-w400 fz-mut">Our web interaction design work includes:</p><p class="fz-t16 fz-w400 fz-mut">Dashboards<br>Data tables<br>Filters<br>Search<br>Forms<br>Menus<br>User accounts<br>Notifications<br>Settings<br>Reports<br>Multi-step processes</p><p class="fz-t16 fz-w400 fz-mut">We plan how each action works and how the interface responds.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Interactive Website Design</h3><p class="fz-t16 fz-w400 fz-mut">An interactive website needs a clear reason behind each interaction.</p><p class="fz-t16 fz-w400 fz-mut">We design:</p><p class="fz-t16 fz-w400 fz-mut">Interactive navigation<br>Scroll interactions<br>Product selectors<br>Interactive forms<br>Filters<br>Search interfaces<br>Accordions<br>Tabs<br>Interactive cards<br>Pop-ups<br>Form feedback<br>Interactive content sections</p><p class="fz-t16 fz-w400 fz-mut">The focus stays on usability and task completion.</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:16px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Mobile Interaction Design</h3><p class="fz-t16 fz-w400 fz-mut">Mobile users rely on taps, swipes, scrolling, and other touch actions.</p><p class="fz-t16 fz-w400 fz-mut">Our mobile interaction design covers:</p><p class="fz-t16 fz-w400 fz-mut">Tap targets<br>Gestures<br>Swiping<br>Scrolling<br>Mobile navigation<br>Bottom navigation<br>Forms<br>Onboarding<br>Alerts<br>Notifications<br>Loading states<br>Error handling</p><p class="fz-t16 fz-w400 fz-mut">We keep interactions comfortable on smaller screens.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Microinteraction Design</h3><p class="fz-t16 fz-w400 fz-mut">Small interface responses help users understand what happened after an action.</p><p class="fz-t16 fz-w400 fz-mut">We design microinteractions for:</p><p class="fz-t16 fz-w400 fz-mut">Button states<br>Toggle controls<br>Form validation<br>Notifications<br>Loading indicators<br>Progress indicators<br>Success messages<br>Error messages<br>Menu changes<br>Selection states</p><p class="fz-t16 fz-w400 fz-mut">Each response gives users useful information without adding unnecessary movement.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Interactive Prototypes</h3><p class="fz-t16 fz-w400 fz-mut">A prototype lets your team review interactions before development.</p><p class="fz-t16 fz-w400 fz-mut">We create interactive prototypes for:</p><p class="fz-t16 fz-w400 fz-mut">Navigation<br>Forms<br>Checkout<br>Onboarding<br>Search<br>Menus<br>Dashboards<br>Key product features<br>Mobile flows</p><p class="fz-t16 fz-w400 fz-mut">You can review how screens connect and how important actions behave before development starts.</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:16px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Interaction Design Audit</h3><p class="fz-t16 fz-w400 fz-mut">Already have a website or app?</p><p class="fz-t16 fz-w400 fz-mut">Our interaction design audit reviews how users interact with your product.</p><p class="fz-t16 fz-w400 fz-mut">We look at:</p><p class="fz-t16 fz-w400 fz-mut">Buttons<br>Navigation<br>Forms<br>Menus<br>Feedback<br>Loading states<br>Error messages<br>User flows<br>Mobile interactions<br>Accessibility<br>Screen transitions</p><p class="fz-t16 fz-w400 fz-mut">We identify areas where interactions create confusion or unnecessary steps.</p></div></div></div>
         </div>
     </section>
 
     <!-- Types of Interactions We Design -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Types of Interactions <span class="text-crimson">We Design</span></h2>
-                <p class="svc-intro p-xsm">Our interaction design services cover common digital interactions such as:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Clicks</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Taps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Swipes</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Scrolling</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Hover</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Drag and drop</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Long press</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Pinch and zoom</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Form input</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Toggles and switches</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Keyboard navigation</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Pull to refresh</span></div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Types of Interactions <span class="text-crimson">We Design</span></h2>
+            <p class="fz-t18 fz-w400 fz-mut">Our interaction design services cover common digital interactions such as:</p>
+            <div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><div class="fz-f fz-h fz-fill fz-n4" style="--g:8px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Clicks</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Taps</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Swipes</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Scrolling</p></div></div><div class="fz-f fz-h fz-fill fz-n4" style="--g:8px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Hover</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Drag and drop</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Long press</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Pinch and zoom</p></div></div><div class="fz-f fz-h fz-fill fz-n4" style="--g:8px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Form input</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Toggles and switches</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Keyboard navigation</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Pull to refresh</p></div></div></div>
         </div>
     </section>
 
     <!-- Interaction Design for Different Products -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Interaction Design</span> for Different Products</h2>
-                <p class="svc-intro p-xsm">We design interactions for:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>E-commerce websites</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>SaaS platforms</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Mobile apps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Web applications</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Healthcare platforms</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Finance products</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Education platforms</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Booking websites</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Food delivery apps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Marketplaces</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Business software</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Customer portals</span></div></div>
-                <div class="col-md-6"><div class="svc-item is-plain p-16"><span>Admin dashboards</span></div></div>
-                <div class="col-md-6"><div class="svc-item is-plain p-16"><span>Enterprise applications</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700"><span class="text-crimson">Interaction Design</span> for Different Products</h2>
+            <p class="fz-t18 fz-w400 fz-mut">We design interactions for:</p>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">E-commerce websites</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">SaaS platforms</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Mobile apps</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Web applications</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Healthcare platforms</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Finance products</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Education platforms</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Booking websites</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Food delivery apps</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Marketplaces</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Business software</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Customer portals</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-c3" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Admin dashboards</p></div><div class="fz-f fz-v fz-pad fz-c3" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Enterprise applications</p></div></div></div>
         </div>
     </section>
 
     <!-- Interaction Design Built Around Clear Feedback -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Interaction Design</span> Built Around Clear Feedback</h2>
-                <p class="svc-intro p-xsm">Users need to know when an action works, fails, or needs more information.</p>
-                <p class="svc-sub p-text-21">We plan feedback for:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Button clicks</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Form submissions</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Invalid fields</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Successful payments</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Loading processes</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Failed actions</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Account changes</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>File uploads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Search results</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Menu selections</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Settings changes</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">Clear feedback helps users understand what the product is doing after each action.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700"><span class="text-crimson">Interaction Design</span> Built Around Clear Feedback</h2>
+            <p class="fz-t18 fz-w400 fz-mut">Users need to know when an action works, fails, or needs more information.<br>We plan feedback for:</p>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Button clicks</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Form submissions</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Invalid fields</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Successful payments</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Loading processes</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Failed actions</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Account changes</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">File uploads</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Search results</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Menu selections</p></div><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Settings changes</p></div></div></div>
+            <p class="fz-t18 fz-w700">Clear feedback helps users understand what the product is doing after each action.</p>
         </div>
     </section>
 
     <!-- Interaction Design UX for Better User Flows -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Interaction Design</span> UX for Better User Flows</h2>
-                <p class="svc-intro p-xsm">An interaction should fit into the larger user journey.</p>
-                <p class="svc-sub p-text-21">We connect individual actions with:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>User goals</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Screen structure</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Navigation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Task order</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Content hierarchy</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Next steps after each action</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">This helps users move from one task to the next without confusion.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700"><span class="text-crimson">Interaction Design</span> UX for Better User Flows</h2>
+            <p class="fz-t18 fz-w400 fz-mut">An interaction should fit into the larger user journey.<br>We connect individual actions with:</p>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">User goals</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Screen structure</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Navigation</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Task order</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Content hierarchy</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:8px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Next steps after each action</p></div></div></div>
+            <p class="fz-t18 fz-w700">This helps users move from one task to the next without confusion.</p>
         </div>
     </section>
 
     <!-- Our Interaction Design Process -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our <span class="text-crimson">Interaction Design</span> Process</h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 1</div>
-                    <div class="svc-card-title p-xsm">Product Review</div>
-                    <p class="p-16">We review your product, users, and the tasks they need to complete.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 2</div>
-                    <div class="svc-card-title p-xsm">Map User Actions</div>
-                    <p class="p-16">We list the key actions in each journey and how the product should respond.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 3</div>
-                    <div class="svc-card-title p-xsm">Define Patterns</div>
-                    <p class="p-16">We choose consistent interaction patterns for navigation, forms, and controls.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 4</div>
-                    <div class="svc-card-title p-xsm">Plan Feedback States</div>
-                    <p class="p-16">We design hover, loading, success, empty, and error states for each action.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 5</div>
-                    <div class="svc-card-title p-xsm">Design Transitions</div>
-                    <p class="p-16">We plan screen changes and microinteractions that guide attention without distraction.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 6</div>
-                    <div class="svc-card-title p-xsm">Build Prototypes</div>
-                    <p class="p-16">We turn the interactions into a clickable prototype you can review and test.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 7</div>
-                    <div class="svc-card-title p-xsm">Test and Refine</div>
-                    <p class="p-16">We test the interactions with users and improve anything that causes confusion.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 8</div>
-                    <div class="svc-card-title p-xsm">Developer Handoff</div>
-                    <p class="p-16">We prepare interaction specs and support your developers during the build.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Our <span class="text-crimson">Interaction Design</span> Process</h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">01</h2></div><p class="fz-t18 fz-w800">Product Review</p><p class="fz-t16 fz-w400 fz-mut">We review your product, users, and the tasks they need to complete.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">02</h2></div><p class="fz-t18 fz-w800">Map User Actions</p><p class="fz-t16 fz-w400 fz-mut">We list the key actions in each journey and how the product should respond.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">03</h2></div><p class="fz-t18 fz-w800">Define Patterns</p><p class="fz-t16 fz-w400 fz-mut">We choose consistent interaction patterns for navigation, forms, and controls.</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">04</h2></div><p class="fz-t18 fz-w800">Plan Feedback States</p><p class="fz-t16 fz-w400 fz-mut">We design hover, loading, success, empty, and error states for each action.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">05</h2></div><p class="fz-t18 fz-w800">Design Transitions</p><p class="fz-t16 fz-w400 fz-mut">We plan screen changes and microinteractions that guide attention without distraction.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">06</h2></div><p class="fz-t18 fz-w800">Build Prototypes</p><p class="fz-t16 fz-w400 fz-mut">We turn the interactions into a clickable prototype you can review and test.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">07</h2></div><p class="fz-t18 fz-w800">Test and Refine</p><p class="fz-t16 fz-w400 fz-mut">We test the interactions with users and improve anything that causes confusion.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">08</h2></div><p class="fz-t18 fz-w800">Developer Handoff</p><p class="fz-t16 fz-w400 fz-mut">We prepare interaction specs and support your developers during the build.</p></div></div></div>
         </div>
     </section>
 

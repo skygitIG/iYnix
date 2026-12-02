@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="assets/css/custom.css">
     <link rel="stylesheet" href="assets/css/services.css">
     <link rel="stylesheet" href="assets/css/svc.css">
+    <link rel="stylesheet" href="assets/css/fz.css">
 </head>
 
 <body class="service-page">
@@ -43,196 +44,63 @@
     <?php include 'assets/include/brands-loop.php'; ?>
 
     <!-- Is Your Ecommerce Website Losing Potential Customers? -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2">Is Your Ecommerce <span class="text-crimson">Website Losing Potential Customers?</span></h2>
-                <p class="svc-intro p-xsm">A good product needs a good shopping experience. If your online store looks outdated or feels difficult to use, visitors may leave before placing an order.</p>
-                <p class="svc-sub p-text-21">You may be dealing with:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>An outdated design that hurts trust</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Confusing navigation and categories</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Product pages that don’t sell</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>A slow-loading store</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>A poor mobile shopping experience</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>A complicated checkout</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>High cart abandonment</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>High traffic but low sales</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>A store that is hard for your team to update</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">Our team identifies these issues and designs a store that improves both user experience and business performance.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center">Is Your Ecommerce <span class="text-crimson">Website Losing Potential Customers?</span></h2><p class="fz-t18 fz-w500 text-center">A good product needs a good shopping experience. If your online store looks outdated or feels difficult to use, visitors may leave before placing an order.</p><p class="fz-t18 fz-w500 text-center">You may be dealing with:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">An outdated design that hurts trust</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Confusing navigation and categories</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Product pages that don't sell</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">A slow-loading store</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">A poor mobile shopping experience</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">A complicated checkout</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">High cart abandonment</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">High traffic but low sales</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">A store that is hard for your team to update</p></div></div></div>
+            <div class="fz-f fz-h fz-pad fz-jc fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-center">Our team identifies these issues and designs a store that improves both user experience and business performance.</p></div>
         </div>
     </section>
 
     <!-- Ecommerce Web Design Services Built for Your Business -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Ecommerce Web Design Services <span class="text-crimson">Built for Your Business</span></h2>
-                <p class="svc-intro p-xsm">Every store sells different products to different customers. We start by learning about your brand, products, customers, competitors, and sales goals. Then we design a store around how your customers actually shop.</p>
-                <p class="svc-intro p-xsm">Our ecommerce website design services cover store strategy, UX, custom design, product and category pages, checkout, mobile design, platform development, and launch support. Whether you are launching a new store or redesigning an existing one, we build a store that is easy to shop and easy to manage.</p>
-            </div>
-            <img src="assets/images/services/ecommerce-web-design/wide.webp" class="svc-wide-img" alt="Ecommerce store design">
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Ecommerce Web Design Services <span class="text-crimson">Built for Your Business</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Every store sells different products to different customers. We start by learning about your brand, products, customers, competitors, and sales goals. Then we design a store around how your customers actually shop.</p><p class="fz-t16 fz-w400 fz-mut">Our ecommerce website design services cover store strategy, UX, custom design, product and category pages, checkout, mobile design, platform development, and launch support.</p><p class="fz-t16 fz-w400 fz-mut">Whether you are launching a new store or redesigning an existing one, we build a store that is easy to shop and easy to manage.</p></div>
+            <div class="fz-img" style="--w:1280px;aspect-ratio:1280/320;border-radius:12px"><img src="assets/images/services/ecommerce-web-design/wide.webp" alt="" loading="lazy"></div>
         </div>
     </section>
 
     <!-- The Benefits of Working With an Ecommerce Design Agency -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">The Benefits of Working With an <span class="text-crimson">Ecommerce Design Agency</span></h2>
-                <p class="svc-intro p-xsm">Launching an online store is only the beginning. The real challenge is making sure customers can find your products and enjoy a seamless shopping experience.</p>
-                <p class="svc-sub p-text-21">An experienced ecommerce design agency helps you:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Build trust with a professional, on-brand store</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Make products easier to find</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Design product pages that convert</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Simplify checkout and reduce abandonment</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Deliver a great mobile experience</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Launch faster with fewer mistakes</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Build an SEO-friendly store structure</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Scale your store as you grow</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">A well-designed store keeps working for your business long after launch.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700">The Benefits of Working With an <span class="text-crimson">Ecommerce Design Agency</span></h2><p class="fz-t16 fz-w400 fz-mut">Launching an online store is only the beginning. The real challenge is making sure customers can find your products and enjoy a seamless shopping experience.</p></div>
+            <div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800 text-crimson"><span class="text-crimson">An experienced ecommerce design agency helps you:</span></h3><div class="fz-f fz-h fz-fill fz-n2" style="--g:48px"><div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><ul class="fz-list" style="--g:20px"><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Build trust with a professional, on-brand store</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Make products easier to find</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Design product pages that convert</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Simplify checkout and reduce abandonment</span></li></ul></div><div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><ul class="fz-list" style="--g:20px"><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Deliver a great mobile experience</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Launch faster with fewer mistakes</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Build an SEO-friendly store structure</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Scale your store as you grow</span></li></ul></div></div></div>
+            <p class="fz-t16 fz-w400 fz-mut">A well-designed store keeps working for your business long after launch.</p>
         </div>
     </section>
 
     <!-- Why Does Ecommerce Web Design Matter? -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Does <span class="text-crimson">Ecommerce Web Design Matter?</span></h2>
-                <p class="svc-intro p-xsm">Shoppers decide within seconds whether they trust your store. A successful online store depends on several factors working together:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Strong SEO</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Fast website performance</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile responsiveness</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Clear navigation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Optimized product pages</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Trust-building elements</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Easy checkout</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Ongoing performance improvements</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">Good design brings these together so shoppers can move from browsing to buying without friction.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700">Why Does <span class="text-crimson">Ecommerce Web Design Matter?</span></h2><p class="fz-t18 fz-w500">Shoppers decide within seconds whether they trust your store. A successful online store depends on several factors working together:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Strong SEO</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Fast website performance</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Mobile responsiveness</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Clear navigation</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Optimized product pages</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Trust-building elements</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Easy checkout</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Ongoing performance improvements</p></div></div></div>
+            <div class="fz-f fz-h fz-pad fz-jc fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-center">Good design brings these together so shoppers can move from browsing to buying without friction.</p></div>
         </div>
     </section>
 
     <!-- Complete Ecommerce Website Design Services -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Complete <span class="text-crimson">Ecommerce Website Design Services</span></h2>
-                <p class="svc-intro p-xsm">Every online store is different, but the goal remains the same: make shopping easy and convert more visitors into customers.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Custom Store Design</div>
-                    <p class="p-16">A unique, on-brand store design instead of a generic template.</p>
-                    <ul class="p-16"><li>Brand-matched visual design</li><li>Homepage design</li><li>Custom layouts</li><li>Design system</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Product &amp; Category Pages</div>
-                    <p class="p-16">Pages that help shoppers compare, decide, and buy.</p>
-                    <ul class="p-16"><li>Product galleries</li><li>Clear pricing and variants</li><li>Reviews and trust badges</li><li>Filtering and sorting</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Cart &amp; Checkout Design</div>
-                    <p class="p-16">A simple, secure checkout that reduces abandoned carts.</p>
-                    <ul class="p-16"><li>Fewer checkout steps</li><li>Guest checkout</li><li>Payment and shipping clarity</li><li>Upsells and cross-sells</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Mobile Commerce Design</div>
-                    <p class="p-16">Most shoppers browse on their phones. We design mobile-first.</p>
-                    <ul class="p-16"><li>Responsive layouts</li><li>Tap-friendly buttons</li><li>Mobile filters and search</li><li>Mobile checkout</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Ecommerce Development</div>
-                    <p class="p-16">We build your store on the platform that fits your business.</p>
-                    <ul class="p-16"><li>Shopify and Shopify Plus</li><li>WooCommerce</li><li>Custom ecommerce</li><li>Payment and app integrations</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Ecommerce Store Redesign</div>
-                    <p class="p-16">Already selling online? We redesign what holds your store back.</p>
-                    <ul class="p-16"><li>UX and conversion audit</li><li>Design refresh</li><li>Platform migration</li><li>SEO-safe redirects</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">SEO-Friendly Structure</div>
-                    <p class="p-16">We build stores that search engines can crawl and rank.</p>
-                    <ul class="p-16"><li>Clean URL structure</li><li>Product schema</li><li>Fast page speed</li><li>Internal linking</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Speed &amp; Performance</div>
-                    <p class="p-16">A faster store ranks better and sells more.</p>
-                    <ul class="p-16"><li>Image optimization</li><li>Lightweight code</li><li>Core Web Vitals</li><li>App and plugin audit</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Launch &amp; Ongoing Support</div>
-                    <p class="p-16">We stay with you after launch to keep your store running smoothly.</p>
-                    <ul class="p-16"><li>Testing and QA</li><li>Analytics setup</li><li>Team training</li><li>Ongoing updates</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700">Complete <span class="text-crimson">Ecommerce Website Design Services</span></h2><p class="fz-t16 fz-w400 fz-mut">Every online store is different, but the goal remains the same: make shopping easy and convert more visitors into customers.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Custom Store Design</h3><p class="fz-t16 fz-w400 fz-mut">A unique, on-brand store design instead of a generic template.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Brand-matched visual design</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Homepage design</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Custom layouts</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Design system</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Product &amp; Category Pages</h3><p class="fz-t16 fz-w400 fz-mut">Pages that help shoppers compare, decide, and buy.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Product galleries</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Clear pricing and variants</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Reviews and trust badges</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Filtering and sorting</span></li></ul></div></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Cart &amp; Checkout Design</h3><p class="fz-t16 fz-w400 fz-mut">A simple, secure checkout that reduces abandoned carts.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Fewer checkout steps</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Guest checkout</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Payment and shipping clarity</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Upsells and cross-sells</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Mobile Commerce Design</h3><p class="fz-t16 fz-w400 fz-mut">Most shoppers browse on their phones. We design mobile-first.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Responsive layouts</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Tap-friendly buttons</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Mobile filters and search</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Mobile checkout</span></li></ul></div></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Ecommerce Development</h3><p class="fz-t16 fz-w400 fz-mut">We build your store on the platform that fits your business.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Shopify and Shopify Plus</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>WooCommerce</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Custom ecommerce</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Payment and app integrations</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Ecommerce Store Redesign</h3><p class="fz-t16 fz-w400 fz-mut">Already selling online? We redesign what holds your store back.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>UX and conversion audit</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Design refresh</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Platform migration</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>SEO-safe redirects</span></li></ul></div></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">SEO-Friendly Structure</h3><p class="fz-t16 fz-w400 fz-mut">We build stores that search engines can crawl and rank.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Clean URL structure</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Product schema</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Fast page speed</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Internal linking</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Speed &amp; Performance</h3><p class="fz-t16 fz-w400 fz-mut">A faster store ranks better and sells more.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Image optimization</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Lightweight code</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Core Web Vitals</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>App and plugin audit</span></li></ul></div></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Launch &amp; Ongoing Support</h3><p class="fz-t16 fz-w400 fz-mut">We stay with you after launch to keep your store running smoothly.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Testing and QA</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Analytics setup</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Team training</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Ongoing updates</span></li></ul></div></div></div></div>
         </div>
     </section>
 
     <!-- How Does Our Ecommerce Website Agency Build a Better Store? -->
-    <section class="section-gap svc-dark">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">How Does Our <span class="text-crimson">Ecommerce Website Agency</span> Build a Better Store?</h2>
-                <p class="svc-intro p-xsm">Our focus is simple: build stores that are easy to shop and help you sell more.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Make Products Easy to Find</div>
-                    <ul class="p-16"><li>Clear navigation</li><li>Smart search and filters</li><li>Logical categories</li><li>SEO-friendly structure</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Make Buying Decisions Easy</div>
-                    <ul class="p-16"><li>Strong product pages</li><li>Reviews and social proof</li><li>Clear pricing and shipping</li><li>Trust-building elements</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Make Checkout Effortless</div>
-                    <ul class="p-16"><li>Short checkout flow</li><li>Multiple payment options</li><li>Mobile-friendly checkout</li><li>Conversion tracking</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-dark fz-dark">
+        <div class="new-container fz-v" style="--g:56px;--vg:56px">
+            <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center">How Does Our <span class="text-crimson">Ecommerce Website Agency</span> Build a Better Store?</h2><p class="fz-t16 fz-w400 text-white text-center">Our focus is simple: build stores that are easy to shop and help you sell more.</p></div>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:32px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:40px;--pr:40px;--pb:40px;--pl:40px"><h3 class="fz-t24 fz-w700 text-white">Make Products Easy to Find</h3><p class="fz-t16 fz-w400 text-white">Clear navigation<br>Smart search and filters<br>Logical categories<br>SEO-friendly structure</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:40px;--pr:40px;--pb:40px;--pl:40px"><h3 class="fz-t24 fz-w700 text-white">Make Buying Decisions Easy</h3><p class="fz-t16 fz-w400 text-white">Strong product pages<br>Reviews and social proof<br>Clear pricing and shipping<br>Trust-building elements</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:40px;--pr:40px;--pb:40px;--pl:40px"><h3 class="fz-t24 fz-w700 text-white">Make Checkout Effortless</h3><p class="fz-t16 fz-w400 fz-soft">Short checkout flow<br>Multiple payment options<br>Mobile-friendly checkout<br>Conversion tracking</p></div></div>
         </div>
     </section>
 
     <!-- Our Ecommerce Web Design Process -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our Ecommerce Web Design <span class="text-crimson">Process</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 1–2</div>
-                    <div class="svc-card-title p-xsm">Discovery &amp; Research</div>
-                    <p class="p-16">We learn about your products, customers, competitors, and goals.</p>
-                    <ul class="p-16"><li>Store and competitor review</li><li>Customer research</li><li>Platform selection</li><li>Sitemap planning</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 3–4</div>
-                    <div class="svc-card-title p-xsm">UX &amp; Wireframes</div>
-                    <p class="p-16">We plan the shopping journey and page layouts.</p>
-                    <ul class="p-16"><li>User flows</li><li>Wireframes</li><li>Navigation structure</li><li>Checkout flow</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 5–8</div>
-                    <div class="svc-card-title p-xsm">Design &amp; Development</div>
-                    <p class="p-16">We design and build your store on your chosen platform.</p>
-                    <ul class="p-16"><li>Visual design</li><li>Store development</li><li>Integrations</li><li>Product setup</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 9+</div>
-                    <div class="svc-card-title p-xsm">Testing, Launch &amp; Support</div>
-                    <p class="p-16">We test everything, launch, and support your team.</p>
-                    <ul class="p-16"><li>Cross-device QA</li><li>Speed checks</li><li>Analytics setup</li><li>Post-launch support</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:56px;--vg:56px">
+            <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center">Our Ecommerce Web Design <span class="text-crimson">Process</span></h2></div>
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 1–2</span></p><h2 class="fz-t32 fz-w800">01</h2></div><p class="fz-t18 fz-w800">Discovery &amp; Research</p><p class="fz-t16 fz-w400 fz-mut">We learn about your products, customers, competitors, and goals.<br><br>Store and competitor review<br>Customer research<br>Platform selection<br>Sitemap planning</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 3–4</span></p><h2 class="fz-t32 fz-w800">02</h2></div><p class="fz-t18 fz-w800">UX &amp; Wireframes</p><p class="fz-t16 fz-w400 fz-mut">We plan the shopping journey and page layouts.<br><br>User flows<br>Wireframes<br>Navigation structure<br>Checkout flow</p></div></div>
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 5–8</span></p><h2 class="fz-t32 fz-w800">03</h2></div><p class="fz-t18 fz-w800">Design &amp; Development</p><p class="fz-t16 fz-w400 fz-mut">We design and build your store on your chosen platform.<br><br>Visual design<br>Store development<br>Integrations<br>Product setup</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 9+</span></p><h2 class="fz-t32 fz-w800">04</h2></div><p class="fz-t18 fz-w800">Testing, Launch &amp; Support</p><p class="fz-t16 fz-w400 fz-mut">We test everything, launch, and support your team.<br><br>Cross-device QA<br>Speed checks<br>Analytics setup<br>Post-launch support</p></div></div>
         </div>
     </section>
 
@@ -250,22 +118,10 @@
     </section>
 
     <!-- Technologies Powering Our Ecommerce Website Design Services -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Technologies Powering</span> Our Ecommerce Website Design Services</h2>
-                <p class="svc-intro p-xsm">We use proven ecommerce platforms and design tools to build stores that perform.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Shopify</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Shopify Plus</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>WooCommerce</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Magento</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>BigCommerce</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Figma</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Google Analytics 4</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Google Merchant Center</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:56px;--vg:56px">
+            <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center"><span class="text-crimson">Technologies Powering</span> Our Ecommerce Website Design Services</h2><p class="fz-t18 fz-w400 text-center">We use proven ecommerce platforms and design tools to build stores that perform.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Shopify</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Shopify Plus</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">WooCommerce</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Magento</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">BigCommerce</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Figma</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Google Analytics 4</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Google Merchant Center</p></div></div></div>
         </div>
     </section>
 

@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="assets/css/custom.css">
     <link rel="stylesheet" href="assets/css/services.css">
     <link rel="stylesheet" href="assets/css/svc.css">
+    <link rel="stylesheet" href="assets/css/fz.css">
 </head>
 
 <body class="service-page">
@@ -41,316 +42,130 @@
     </section>
 
     <!-- Your Atlanta Customers Are Searching. Are Your Ads Reaching Them? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Your Atlanta Customers Are Searching. <span class="text-crimson">Are Your Ads Reaching Them?</span></h2>
-                <p class="svc-intro p-xsm">Someone looking for an emergency plumber in Atlanta is different from someone researching plumbing costs. A person searching for an Atlanta personal injury lawyer is different from someone reading about legal services.</p>
-                <p class="svc-intro p-xsm">Paid advertising works better when campaigns reflect these differences.</p>
-                <p class="svc-sub p-text-21">An Atlanta-focused campaign needs to consider:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>What people search for</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Where those people are located</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>What they are looking for</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>How close they are to taking action</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which services they need</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which searches are worth paying for</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">That is where a local PPC strategy can make a difference.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700 text-center">Your Atlanta Customers <span class="text-crimson">Are Searching. Are Your Ads Reaching Them?</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut text-center">Someone looking for an emergency plumber in Atlanta is different from someone researching plumbing costs.</p><p class="fz-t16 fz-w400 fz-mut text-center">A person searching for an Atlanta personal injury lawyer is different from someone reading about legal services.</p><p class="fz-t16 fz-w400 fz-mut text-center">Paid advertising works better when campaigns reflect these differences.</p><p class="fz-t16 fz-w400 fz-mut text-center">An Atlanta-focused campaign needs to consider:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">What people search for</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Where those people are located</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">What they are looking for</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">How close they are to taking action</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Which services they need</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Which searches are worth paying for</p></div></div></div>
+            <div class="fz-f fz-h fz-pad fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-center">That is where a local PPC strategy can make a difference.</p></div>
         </div>
     </section>
 
     <!-- PPC Advertising Challenges Atlanta Businesses Face -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2">PPC Advertising <span class="text-crimson">Challenges Atlanta Businesses Face</span></h2>
-                <p class="svc-intro p-xsm">Atlanta gives businesses access to a large customer market, but it also creates a competitive advertising environment.</p>
-                <p class="svc-sub p-text-21">You may be dealing with:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Competitors bidding on the same commercial searches</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Expensive keywords</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Broad searches that bring irrelevant clicks</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Leads from outside your service area</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Different customer demand across locations</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Ads that receive clicks but few enquiries</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Campaigns that do not separate services properly</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Poor visibility into which areas generate customers</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Landing pages that do not match local searches</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">The issue may not be that you need more advertising. You may need a better way to decide where your budget should go. Our Atlanta PPC management approach starts with that question.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">PPC Advertising Challenges <span class="text-crimson">Atlanta Businesses Face</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Atlanta gives businesses access to a large customer market, but it also creates a competitive advertising environment.</p><p class="fz-t16 fz-w400 fz-mut">You may be dealing with:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Competitors bidding on the same commercial searches</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Expensive keywords</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Broad searches that bring irrelevant clicks</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Leads from outside your service area</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Different customer demand across locations</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Ads that receive clicks but few enquiries</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Campaigns that do not separate services properly</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Poor visibility into which areas generate customers</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w700">Landing pages that do not match local searches</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">The issue may not be that you need more advertising.</p><p class="fz-t16 fz-w400 fz-mut">You may need a better way to decide where your budget should go.</p><p class="fz-t16 fz-w400 fz-mut">Our Atlanta PPC management approach starts with that question.</p></div>
+            <div class="fz-img" style="--w:1280px;aspect-ratio:1280/320;border-radius:12px"><img src="assets/images/services/ppc-management-atlanta/wide1.webp" alt="" loading="lazy"></div>
         </div>
     </section>
 
     <!-- A Local PPC Strategy Built Around Your Atlanta Service Area -->
-    <section class="section-gap svc-dark">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">A Local PPC Strategy Built Around <span class="text-crimson">Your Atlanta Service Area</span></h2>
-                <p class="svc-intro p-xsm">Your business may serve all of Atlanta, a few nearby communities, or a specific group of locations. We structure your advertising around relevant areas instead of treating the entire market as one audience.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Atlanta and Nearby Service Areas</div>
-                    <p class="p-16">Depending on your business, campaigns may target customers in areas such as:</p>
-                    <ul class="p-16"><li>Downtown Atlanta</li><li>Midtown</li><li>Buckhead</li><li>Sandy Springs</li><li>Decatur</li><li>Marietta</li><li>Roswell</li><li>Alpharetta</li><li>Smyrna</li><li>Dunwoody</li></ul>
-                    <p class="p-16">The exact locations depend on where your business operates and where you want customers.</p>
-                </div></div>
-                <div class="col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Location-Based Campaign Planning</div>
-                    <p class="p-16">A business serving Buckhead may have different customer needs from one serving Marietta. A company that travels across Metro Atlanta may need a different structure from a business with a single location.</p>
-                    <p class="p-16">We consider:</p>
-                    <ul class="p-16"><li>Service radius</li><li>Customer locations</li><li>Travel areas</li><li>Store locations</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-dark fz-dark">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">A Local PPC Strategy Built Around <span class="text-crimson">Your Atlanta Service Area</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-soft">Your business may serve all of Atlanta, a few nearby communities, or a specific group of locations.</p><p class="fz-t16 fz-w400 fz-soft">We structure your advertising around relevant areas instead of treating the entire market as one audience.</p></div>
+            <h3 class="fz-t20 fz-w700 text-white">Atlanta and Nearby Service Areas</h3>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-soft">Depending on your business, campaigns may target customers in areas such as:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#252525;border:1px solid #252525;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400 text-white">Downtown Atlanta</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#252525;border:1px solid #252525;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400 text-white">Midtown</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#252525;border:1px solid #252525;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400 text-white">Buckhead</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#252525;border:1px solid #252525;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400 text-white">Sandy Springs</p></div></div><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#252525;border:1px solid #252525;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400 text-white">Decatur</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#252525;border:1px solid #252525;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400 text-white">Marietta</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#252525;border:1px solid #252525;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400 text-white">Roswell</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#252525;border:1px solid #252525;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400 text-white">Alpharetta</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#252525;border:1px solid #252525;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400 text-white">Smyrna</p></div><div class="fz-f fz-h fz-pad fz-ac fz-c3 fz-n2 fz-inline" style="--g:16px;background:#252525;border:1px solid #252525;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w400 text-white">Dunwoody</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-soft">The exact locations depend on where your business operates and where you want customers.</p></div>
+            <h3 class="fz-t20 fz-w700 text-white">Location-Based Campaign Planning</h3>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-soft">A business serving Buckhead may have different customer needs from one serving Marietta.</p><p class="fz-t16 fz-w400 fz-soft">A company that travels across Metro Atlanta may need a different structure from a business with a single location.</p><p class="fz-t16 fz-w400 fz-soft">We consider:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#252525;border:1px solid #252525;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400 text-white">Service radius</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#252525;border:1px solid #252525;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400 text-white">Customer locations</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#252525;border:1px solid #252525;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400 text-white">Travel areas</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#252525;border:1px solid #252525;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400 text-white">Store locations</p></div></div></div>
         </div>
     </section>
 
     <!-- Atlanta Search Intent Matters -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Atlanta <span class="text-crimson">Search Intent Matters</span></h2>
-                <p class="svc-intro p-xsm">People use different searches depending on what they need. Someone searching “roof repair Atlanta” has a different intent from “roof repair cost”, and “roofing companies near me” may represent a different local opportunity again.</p>
-                <p class="svc-sub p-text-21">Our research considers:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Local service searches</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Product searches</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Transactional searches</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Commercial searches</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Brand searches</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Competitor searches</span></div></div>
-            </div>
-            <img src="assets/images/services/ppc-management-atlanta/wide1.webp" class="svc-wide-img mt-5" alt="Atlanta search research">
-            <div class="svc-callout"><p class="p-16">This separates searches that can generate business from searches that consume budget without producing useful leads.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Atlanta <span class="text-crimson">Search Intent</span> Matters</h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">People use different searches depending on what they need.</p><p class="fz-t16 fz-w400 fz-mut">Someone searching:</p></div>
+            <div class="fz-f fz-h fz-pad fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-center">“roof repair Atlanta”</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">has a different intent from:</p></div>
+            <div class="fz-f fz-h fz-pad fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-center">“roof repair cost”</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">And:</p></div>
+            <div class="fz-f fz-h fz-pad fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-center">“roofing companies near me”</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">may represent a different local opportunity again.</p><p class="fz-t16 fz-w400 fz-mut">Our research considers:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Local service searches</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Product searches</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Transactional searches</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Commercial searches</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Brand searches</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Competitor searches</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">This separates searches that can generate business from searches that consume budget without producing useful leads.</p></div>
         </div>
     </section>
 
     <!-- Atlanta Competitor and Market Research -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Atlanta <span class="text-crimson">Competitor and Market Research</span></h2>
-                <p class="svc-intro p-xsm">Your paid search competitors may not be the same businesses you compete with offline. We examine the paid search landscape to understand:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which businesses are advertising</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which services they promote</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>How they position their offers</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which search themes appear repeatedly</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Where competition is concentrated</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which opportunities may be overlooked</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>How landing pages are positioned</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>What messaging is being used</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">The findings help shape your campaign structure and ad messaging.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Atlanta Competitor and <span class="text-crimson">Market Research</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Your paid search competitors may not be the same businesses you compete with offline.</p><p class="fz-t16 fz-w400 fz-mut">We examine the paid search landscape to understand:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Which businesses are advertising</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Which services they promote</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">How they position their offers</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Which search themes appear repeatedly</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Where competition is concentrated</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Which opportunities may be overlooked</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">How landing pages are positioned</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">What messaging is being used</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">The findings help shape your campaign structure and ad messaging.</p></div>
         </div>
     </section>
 
     <!-- PPC Campaigns for Atlanta Lead Generation -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">PPC Campaigns for <span class="text-crimson">Atlanta Lead Generation</span></h2>
-                <p class="svc-intro p-xsm">For many Atlanta businesses, the goal is not website traffic. The goal is a customer, starting with a phone call, quote request, appointment, consultation, contact form, store visit, purchase, or booking. We build campaigns around the actions that matter to your sales process.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Local Service Businesses</div>
-                    <p class="p-16">Contractors, home services, law firms, healthcare providers, and agencies can target searches for specific services and locations.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Ecommerce Businesses</div>
-                    <p class="p-16">Online stores can focus on products, categories, shopping searches, and purchase activity.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Professional Services</div>
-                    <p class="p-16">Consultants, financial firms, technology companies, and B2B providers can target searches tied to specific commercial needs.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Multi-Location Businesses</div>
-                    <p class="p-16">Businesses across Atlanta and surrounding communities can separate campaigns by location where the data supports it.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">PPC Campaigns for <span class="text-crimson">Atlanta Lead Generation</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">For many Atlanta businesses, the goal is not website traffic.</p><p class="fz-t16 fz-w400 fz-mut">The goal is a customer. Depending on your business, that starts with:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">A phone call</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">A quote request</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">An appointment</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">A consultation</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">A contact form</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">A store visit</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">A purchase</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">A booking</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">We build campaigns around the actions that matter to your sales process.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Local Service Businesses</h3><p class="fz-t16 fz-w400 fz-mut">Contractors, home services, law firms, healthcare providers, and agencies can target searches for specific services and locations.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Ecommerce Businesses</h3><p class="fz-t16 fz-w400 fz-mut">Online stores can focus on products, categories, shopping searches, and purchase activity.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Professional Services</h3><p class="fz-t16 fz-w400 fz-mut">Consultants, financial firms, technology companies, and B2B providers can target searches tied to specific commercial needs.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Multi-Location Businesses</h3><p class="fz-t16 fz-w400 fz-mut">Businesses across Atlanta and surrounding communities can separate campaigns by location where the data supports it.</p></div></div></div>
         </div>
     </section>
 
     <!-- What Our Atlanta PPC Management Agency Can Help With -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">What Our <span class="text-crimson">Atlanta PPC Management Agency</span> Can Help With</h2>
-                <p class="svc-intro p-xsm">Our role is to connect paid advertising with your business objectives.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Local Keyword Research</div>
-                    <p class="p-16">We identify search terms relevant to your services, products, locations, and customers, looking beyond search volume.</p>
-                    <ul class="p-16"><li>Commercial intent</li><li>Local relevance</li><li>Competition and cost</li><li>Conversion potential</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Search Term Analysis</div>
-                    <p class="p-16">Actual searches show what is working once campaigns are running.</p>
-                    <ul class="p-16"><li>Relevant opportunities</li><li>Irrelevant searches</li><li>Negative keywords</li><li>Location patterns</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Geographic Targeting</div>
-                    <p class="p-16">We define where your ads should appear based on your service area and acquisition goals.</p>
-                    <ul class="p-16"><li>City and ZIP targeting</li><li>Radius targeting</li><li>Location exclusions</li><li>Location bid adjustments</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Local Ad Messaging</div>
-                    <p class="p-16">The wording in an ad should match what the customer is looking for. Where appropriate, ads can reflect:</p>
-                    <ul class="p-16"><li>The service searched</li><li>The area served</li><li>Availability and response times</li><li>Local offers and proof</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Call and Lead Tracking</div>
-                    <p class="p-16">For many local businesses, a phone call is worth more than a website visit. We track which campaigns produce enquiries and which do not.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Budget Allocation</div>
-                    <p class="p-16">Not every campaign deserves the same share of your budget. We review campaigns, services, keywords, and locations to decide where spending should change.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">What Our Atlanta PPC Management <span class="text-crimson">Agency Can Help With</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Our role is to connect paid advertising with your business objectives.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Local Keyword Research</h3><p class="fz-t16 fz-w400 fz-mut">We identify search terms relevant to your services, products, locations, and customers, looking beyond search volume.</p><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><ul class="fz-list" style="--g:12px"><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Commercial intent</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Local relevance</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Competition and cost</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Conversion potential</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Search Term Analysis</h3><p class="fz-t16 fz-w400 fz-mut">Actual searches show what is working once campaigns are running.</p><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><ul class="fz-list" style="--g:12px"><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Relevant opportunities</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Irrelevant searches</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Negative keywords</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Location patterns</span></li></ul></div></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Geographic Targeting</h3><p class="fz-t16 fz-w400 fz-mut">We define where your ads should appear based on your service area and acquisition goals.</p><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><ul class="fz-list" style="--g:12px"><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>City and ZIP targeting</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Radius targeting</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Location exclusions</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Location bid adjustments</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Local Ad Messaging</h3><p class="fz-t16 fz-w400 fz-mut">The wording in an ad should match what the customer is looking for. Where appropriate, ads can reflect:</p><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><ul class="fz-list" style="--g:12px"><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>The service searched</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>The area served</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Availability and response times</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Local offers and proof</span></li></ul></div></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Call and Lead Tracking</h3><p class="fz-t16 fz-w400 fz-mut">For many local businesses, a phone call is worth more than a website visit.</p><p class="fz-t16 fz-w400 fz-mut">We track which campaigns produce enquiries and which do not.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Budget Allocation</h3><p class="fz-t16 fz-w400 fz-mut">Not every campaign deserves the same share of your budget.</p><p class="fz-t16 fz-w400 fz-mut">We review campaigns, services, keywords, and locations to decide where spending should change.</p></div></div></div>
         </div>
     </section>
 
     <!-- How We Build PPC Campaigns for Atlanta Businesses -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">How We Build <span class="text-crimson">PPC Campaigns for Atlanta Businesses</span></h2>
-                <p class="svc-intro p-xsm">Our approach starts with your business rather than a standard campaign template.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 1</div>
-                    <div class="svc-card-title p-xsm">Define Your Atlanta Market</div>
-                    <p class="p-16">Who you want to reach, where you operate, which services and customers matter most, and what action you want.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 2</div>
-                    <div class="svc-card-title p-xsm">Map Services to Search Demand</div>
-                    <p class="p-16">We connect each service to the searches customers use: Service → Search → Ad → Landing Page → Conversion.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 3</div>
-                    <div class="svc-card-title p-xsm">Separate Valuable and Low-Value Traffic</div>
-                    <p class="p-16">Negative keywords, location exclusions, segmentation, and search-term analysis reduce unnecessary spend.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 4</div>
-                    <div class="svc-card-title p-xsm">Build Location-Focused Campaigns</div>
-                    <p class="p-16">Campaigns are structured around the locations, services, audiences, and goals that make sense for you.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 5</div>
-                    <div class="svc-card-title p-xsm">Connect Ads With Relevant Pages</div>
-                    <p class="p-16">A customer searching for a specific service should land on a page that directly addresses that need.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 6</div>
-                    <div class="svc-card-title p-xsm">Track Customer Actions</div>
-                    <p class="p-16">We measure meaningful actions rather than treating every click as a success.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 7</div>
-                    <div class="svc-card-title p-xsm">Refine With Real Campaign Data</div>
-                    <p class="p-16">We study search terms, locations, services, devices, ads, and acquisition costs to guide decisions.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">How We Build PPC Campaigns <span class="text-crimson">for Atlanta Businesses</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Our approach starts with your business rather than a standard campaign template.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700 text-crimson">1. Define Your Atlanta Market</h3><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t16 fz-w400 fz-mut">Who you want to reach, where you operate, which services and customers matter most, and what action you want.</p></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700 text-crimson">2. Map Services to Search Demand</h3><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t16 fz-w400 fz-mut">We connect each service to the searches customers use.</p><div class="fz-f fz-h fz-pad fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Service → Search → Ad → Landing Page → Conversion</p></div></div></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700 text-crimson">3. Separate Valuable and Low-Value Traffic</h3><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t16 fz-w400 fz-mut">Negative keywords, location exclusions, segmentation, and search-term analysis reduce unnecessary spend.</p></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700 text-crimson">4. Build Location-Focused Campaigns</h3><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t16 fz-w400 fz-mut">Campaigns are structured around the locations, services, audiences, and goals that make sense for you.</p></div></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700 text-crimson">5. Connect Ads With Relevant Pages</h3><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t16 fz-w400 fz-mut">A customer searching for a specific service should land on a page that directly addresses that need.</p></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700 text-crimson">6. Track Customer Actions</h3><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t16 fz-w400 fz-mut">We measure meaningful actions rather than treating every click as a success.</p></div></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700 text-crimson">7. Refine With Real Campaign Data</h3><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t16 fz-w400 fz-mut">We study search terms, locations, services, devices, ads, and acquisition costs to guide decisions.</p></div></div></div></div>
         </div>
     </section>
 
     <!-- Atlanta PPC Management for Different Industries -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Atlanta PPC Management for <span class="text-crimson">Different Industries</span></h2>
-                <p class="svc-intro p-xsm">Different businesses need different approaches to paid search.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Home Services</div>
-                    <p class="p-16">HVAC, plumbers, roofers, electricians, remodelers, and other contractors can target customers looking for immediate help.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Healthcare</div>
-                    <p class="p-16">Campaigns structured around specific services, locations, and appointment-related searches.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Legal Services</div>
-                    <p class="p-16">Law firms can target practice areas and locations with close attention to search intent and lead quality.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Real Estate</div>
-                    <p class="p-16">Campaigns organized around buyer intent, seller intent, property searches, and locations.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Professional Services</div>
-                    <p class="p-16">Accounting firms, consultants, agencies, and financial services can target searches tied to their offerings.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Ecommerce</div>
-                    <p class="p-16">Atlanta-based ecommerce businesses can reach product-focused searches and drive purchases.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Atlanta PPC Management for <span class="text-crimson">Different Industries</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Different businesses need different approaches to paid search.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Home Services</h3><p class="fz-t16 fz-w400 fz-mut">HVAC, plumbers, roofers, electricians, remodelers, and other contractors can target customers looking for immediate help.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Healthcare</h3><p class="fz-t16 fz-w400 fz-mut">Campaigns structured around specific services, locations, and appointment-related searches.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Legal Services</h3><p class="fz-t16 fz-w400 fz-mut">Law firms can target practice areas and locations with close attention to search intent and lead quality.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Real Estate</h3><p class="fz-t16 fz-w400 fz-mut">Campaigns organized around buyer intent, seller intent, property searches, and locations.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Professional Services</h3><p class="fz-t16 fz-w400 fz-mut">Accounting firms, consultants, agencies, and financial services can target searches tied to their offerings.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Ecommerce</h3><p class="fz-t16 fz-w400 fz-mut">Atlanta-based ecommerce businesses can reach product-focused searches and drive purchases.</p></div></div></div>
         </div>
     </section>
 
     <!-- Why Local PPC Requires Ongoing Attention -->
-    <section class="section-gap svc-dark">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Local PPC Requires <span class="text-crimson">Ongoing Attention</span></h2>
-                <p class="svc-intro p-xsm">Search behavior changes. Competitors change their advertising. Costs move. Some keywords become less useful while other searches reveal new opportunities. Your business can change too: a new service, a new area, new pricing, or a different customer focus.</p>
-                <p class="svc-intro p-xsm">That is why Atlanta PPC management should be an ongoing activity, not a one-time setup. We use campaign data to adjust the account as your business develops.</p>
-            </div>
-            <img src="assets/images/services/ppc-management-atlanta/wide2.webp" class="svc-wide-img" alt="Ongoing PPC optimization">
+    <section class="section-gap fz-sec svc-dark fz-dark">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Why Local PPC Requires <span class="text-crimson">Ongoing Attention</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-soft">Search behavior changes.</p><p class="fz-t16 fz-w400 fz-soft">Competitors change their advertising.</p><p class="fz-t16 fz-w400 fz-soft">Costs move.</p><p class="fz-t16 fz-w400 fz-soft">Some keywords become less useful while other searches reveal new opportunities.</p><p class="fz-t16 fz-w400 fz-soft">Your business can change too: a new service, a new area, new pricing, or a different customer focus.</p><p class="fz-t16 fz-w400 fz-soft">That is why Atlanta PPC management should be an ongoing activity, not a one-time setup.</p><p class="fz-t16 fz-w400 fz-soft">We use campaign data to adjust the account as your business develops.</p></div>
+            <div class="fz-img" style="--w:1280px;aspect-ratio:1280/320;border-radius:12px"><img src="assets/images/services/ppc-management-atlanta/wide2.webp" alt="" loading="lazy"></div>
         </div>
     </section>
 
     <!-- Measuring What Your Atlanta Advertising Is Actually Producing -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Measuring What Your Atlanta Advertising Is <span class="text-crimson">Actually Producing</span></h2>
-                <p class="svc-intro p-xsm">A campaign should be evaluated against the business outcome it is designed to produce. Depending on your goals, we monitor:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Qualified leads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Phone calls</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Form submissions</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Appointments</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Purchases</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Cost per lead</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Cost per acquisition</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Conversion rate</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Return on ad spend</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Measuring What Your Atlanta <span class="text-crimson">Advertising Is Actually Producing</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">A campaign should be evaluated against the business outcome it is designed to produce.</p><p class="fz-t16 fz-w400 fz-mut">Depending on your goals, we monitor:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Qualified leads</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Phone calls</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Form submissions</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Appointments</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Purchases</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Cost per lead</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Cost per acquisition</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Conversion rate</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Return on ad spend</p></div></div></div>
         </div>
     </section>
 
     <!-- Your PPC Data Can Reveal More Than Ad Performance -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Your PPC Data Can Reveal <span class="text-crimson">More Than Ad Performance</span></h2>
-                <p class="svc-intro p-xsm">Paid search data shows how potential customers look for your services. It can reveal:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which services receive the most demand</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which locations generate enquiries</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which searches have stronger commercial intent</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which offers attract attention</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which services need better landing pages</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which locations bring expensive but weak traffic</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Which campaigns deserve more attention</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">These insights can inform broader marketing decisions beyond the advertising account.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Your PPC Data Can Reveal <span class="text-crimson">More Than Ad Performance</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Paid search data shows how potential customers look for your services.</p><p class="fz-t16 fz-w400 fz-mut">It can reveal:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Which services receive the most demand</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Which locations generate enquiries</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Which searches have stronger commercial intent</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Which offers attract attention</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Which services need better landing pages</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Which locations bring expensive but weak traffic</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Which campaigns deserve more attention</p></div></div></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">These insights can inform broader marketing decisions beyond the advertising account.</p></div>
         </div>
     </section>
 

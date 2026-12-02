@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="assets/css/custom.css">
     <link rel="stylesheet" href="assets/css/services.css">
     <link rel="stylesheet" href="assets/css/svc.css">
+    <link rel="stylesheet" href="assets/css/fz.css">
 </head>
 
 <body class="service-page">
@@ -42,178 +43,64 @@
     <?php include 'assets/include/brands-loop.php'; ?>
 
     <!-- Is Your Product Struggling to Gain Market Attention? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2">Is Your Product Struggling to <span class="text-crimson">Gain Market Attention?</span></h2>
-                <p class="svc-intro p-xsm">Even outstanding products can fail without the right marketing strategy.</p>
-                <p class="svc-sub p-text-21">You may be facing these challenges:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Low product awareness</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Poor product positioning</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Weak brand messaging</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Slow sales after launch</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Difficulty reaching the right audience</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Low customer engagement</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>High competition in your industry</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Poor return on marketing investment</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">Our product marketing company helps solve these challenges with proven strategies that increase visibility, engagement, and sales.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700 text-center">Is Your Product Struggling to <span class="text-crimson">Gain Market Attention?</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t16 fz-w400 fz-mut text-center">Even outstanding products can fail without the right marketing strategy.</p><p class="fz-t16 fz-w400 fz-mut text-center">You may be facing these challenges:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Low product awareness</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Poor product positioning</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Weak brand messaging</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Slow sales after launch</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Difficulty reaching the right audience</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Low customer engagement</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">High competition in your industry</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Poor return on marketing investment</p></div></div></div>
+            <div class="fz-f fz-h fz-pad fz-jc fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-center">Our product marketing company helps solve these challenges with proven strategies that increase visibility, engagement, and sales.</p></div>
         </div>
     </section>
 
     <!-- Strategic Product Marketing That Drives Business Growth -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Strategic <span class="text-crimson">Product Marketing</span> That Drives Business Growth</h2>
-                <p class="svc-intro p-xsm">Building a great product isn’t enough; you need the right strategy to get it in front of the right audience.</p>
-                <p class="svc-intro p-xsm">As a trusted product marketing agency, we help businesses develop powerful product marketing strategy plans that connect products with customer needs. From market research and messaging to brand positioning, product launches, and ongoing promotion, we create campaigns that build trust and generate measurable business growth.</p>
-                <p class="svc-intro p-xsm">Whether you’re launching a new product or scaling an existing one, our product marketing experts help maximize your market impact.</p>
-            </div>
-            <img src="assets/images/services/product-marketing/wide.webp" class="svc-wide-img" alt="Product campaign planning">
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Strategic <span class="text-crimson">Product Marketing</span> That Drives Business Growth</h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Building a great product isn't enough; you need the right strategy to get it in front of the right audience.</p><p class="fz-t16 fz-w400 fz-mut">As a trusted product marketing agency, we help businesses develop powerful product marketing strategy plans that connect products with customer needs. From market research and messaging to brand positioning, product launches, and ongoing promotion, we create campaigns that build trust and generate measurable business growth.</p><p class="fz-t16 fz-w400 fz-mut">Whether you're launching a new product or scaling an existing one, our product marketing experts help maximize your market impact.</p></div>
+            <div class="fz-img" style="--w:1280px;aspect-ratio:1280/320;border-radius:12px"><img src="assets/images/services/product-marketing/wide.webp" alt="" loading="lazy"></div>
         </div>
     </section>
 
     <!-- Our Product Marketing Results -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our Product <span class="text-crimson">Marketing Results</span></h2>
-                <p class="svc-intro p-xsm">We focus on measurable business growth through strategic product marketing.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Stronger product awareness</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Clearer market positioning</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Successful product launches</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>More qualified leads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Higher product sales</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Better marketing ROI</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Our Product <span class="text-crimson">Marketing Results</span></h2>
+            <p class="fz-t16 fz-w400 fz-mut">We focus on measurable business growth through strategic product marketing.</p>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w500">Stronger product awareness</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w500">Clearer market positioning</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w500">Successful product launches</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w500">More qualified leads</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w500">Higher product sales</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w500">Better marketing ROI</p></div></div></div>
         </div>
     </section>
 
     <!-- Complete Product Marketing Services -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Complete <span class="text-crimson">Product Marketing Services</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Market Research &amp; Competitor Analysis</div>
-                    <p class="p-16">We analyze your market, competitors, and target audience to build a strong foundation for your product marketing strategy and identify opportunities for growth.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Product Positioning</div>
-                    <p class="p-16">Strong positioning helps customers understand why your product is different. We define your unique value proposition and position your product to stand out from competitors.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Product Branding Services</div>
-                    <p class="p-16">We create a memorable brand identity through messaging, visual positioning, and consistent communication that builds customer trust and recognition.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Product Launch Strategy</div>
-                    <p class="p-16">We develop a customized launch strategy covering audience targeting, messaging, marketing channels, promotional campaigns, and launch timelines to maximize impact.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Product Promotion Services</div>
-                    <p class="p-16">We increase awareness through SEO, paid advertising, email marketing, content marketing, influencer collaborations, social media, and PR campaigns.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Brand Marketing</div>
-                    <p class="p-16">We create integrated campaigns that strengthen your brand reputation while increasing product visibility and customer engagement.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Content &amp; Messaging Strategy</div>
-                    <p class="p-16">We create compelling messaging, product pages, landing pages, blogs, email campaigns, and marketing assets that clearly communicate your product’s value.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Performance Tracking &amp; Optimization</div>
-                    <p class="p-16">We continuously monitor campaign performance, customer engagement, and sales metrics to optimize marketing efforts and improve ROI.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Complete <span class="text-crimson">Product Marketing Services</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Market Research &amp; Competitor Analysis</h3><p class="fz-t16 fz-w400 fz-mut">We analyze your market, competitors, and target audience to build a strong foundation for your product marketing strategy and identify opportunities for growth.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Product Positioning</h3><p class="fz-t16 fz-w400 fz-mut">Strong brand positioning helps customers understand why your product is different. We define your unique value proposition and position your product to stand out from competitors.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Product Branding Services</h3><p class="fz-t16 fz-w400 fz-mut">Our product branding services help create a memorable brand identity through messaging, visual positioning, and consistent communication that builds customer trust and recognition.</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Product Launch Strategy</h3><p class="fz-t16 fz-w400 fz-mut">Launching successfully requires careful planning. We develop a customized product launch strategy that includes audience targeting, messaging, marketing channels, promotional campaigns, and launch timelines to maximize impact.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Product Promotion Services</h3><p class="fz-t16 fz-w400 fz-mut">Our product promotion services help increase awareness through SEO, paid advertising, email marketing, content marketing, influencer collaborations, social media, and PR campaigns.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Brand Marketing</h3><p class="fz-t16 fz-w400 fz-mut">Effective brand marketing builds long-term customer loyalty. We create integrated campaigns that strengthen your brand reputation while increasing product visibility and customer engagement.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Content &amp; Messaging Strategy</h3><p class="fz-t16 fz-w400 fz-mut">We create compelling messaging, product pages, landing pages, blogs, email campaigns, and marketing assets that clearly communicate your product's value.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Performance Tracking &amp; Optimization</h3><p class="fz-t16 fz-w400 fz-mut">We continuously monitor campaign performance, customer engagement, and sales metrics to optimize marketing efforts and improve ROI.</p></div></div></div>
         </div>
     </section>
 
     <!-- Why Does Your Business Need Product Marketing? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Does Your Business Need <span class="text-crimson">Product Marketing?</span></h2>
-                <p class="svc-intro p-xsm">A professional product marketing company helps businesses launch and grow products more effectively.</p>
-                <p class="svc-sub p-text-21">Benefits include:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Increase product awareness</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Reach the right customers</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Strengthen brand positioning</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve customer engagement</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Generate more qualified leads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Increase product sales</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve marketing ROI</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Build long-term brand loyalty</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Gain a competitive advantage</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Support sustainable business growth</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Why Does Your Business Need <span class="text-crimson">Product Marketing?</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">A professional product marketing company helps businesses launch and grow products more effectively.</p><p class="fz-t16 fz-w400 fz-mut">Benefits include:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Increase product awareness</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Reach the right customers</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Strengthen brand positioning</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Improve customer engagement</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Generate more qualified leads</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Increase product sales</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Improve marketing ROI</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Build long-term brand loyalty</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Gain a competitive advantage</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Support sustainable business growth</p></div></div></div>
         </div>
     </section>
 
     <!-- Smarter Product Marketing With AI -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Smarter Product Marketing <span class="text-crimson">With AI</span></h2>
-                <p class="svc-intro p-xsm">Modern marketing requires intelligent decision-making.</p>
-                <p class="svc-intro p-xsm">We combine marketing expertise with AI to create faster, smarter, and more effective campaigns.</p>
-                <p class="svc-sub p-text-21">Our AI-powered approach helps:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Identify high-intent audiences</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Predict customer behavior</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Optimize campaign performance</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Personalize customer experiences</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve marketing decisions</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Analyze market trends faster</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Maximize campaign ROI</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Smarter Product Marketing <span class="text-crimson">With AI</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Modern marketing requires intelligent decision-making.</p><p class="fz-t16 fz-w400 fz-mut">We combine marketing expertise with AI to create faster, smarter, and more effective campaigns.</p></div>
+            <div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800 text-crimson"><span class="text-crimson">Our AI-powered approach helps:</span></h3><div class="fz-f fz-h fz-fill fz-n2" style="--g:48px"><div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><ul class="fz-list" style="--g:20px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Identify high-intent audiences</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Predict customer behavior</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Optimize campaign performance</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Personalize customer experiences</span></li></ul></div><div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><ul class="fz-list" style="--g:20px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Improve marketing decisions</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Analyze market trends faster</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Maximize campaign ROI</span></li></ul></div></div></div>
         </div>
     </section>
 
     <!-- How Do Our Product Marketing Services Work? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">How Do Our <span class="text-crimson">Product Marketing Services</span> Work?</h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 1</div>
-                    <div class="svc-card-title p-xsm">Product and Market Research</div>
-                    <p class="p-16">We study your product, customers, competitors, and market to find your best opportunities.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 2</div>
-                    <div class="svc-card-title p-xsm">Positioning and Messaging</div>
-                    <p class="p-16">We define your value proposition and the messages that make your product stand out.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 3</div>
-                    <div class="svc-card-title p-xsm">Launch Planning</div>
-                    <p class="p-16">We plan channels, campaigns, assets, and timelines for a strong product launch.</p>
-                </div></div>
-                <div class="col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 4</div>
-                    <div class="svc-card-title p-xsm">Launch and Promotion</div>
-                    <p class="p-16">We launch campaigns across SEO, ads, email, content, social media, and PR.</p>
-                </div></div>
-                <div class="col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 5</div>
-                    <div class="svc-card-title p-xsm">Measure and Scale</div>
-                    <p class="p-16">We track adoption and sales, optimize campaigns, and scale what works.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">How Do Our <span class="text-crimson">Product Marketing Services</span> Work?</h2>
+            <div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Step 1</span></p><h3 class="fz-t20 fz-w700">Product and Market Research</h3><p class="fz-t16 fz-w400 fz-mut">We study your product, customers, competitors, and market to find your best opportunities.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Step 2</span></p><h3 class="fz-t20 fz-w700">Positioning and Messaging</h3><p class="fz-t16 fz-w400 fz-mut">We define your value proposition and the messages that make your product stand out.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Step 3</span></p><h3 class="fz-t20 fz-w700">Launch Planning</h3><p class="fz-t16 fz-w400 fz-mut">We plan channels, campaigns, assets, and timelines for a strong product launch.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Step 4</span></p><h3 class="fz-t20 fz-w700">Launch and Promotion</h3><p class="fz-t16 fz-w400 fz-mut">We launch campaigns across SEO, ads, email, content, social media, and PR.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t16 fz-w700 text-crimson"><span class="text-crimson">Step 5</span></p><h3 class="fz-t20 fz-w700">Measure and Scale</h3><p class="fz-t16 fz-w400 fz-mut">We track adoption and sales, optimize campaigns, and scale what works.</p></div></div>
         </div>
     </section>
 
@@ -233,51 +120,20 @@
     </section>
 
     <!-- Advanced Tools Behind Our Product Marketing Services -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Advanced Tools</span> Behind Our Product Marketing Services</h2>
-                <p class="svc-intro p-xsm">We leverage industry-leading tools to create and optimize high-performing campaigns.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Social Media Management Tools</div>
-                    <ul class="p-16"><li>Meta Business Suite</li><li>Hootsuite</li><li>Buffer</li><li>Sprout Social</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Analytics &amp; Reporting Tools</div>
-                    <ul class="p-16"><li>Google Analytics</li><li>Looker Studio</li><li>Meta Insights</li><li>LinkedIn Analytics</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Creative Tools</div>
-                    <ul class="p-16"><li>Canva</li><li>Adobe Creative Suite</li><li>CapCut</li><li>Figma</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">AI-Powered Marketing Tools</div>
-                    <ul class="p-16"><li>ChatGPT</li><li>Jasper</li><li>SEMrush</li><li>Brandwatch</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700"><span class="text-crimson">Advanced Tools</span> Behind Our Product Marketing Services</h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">We leverage industry-leading tools to create and optimize high-performing campaigns.</p><p class="fz-t16 fz-w400 fz-mut">Our technology stack includes:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">Meta Business Suite</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">Hootsuite</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">Buffer</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">Sprout Social</p></div></div><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">Google Analytics</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">Looker Studio</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">Meta Insights</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">LinkedIn Analytics</p></div></div><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">Canva</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">Adobe Creative Suite</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">CapCut</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">Figma</p></div></div><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">ChatGPT</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">Jasper</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">SEMrush</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600">Brandwatch</p></div></div></div>
         </div>
     </section>
 
     <!-- Product Marketing Solutions for Every Industry -->
-    <section class="section-gap svc-dark">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Product Marketing Solutions <span class="text-crimson">for Every Industry</span></h2>
-                <p class="svc-intro p-xsm">Our product marketing services support businesses across industries, including:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>SaaS</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>Technology</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>E-commerce</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>Healthcare</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>Finance</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>Education</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>Startups</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>Professional Services</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>B2B Companies</span></div></div>
-            </div>
+    <section class="section-gap fz-sec svc-dark fz-dark">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Product Marketing Solutions <span class="text-crimson">for Every Industry</span></h2>
+            <p class="fz-t16 fz-w400 fz-soft">Our product marketing services support businesses across industries, including:</p>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600 text-white">SaaS</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600 text-white">Technology</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600 text-white">E-commerce</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600 text-white">Healthcare</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600 text-white">Finance</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600 text-white">Education</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600 text-white">Startups</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600 text-white">Professional Services</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w600 text-white">B2B Companies</p></div></div></div>
         </div>
     </section>
 

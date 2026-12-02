@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="assets/css/custom.css">
     <link rel="stylesheet" href="assets/css/services.css">
     <link rel="stylesheet" href="assets/css/svc.css">
+    <link rel="stylesheet" href="assets/css/fz.css">
 </head>
 
 <body class="service-page">
@@ -55,313 +56,92 @@
     </section>
 
     <!-- Is Your App Getting Enough Downloads? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2">Is Your App <span class="text-crimson">Getting Enough Downloads?</span></h2>
-                <p class="svc-intro p-xsm">Your app might have a good product behind it, but poor visibility can keep downloads low.</p>
-                <p class="svc-sub p-text-21">Ask yourself:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Is your app difficult to find in search results?</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Are you targeting the right app keywords?</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Do your screenshots explain the app clearly?</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Is your app description helping users understand the value?</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Are competitors ranking above your app?</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Are users leaving your store page without downloading?</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Are poor ratings affecting your downloads?</span></div></div>
-            </div>
-            <div class="svc-callout is-bar"><p class="p-16">If you answered yes to any of these questions, your app store listing needs attention. Our ASO service helps improve your visibility and turn more store visitors into users.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-ac fz-fill" style="--g:24px;--vg:24px"><h2 class="fz-t48 fz-w700 text-center">Is Your App <span class="text-crimson">Getting Enough Downloads?</span></h2><p class="fz-t18 fz-w400 fz-mut text-center">Your app might have a good product behind it, but poor visibility can keep downloads low.</p><p class="fz-t18 fz-w700 text-center">Ask yourself:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t18 fz-w400">Is your app difficult to find in search results?</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t18 fz-w400">Are you targeting the right app keywords?</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t18 fz-w400">Do your screenshots explain the app clearly?</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t18 fz-w400">Is your app description helping users understand the value?</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t18 fz-w400">Are competitors ranking above your app?</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t18 fz-w400">Are users leaving your store page without downloading?</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t18 fz-w400">Are poor ratings affecting your downloads?</p></div></div></div>
+            <div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:20px;background:#fff1f2;border:1px solid #d81f28;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-bar" style="background:#d81f28"></span><p class="fz-t18 fz-w600">If you answered yes to any of these questions, your app store listing needs attention.</p></div>
+            <p class="fz-t18 fz-w400 fz-mut text-center">Our app store optimization service helps improve your visibility and turn more store visitors into users.</p>
         </div>
     </section>
 
     <!-- App Store Optimization Services Built Around Your App -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-split">
-                <div class="svc-split-text">
-            <div class="svc-head">
-                <h2 class="svc-h2">App Store Optimization Services <span class="text-crimson">Built Around Your App</span></h2>
-                <p class="svc-intro p-xsm">Every app has different users, competitors, and search terms. We build your ASO strategy around your category, audience, location, and business goals.</p>
-                <p class="svc-intro p-xsm">Our app optimization services cover keyword research, app listing optimization, competitor research, visual optimization, ratings and reviews, conversion improvement, and ongoing performance tracking.</p>
-            </div>
-                </div>
-                <div class="svc-split-img"><img src="assets/images/services/app-store-optimization/strategy.webp" alt="ASO strategy planning"></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:64px"><div class="fz-f fz-v fz-fill" style="--g:28px;--vg:28px"><h2 class="fz-t48 fz-w700">App Store Optimization Services <span class="text-crimson">Built Around Your App</span></h2><p class="fz-t18 fz-w400 fz-mut">Every app has different users, competitors, and search terms. We build your ASO strategy around your category, audience, location, and business goals.</p><p class="fz-t18 fz-w400 fz-mut">Our app optimization services cover keyword research, app listing optimization, competitor research, visual optimization, ratings and reviews, conversion improvement, and ongoing performance tracking.</p></div><div class="fz-img" style="--w:540px;aspect-ratio:540/480;border-radius:20px"><img src="assets/images/services/app-store-optimization/strategy.webp" alt="" loading="lazy"></div></div>
         </div>
     </section>
 
     <!-- Our App Store Optimization Services -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our <span class="text-crimson">App Store Optimization</span> Services</h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">App Store Keyword Research</div>
-                    <p class="p-16">We find search terms related to your app, category, features, and user needs, then use relevant keywords across your listing based on the platform and market.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">App Title and Subtitle Optimization</div>
-                    <p class="p-16">Your title and subtitle help users understand your app. We optimize these areas around your main keywords and app value.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">App Description Optimization</div>
-                    <p class="p-16">We structure your description around important features, benefits, and relevant search terms so users understand why to download.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">App Keyword Optimization</div>
-                    <p class="p-16">We review your current keywords, remove weak terms, and focus on keywords with stronger relevance to your app.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">App Store Screenshot Optimization</div>
-                    <p class="p-16">We help structure screenshot messaging around your main features, benefits, and user needs so they explain the app quickly.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">App Icon Optimization</div>
-                    <p class="p-16">We review your app icon and suggest improvements based on your category, competitors, and target audience.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">App Preview Video Optimization</div>
-                    <p class="p-16">We help improve the messaging, structure, and flow of your preview so users understand your app before downloading.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Competitor ASO Research</div>
-                    <p class="p-16">We study competing apps’ keywords, listings, ratings, screenshots, and positioning to find opportunities.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Ratings and Review Optimization</div>
-                    <p class="p-16">We identify common user complaints and areas where your listing and user experience need improvement.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Localization for App Stores</div>
-                    <p class="p-16">We adapt app store content and keywords for the countries and languages you target.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">App Conversion Rate Optimization</div>
-                    <p class="p-16">We help more store visitors become downloads through better messaging, visuals, and listing structure.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">ASO Reporting and Tracking</div>
-                    <p class="p-16">We track the metrics that show how your app is performing:</p>
-                    <ul class="p-16"><li>Keyword rankings</li><li>Organic downloads</li><li>Store impressions</li><li>Store page visits</li><li>Conversion rate</li><li>Ratings and reviews</li><li>Competitor movement</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Our <span class="text-crimson">App Store Optimization</span> Services</h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">App Store Keyword Research</h3><p class="fz-t18 fz-w400 fz-mut">We find search terms related to your app, category, features, and user needs. We then use relevant keywords across your app listing based on the platform and market.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">App Title and Subtitle Optimization</h3><p class="fz-t18 fz-w400 fz-mut">Your title and subtitle play an important role in helping users understand your app. We optimize these areas around your main keywords and app value.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">App Description Optimization</h3><p class="fz-t18 fz-w400 fz-mut">A clear description helps users understand what your app does and why they should download it. We structure your description around important features, benefits, and relevant search terms.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">App Keyword Optimization</h3><p class="fz-t18 fz-w400 fz-mut">We review your current keywords and identify opportunities for better search visibility. We remove weak terms and focus on keywords with stronger relevance to your app.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">App Store Screenshot Optimization</h3><p class="fz-t18 fz-w400 fz-mut">Screenshots need to explain your app quickly. We help structure screenshot messaging around your main features, benefits, and user needs.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">App Icon Optimization</h3><p class="fz-t18 fz-w400 fz-mut">Your icon is one of the first things users see. We review your app icon and suggest improvements based on your category, competitors, and target audience.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">App Preview Video Optimization</h3><p class="fz-t18 fz-w400 fz-mut">A short app preview gives users a quick look at your product. We help improve the messaging, structure, and flow so users understand your app before downloading.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Competitor ASO Research</h3><p class="fz-t18 fz-w400 fz-mut">We study competing apps to understand their keywords, store listings, ratings, screenshots, positioning, and other ASO elements.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Ratings and Review Optimization</h3><p class="fz-t18 fz-w400 fz-mut">Ratings and reviews affect how users view your app. We help identify common user complaints and areas where your app listing and user experience need improvement.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Localization for App Stores</h3><p class="fz-t18 fz-w400 fz-mut">Your users may search differently in different markets. We adapt app store content and keywords for target countries and languages.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">App Conversion Rate Optimization</h3><p class="fz-t18 fz-w400 fz-mut">Getting visitors to your store page is only one part of ASO. We also focus on helping more visitors become downloads through better messaging, visuals, and listing structure.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">ASO Reporting and Tracking</h3><p class="fz-t18 fz-w400 fz-mut">We track important ASO metrics, so you know how your app is performing.</p><p class="fz-t18 fz-w600">Reports may include:</p><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Keyword rankings</p></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Organic downloads</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Store impressions</p></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Store page visits</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Conversion rate</p></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Ratings and reviews</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-c2 fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Competitor movement</p></div></div></div></div></div></div>
         </div>
     </section>
 
     <!-- What Problems Does ASO Help You Solve? -->
-    <section class="section-gap svc-dark">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">What Problems Does <span class="text-crimson">ASO Help You Solve?</span></h2>
-                <p class="svc-intro p-xsm">Our app store optimization services focus on problems such as:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Low organic downloads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Poor keyword rankings</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Low store visibility</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Weak app listing content</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Poor screenshot messaging</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Low store page conversion</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Weak competitor positioning</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Poor ratings</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Limited visibility in new markets</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">We identify the areas holding your app back and build a plan around them.</p></div>
+    <section class="section-gap fz-sec svc-dark fz-dark">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700 text-center">What Problems Does <span class="text-crimson">ASO Help You Solve?</span></h2>
+            <p class="fz-t18 fz-w400 text-center">Our app store optimization services focus on problems such as:</p>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-fill fz-n2 fz-inline" style="--g:12px;background:#1e1e1e;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400 text-white">Low organic downloads</p></div><div class="fz-f fz-h fz-pad fz-fill fz-n2 fz-inline" style="--g:12px;background:#1e1e1e;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400 text-white">Poor keyword rankings</p></div><div class="fz-f fz-h fz-pad fz-fill fz-n2 fz-inline" style="--g:12px;background:#1e1e1e;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400 text-white">Low store visibility</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-fill fz-n2 fz-inline" style="--g:12px;background:#1e1e1e;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400 text-white">Weak app listing content</p></div><div class="fz-f fz-h fz-pad fz-fill fz-n2 fz-inline" style="--g:12px;background:#1e1e1e;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400 text-white">Poor screenshot messaging</p></div><div class="fz-f fz-h fz-pad fz-fill fz-n2 fz-inline" style="--g:12px;background:#1e1e1e;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400 text-white">Low store page conversion</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-fill fz-n2 fz-inline" style="--g:12px;background:#1e1e1e;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400 text-white">Weak competitor positioning</p></div><div class="fz-f fz-h fz-pad fz-fill fz-n2 fz-inline" style="--g:12px;background:#1e1e1e;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400 text-white">Poor ratings</p></div><div class="fz-f fz-h fz-pad fz-fill fz-n2 fz-inline" style="--g:12px;background:#1e1e1e;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400 text-white">Limited visibility in new markets</p></div></div></div>
+            <p class="fz-t18 fz-w400 text-center">We identify the areas holding your app back and build a plan around them.</p>
         </div>
     </section>
 
     <!-- Why Does App Store Optimization Matter? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Does <span class="text-crimson">App Store Optimization</span> Matter?</h2>
-                <p class="svc-intro p-xsm">Millions of apps compete for user attention. Your app needs to appear when people search for solutions related to your product.</p>
-                <p class="svc-sub p-text-21">A strong ASO strategy helps you:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Reach more relevant users</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve app visibility</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Increase organic installs</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Reduce dependence on paid ads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve store page conversion</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Reach new markets</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Build stronger app positioning</span></div></div>
-            </div>
-            <div class="svc-callout is-bar"><p class="p-16">The goal is simple. Bring more relevant people to your app page and give them a clear reason to download.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:80px"><div class="fz-img" style="--w:400px;aspect-ratio:400/672;border-radius:20px"><img src="assets/images/services/app-store-optimization/listing.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-fill" style="--g:28px;--vg:28px"><h2 class="fz-t48 fz-w700">Why Does <span class="text-crimson">App Store Optimization</span> Matter?</h2><p class="fz-t18 fz-w400 fz-mut">Millions of apps compete for user attention. Your app needs to appear when people search for solutions related to your product.</p><p class="fz-t18 fz-w700">A strong ASO strategy helps you:</p><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Reach more relevant users</p></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Improve app visibility</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Increase organic installs</p></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Reduce dependence on paid ads</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Improve store page conversion</p></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Reach new markets</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-c2 fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Build stronger app positioning</p></div></div></div></div></div>
+            <div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:20px;background:#fff1f2;border:1px solid #d81f28;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-bar" style="background:#d81f28"></span><p class="fz-t18 fz-w600">The goal is simple. Bring more relevant people to your app page and give them a clear reason to download.</p></div>
         </div>
     </section>
 
     <!-- What Makes Our App Store Optimization Service Different? -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-split is-reverse">
-                <div class="svc-split-text">
-            <div class="svc-head">
-                <h2 class="svc-h2">What Makes Our <span class="text-crimson">App Store Optimization Service</span> Different?</h2>
-                <p class="svc-intro p-xsm">We do not treat ASO as a one-time keyword update.</p>
-                <p class="svc-intro p-xsm">We review your app, competitors, users, store listing, and performance data before making changes.</p>
-                <p class="svc-sub p-text-21">You get:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>App Store and Google Play ASO</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Keyword research</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Competitor analysis</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Listing optimization</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Screenshot recommendations</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Conversion optimization</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Localization support</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Ratings and review analysis</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Ongoing tracking</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Clear performance reports</span></div></div>
-            </div>
-                </div>
-                <div class="svc-split-img"><img src="assets/images/services/app-store-optimization/different.webp" alt="App store listing review"></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">What Makes Our <span class="text-crimson">App Store Optimization Service</span> Different?</h2>
+            <div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:64px"><div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t18 fz-w400 fz-mut">We do not treat ASO as a one-time keyword update.</p><p class="fz-t18 fz-w400 fz-mut">We review your app, competitors, users, store listing, and performance data before making changes.</p><p class="fz-t18 fz-w700">You get:</p><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">App Store and Google Play ASO</p></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Keyword research</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Competitor analysis</p></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Listing optimization</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Screenshot recommendations</p></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Conversion optimization</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Localization support</p></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Ratings and review analysis</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Ongoing tracking</p></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Clear performance reports</p></div></div></div></div><div class="fz-img" style="--w:500px;aspect-ratio:500/520;border-radius:20px"><img src="assets/images/services/app-store-optimization/different.webp" alt="" loading="lazy"></div></div>
         </div>
     </section>
 
     <!-- App Store Optimization for Different App Categories -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">App Store Optimization for <span class="text-crimson">Different App Categories</span></h2>
-                <p class="svc-intro p-xsm">Our ASO strategy can support different types of applications, including:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><i class="bi bi-cart svc-bi" aria-hidden="true"></i><span>eCommerce apps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><i class="bi bi-cloud svc-bi" aria-hidden="true"></i><span>SaaS apps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><i class="bi bi-heart-pulse svc-bi" aria-hidden="true"></i><span>Healthcare apps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><i class="bi bi-wallet2 svc-bi" aria-hidden="true"></i><span>Finance apps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><i class="bi bi-mortarboard svc-bi" aria-hidden="true"></i><span>Education apps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><i class="bi bi-calendar-check svc-bi" aria-hidden="true"></i><span>Productivity apps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><i class="bi bi-chat-square-text svc-bi" aria-hidden="true"></i><span>Social apps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><i class="bi bi-airplane svc-bi" aria-hidden="true"></i><span>Travel apps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><i class="bi bi-bicycle svc-bi" aria-hidden="true"></i><span>Fitness apps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><i class="bi bi-film svc-bi" aria-hidden="true"></i><span>Entertainment apps</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item p-16"><i class="bi bi-controller svc-bi" aria-hidden="true"></i><span>Gaming apps</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">App Store Optimization for <span class="text-crimson">Different App Categories</span></h2>
+            <p class="fz-t18 fz-w400 fz-mut">Our ASO strategy can support different types of applications, including:</p>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-cart" style="font-size:22px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w600">eCommerce apps</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-cloud" style="font-size:22px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w600">SaaS apps</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-heart-pulse" style="font-size:22px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w600">Healthcare apps</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-wallet2" style="font-size:22px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w600">Finance apps</p></div></div><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-mortarboard" style="font-size:22px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w600">Education apps</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-calendar-check" style="font-size:22px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w600">Productivity apps</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-chat-square-text" style="font-size:22px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w600">Social apps</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-airplane" style="font-size:22px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w600">Travel apps</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-bicycle" style="font-size:22px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w600">Fitness apps</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-film" style="font-size:22px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w600">Entertainment apps</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-controller" style="font-size:22px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w600">Gaming apps</p></div></div></div>
         </div>
     </section>
 
     <!-- How We Improve Your App Store Visibility -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">How We Improve Your <span class="text-crimson">App Store Visibility</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 1</div>
-                    <div class="svc-card-title p-xsm">App and Market Audit</div>
-                    <p class="p-16">We review your current store listing, rankings, downloads, competitors, and target audience.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 2</div>
-                    <div class="svc-card-title p-xsm">Keyword Research</div>
-                    <p class="p-16">We identify relevant search terms based on your app category, features, audience, and target markets.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 3</div>
-                    <div class="svc-card-title p-xsm">Competitor Analysis</div>
-                    <p class="p-16">We study competing apps to identify keyword and positioning opportunities.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 4</div>
-                    <div class="svc-card-title p-xsm">Store Listing Optimization</div>
-                    <p class="p-16">We improve your title, description, keywords, screenshots, and other relevant listing elements.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 5</div>
-                    <div class="svc-card-title p-xsm">Conversion Optimization</div>
-                    <p class="p-16">We review your store page to improve the path from impression to page visit and download.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 6</div>
-                    <div class="svc-card-title p-xsm">Performance Tracking</div>
-                    <p class="p-16">We track rankings, traffic, installs, and conversion data to understand what is working.</p>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 7</div>
-                    <div class="svc-card-title p-xsm">Continuous Optimization</div>
-                    <p class="p-16">We review performance and adjust the strategy as search trends, competitors, and app updates change.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">How We Improve Your <span class="text-crimson">App Store Visibility</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:22px;--vg:22px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2 fz-inline" style="--g:0px"><h2 class="fz-t40 fz-w700 text-crimson"><span class="text-crimson">01</span></h2><span class="fz-ico"><i class="bi bi-zoom-in" style="font-size:24px;color:#666666;line-height:1"></i></span></div><h3 class="fz-t24 fz-w700">App and Market Audit</h3><p class="fz-t18 fz-w400 fz-mut">We review your current store listing, rankings, downloads, competitors, and target audience.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:22px;--vg:22px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2 fz-inline" style="--g:0px"><h2 class="fz-t40 fz-w700 text-crimson"><span class="text-crimson">02</span></h2><span class="fz-ico"><i class="bi bi-search" style="font-size:24px;color:#666666;line-height:1"></i></span></div><h3 class="fz-t24 fz-w700">Keyword Research</h3><p class="fz-t18 fz-w400 fz-mut">We identify relevant search terms based on your app category, features, audience, and target markets.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:22px;--vg:22px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2 fz-inline" style="--g:0px"><h2 class="fz-t40 fz-w700 text-crimson"><span class="text-crimson">03</span></h2><span class="fz-ico"><i class="bi bi-people" style="font-size:24px;color:#666666;line-height:1"></i></span></div><h3 class="fz-t24 fz-w700">Competitor Analysis</h3><p class="fz-t18 fz-w400 fz-mut">We study competing apps to identify keyword and positioning opportunities.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:22px;--vg:22px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2 fz-inline" style="--g:0px"><h2 class="fz-t40 fz-w700 text-crimson"><span class="text-crimson">04</span></h2><span class="fz-ico"><i class="bi bi-pencil-square" style="font-size:24px;color:#666666;line-height:1"></i></span></div><h3 class="fz-t24 fz-w700">Store Listing Optimization</h3><p class="fz-t18 fz-w400 fz-mut">We improve your title, description, keywords, screenshots, and other relevant listing elements.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:22px;--vg:22px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2 fz-inline" style="--g:0px"><h2 class="fz-t40 fz-w700 text-crimson"><span class="text-crimson">05</span></h2><span class="fz-ico"><i class="bi bi-cursor" style="font-size:24px;color:#666666;line-height:1"></i></span></div><h3 class="fz-t24 fz-w700">Conversion Optimization</h3><p class="fz-t18 fz-w400 fz-mut">We review your store page to improve the path from impression to page visit and download.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:22px;--vg:22px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2 fz-inline" style="--g:0px"><h2 class="fz-t40 fz-w700 text-crimson"><span class="text-crimson">06</span></h2><span class="fz-ico"><i class="bi bi-bar-chart-line" style="font-size:24px;color:#666666;line-height:1"></i></span></div><h3 class="fz-t24 fz-w700">Performance Tracking</h3><p class="fz-t18 fz-w400 fz-mut">We track rankings, traffic, installs, and conversion data to understand what is working.</p></div></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n3 fz-inline" style="--g:28px;background:#ffffff;border:1px solid #d81f28;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t40 fz-w700 text-crimson"><span class="text-crimson">07</span></h2><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h3 class="fz-t24 fz-w700">Continuous Optimization</h3><p class="fz-t18 fz-w400 fz-mut">ASO needs regular updates. We review performance and adjust the strategy as search trends, competitors, and app updates change.</p></div><span class="fz-ico"><i class="bi bi-arrow-repeat" style="font-size:31px;color:#d81f28;line-height:1"></i></span></div></div>
         </div>
     </section>
 
     <!-- Our App Store Optimization Process -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our <span class="text-crimson">App Store Optimization</span> Process</h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 1</div>
-                    <div class="svc-card-title p-xsm">ASO Audit and Research</div>
-                    <p class="p-16">We review where your app stands today.</p>
-                    <ul class="p-16"><li>Review current app listing</li><li>Analyze rankings</li><li>Study competitors</li><li>Identify target markets</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 2</div>
-                    <div class="svc-card-title p-xsm">Keyword and Competitor Research</div>
-                    <p class="p-16">We build the keyword plan for your listing.</p>
-                    <ul class="p-16"><li>Find relevant keywords</li><li>Analyze keyword competition</li><li>Study competitor listings</li><li>Build keyword groups</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 3</div>
-                    <div class="svc-card-title p-xsm">Store Listing Optimization</div>
-                    <p class="p-16">We update your listing for visibility and conversion.</p>
-                    <ul class="p-16"><li>Optimize app title</li><li>Improve subtitle and description</li><li>Update keyword targeting</li><li>Improve store messaging</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 4</div>
-                    <div class="svc-card-title p-xsm">Tracking and Testing</div>
-                    <p class="p-16">We measure results and plan the next cycle.</p>
-                    <ul class="p-16"><li>Monitor rankings</li><li>Track organic installs</li><li>Review store conversion</li><li>Plan the next cycle</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Our <span class="text-crimson">App Store Optimization</span> Process</h2>
+            <div class="fz-f fz-v fz-fill" style="--g:28px;--vg:28px"><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 1</span></p><h3 class="fz-t20 fz-w700">Week 1: ASO Audit and Research</h3><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Review current app listing</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Analyze rankings</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Study competitors</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Identify target markets</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Review current performance</p></div></div></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 2</span></p><h3 class="fz-t20 fz-w700">Week 2: Keyword and Competitor Research</h3><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Find relevant keywords</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Analyze keyword competition</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Study competitor listings</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Build keyword groups</p></div></div></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 3</span></p><h3 class="fz-t20 fz-w700">Week 3: Store Listing Optimization</h3><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Optimize app title</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Improve subtitle and description</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Update keyword targeting</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Review screenshots</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Improve store messaging</p></div></div></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 4</span></p><h3 class="fz-t20 fz-w700">Week 4: Tracking and Testing</h3><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Monitor rankings</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Track organic installs</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Review store conversion</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Identify new opportunities</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:12px;border-radius:8px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t18 fz-w400">Plan the next optimization cycle</p></div></div></div></div></div></div>
         </div>
     </section>
 
     <!-- Organic ASO or Paid App Promotion? -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Organic ASO or <span class="text-crimson">Paid App Promotion?</span></h2>
-                <p class="svc-intro p-xsm">Paid campaigns help bring users to your app. ASO helps improve your organic visibility and store page conversion. Using both gives you more ways to attract users.</p>
-                <p class="svc-intro p-xsm">Our team helps you understand where ASO fits into your wider app marketing strategy.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Organic ASO</div>
-                    <p class="p-16">Store search visibility that keeps working over time, lowering your cost per install.</p>
-                </div></div>
-                <div class="col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Paid Promotion</div>
-                    <p class="p-16">Campaign-driven discovery that brings users quickly. A better store page makes every paid click convert better.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:64px"><div class="fz-f fz-v fz-fill" style="--g:28px;--vg:28px"><h2 class="fz-t48 fz-w700">Organic ASO or <span class="text-crimson">Paid App Promotion?</span></h2><p class="fz-t18 fz-w400 fz-mut">Paid campaigns help bring users to your app. ASO helps improve your organic visibility and store page conversion.</p><p class="fz-t18 fz-w400 fz-mut">Using both approaches gives you more ways to attract users.</p><p class="fz-t18 fz-w400 fz-mut">Our team helps you understand where ASO fits into your wider app marketing strategy.</p></div><div class="fz-f fz-v fz-pad fz-ac fz-fixed" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:20px;--pt:40px;--pr:40px;--pb:40px;--pl:40px;--w:540px"><p class="fz-t18 fz-w700 text-center">Two paths. One store experience.</p><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-search" style="font-size:28px;color:#d81f28;line-height:1"></i></span><h3 class="fz-t20 fz-w700">Organic ASO</h3><p class="fz-t16 fz-w400 fz-mut">Store search visibility</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-megaphone" style="font-size:28px;color:#d81f28;line-height:1"></i></span><h3 class="fz-t20 fz-w700">Paid promotion</h3><p class="fz-t16 fz-w400 fz-mut">Campaign-driven discovery</p></div></div><span class="fz-ico"><i class="bi bi-arrow-down" style="font-size:24px;color:#d81f28;line-height:1"></i></span><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:20px;background:#101010;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-phone" style="font-size:29px;color:#ffffff;line-height:1"></i></span><h3 class="fz-t20 fz-w700 text-white">Your app store page</h3></div></div></div>
         </div>
     </section>
 
     <!-- When Should You Start App Store Optimization? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-split">
-                <div class="svc-split-text">
-            <div class="svc-head">
-                <h2 class="svc-h2">When Should You Start <span class="text-crimson">App Store Optimization?</span></h2>
-                <p class="svc-intro p-xsm">ASO should start before your app launch.</p>
-                <p class="svc-intro p-xsm">Early research helps you choose the right keywords, store messaging, screenshots, and positioning before your listing goes live.</p>
-                <p class="svc-intro p-xsm">For existing apps, ASO improvements can start with an audit of your current store performance.</p>
-            </div>
-                </div>
-                <div class="svc-split-img"><img src="assets/images/services/app-store-optimization/when.webp" alt="Planning an app launch"></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:64px"><div class="fz-img" style="--w:540px;aspect-ratio:540/450;border-radius:20px"><img src="assets/images/services/app-store-optimization/when.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-fill" style="--g:28px;--vg:28px"><h2 class="fz-t48 fz-w700">When Should You Start <span class="text-crimson">App Store Optimization?</span></h2><p class="fz-t18 fz-w400 fz-mut">ASO should start before your app launch.</p><p class="fz-t18 fz-w400 fz-mut">Early research helps you choose the right keywords, store messaging, screenshots, and positioning before your listing goes live.</p><p class="fz-t18 fz-w400 fz-mut">For existing apps, ASO improvements can start with an audit of your current store performance.</p></div></div>
         </div>
     </section>
 

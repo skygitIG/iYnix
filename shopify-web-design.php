@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="assets/css/custom.css">
     <link rel="stylesheet" href="assets/css/services.css">
     <link rel="stylesheet" href="assets/css/svc.css">
+    <link rel="stylesheet" href="assets/css/fz.css">
 </head>
 
 <body class="service-page">
@@ -43,255 +44,80 @@
     <?php include 'assets/include/brands-loop.php'; ?>
 
     <!-- Is Your Shopify Store Failing to Turn Visitors Into Customers? -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2">Is Your <span class="text-crimson">Shopify Store Failing to Turn Visitors</span> Into Customers?</h2>
-                <p class="svc-intro p-xsm">A good product needs a good shopping experience. If your Shopify website looks outdated or feels difficult to use, visitors may leave before placing an order.</p>
-                <p class="svc-sub p-text-21">You may be dealing with:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>High website traffic but low sales</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Poor conversion rates</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Expensive advertising with limited returns</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Low product visibility on Google</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>High cart abandonment rates</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><span class="svc-ibox"><img src="assets/images/icons/svc/alert1.svg" alt=""></span><span>Increasing competition from larger brands</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">Our team identifies these issues and develops customized solutions that improve both user experience and business performance.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center">Is Your <span class="text-crimson">Shopify Store Failing to Turn Visitors</span> Into Customers?</h2><p class="fz-t18 fz-w500 text-center">A good product needs a good shopping experience. If your Shopify website looks outdated or feels difficult to use, visitors may leave before placing an order.</p><p class="fz-t18 fz-w500 text-center">You may be dealing with:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">High website traffic but low sales</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Poor conversion rates</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Expensive advertising with limited returns</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Low product visibility on Google</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">High cart abandonment rates</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Increasing competition from larger brands</p></div></div></div>
+            <div class="fz-f fz-h fz-pad fz-jc fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-center">Our team identifies these issues and develops customized solutions that improve both user experience and business performance.</p></div>
         </div>
     </section>
 
     <!-- Shopify Website Design Built Around Your Business -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Shopify Website Design</span> Built Around Your Business</h2>
-                <p class="svc-intro p-xsm">Your Shopify store should match your brand and make shopping easy.</p>
-                <p class="svc-intro p-xsm">Our Shopify website design services cover the full customer journey, from the homepage to checkout. We plan your website structure, design key pages, improve product presentation, and build features based on your business needs.</p>
-                <p class="svc-intro p-xsm">Whether you are launching a new store, moving to Shopify, or redesigning an existing website, our team creates a practical ecommerce experience focused on usability and sales.</p>
-                <p class="svc-sub p-text-21">You get a Shopify website designed to:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Reflect your brand clearly</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Make products easy to find</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Load fast on every device</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Deliver a better user experience</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Increase customer engagement</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Boost conversion rates</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Support SEO from day one</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Grow online revenue</span></div></div>
-            </div>
-            <img src="assets/images/services/shopify-web-design/wide.webp" class="svc-wide-img mt-5" alt="Shopify store design">
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700"><span class="text-crimson">Shopify Website Design</span> Built Around Your Business</h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Your Shopify store should match your brand and make shopping easy.</p><p class="fz-t16 fz-w400 fz-mut">Our Shopify website design services cover the full customer journey, from the homepage to checkout. We plan your website structure, design key pages, improve product presentation, and build features based on your business needs.</p><p class="fz-t16 fz-w400 fz-mut">Whether you are launching a new store, moving to Shopify, or redesigning an existing website, our team creates a practical ecommerce experience focused on usability and sales.</p><p class="fz-t16 fz-w400 fz-mut">You get a Shopify website designed to:</p><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Reflect your brand clearly</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Load fast on every device</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Increase customer engagement</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Support SEO from day one</span></li></ul></div><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Make products easy to find</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Deliver a better user experience</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Boost conversion rates</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Grow online revenue</span></li></ul></div></div></div>
+            <div class="fz-img" style="--w:1280px;aspect-ratio:1280/320;border-radius:12px"><img src="assets/images/services/shopify-web-design/wide.webp" alt="" loading="lazy"></div>
         </div>
     </section>
 
-    <!-- Stats -->
-    <section class="section-gap svc-dark">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2">Our <span class="text-crimson">Shopify Web Design</span> Metrics</h2>
-            </div>
-            <div class="row g-4 justify-content-center">
-                <div class="col-lg-4 col-md-6"><div class="svc-stat-box"><div class="svc-stat-num">$50M+</div><p class="svc-stat-label p-16">Ecommerce Revenue Generated</p></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-stat-box"><div class="svc-stat-num">10M+</div><p class="svc-stat-label p-16">Qualified Shoppers Reached</p></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-stat-box"><div class="svc-stat-num">500+</div><p class="svc-stat-label p-16">Ecommerce Campaigns Managed</p></div></div>
-            </div>
+    <!-- Our Shopify Web Design Metrics -->
+    <section class="section-gap fz-sec svc-dark fz-dark">
+        <div class="new-container fz-v" style="--g:56px;--vg:56px">
+            <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t40 fz-w700 text-center">Our <span class="text-crimson">Shopify Web Design</span> Metrics</h2><p class="fz-t18 fz-w700 fz-soft text-center">We focus on website improvements linked to business results.</p></div>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t40 fz-w700 text-crimson text-center"><span class="text-crimson">$50M+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Ecommerce Revenue Generated</p></div><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t40 fz-w700 text-crimson text-center"><span class="text-crimson">10M+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Qualified Shoppers Reached</p></div><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t40 fz-w700 text-crimson text-center"><span class="text-crimson">500+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Ecommerce Campaigns Managed</p></div></div>
         </div>
     </section>
 
     <!-- Why Should You Go With Professional Shopify Website Design? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Should You Go With <span class="text-crimson">Professional Shopify Website Design?</span></h2>
-                <p class="svc-intro p-xsm">Your Shopify website affects how customers view your brand and how easily they complete a purchase. A professionally designed store helps you create a consistent shopping experience across desktop and mobile.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improved conversion opportunities</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Strong SEO</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Fast website performance</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile responsiveness</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Clear navigation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Optimized product pages</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Trust-building elements</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Easy checkout</span></div></div>
-            </div>
-            <div class="svc-callout is-bar"><p class="p-16">A Shopify website agency gives you access to designers and developers who understand both website design and ecommerce requirements.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700">Why Should You Go With <span class="text-crimson">Professional Shopify Website Design?</span></h2><p class="fz-t16 fz-w400 fz-mut">Your Shopify website affects how customers view your brand and how easily they complete a purchase. A professionally designed store helps you create a consistent shopping experience across desktop and mobile.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Improved conversion opportunities</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Strong SEO</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Fast website performance</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Mobile responsiveness</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Clear navigation</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Optimized product pages</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Trust-building elements</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Easy checkout</p></div></div></div>
+            <div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-bar" style="background:#d81f28"></span><p class="fz-t16 fz-w700 fz-mut">A Shopify website agency gives you access to designers and developers who understand both website design and ecommerce requirements.</p></div>
         </div>
     </section>
 
     <!-- Why Does Shopify Website Design Matter? -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Does <span class="text-crimson">Shopify Website Design Matter?</span></h2>
-                <p class="svc-intro p-xsm">Your website is often the first place customers interact with your brand. A confusing layout, slow page, or difficult checkout process can affect sales. Good Shopify website design helps you guide visitors from product discovery to purchase.</p>
-                <p class="svc-sub p-text-21">Our approach focuses on:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Clear homepage messaging</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Easy-to-browse collections</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Product pages that answer buyer questions</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Visible trust signals and reviews</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>A short, simple checkout</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Fast, mobile-first layouts</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Upsells and cross-sells</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Reducing cart abandonment</span></div></div>
-            </div>
-            <div class="svc-callout is-bar"><p class="p-16">Your website should make the next step clear at every stage.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700">Why Does <span class="text-crimson">Shopify Website Design Matter?</span></h2><p class="fz-t16 fz-w400 fz-mut">Your website is often the first place customers interact with your brand. A confusing layout, slow page, or difficult checkout process can affect sales. Good Shopify website design helps you guide visitors from product discovery to purchase.</p></div>
+            <div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800 text-crimson"><span class="text-crimson">Our approach focuses on:</span></h3><div class="fz-f fz-h fz-fill fz-n2" style="--g:48px"><div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><ul class="fz-list" style="--g:20px"><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Clear homepage messaging</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Easy-to-browse collections</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Product pages that answer buyer questions</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Visible trust signals and reviews</span></li></ul></div><div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><ul class="fz-list" style="--g:20px"><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>A short, simple checkout</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Fast, mobile-first layouts</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Upsells and cross-sells</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:22px;height:22px"></span><span>Reducing cart abandonment</span></li></ul></div></div></div>
+            <div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-bar" style="background:#d81f28"></span><p class="fz-t16 fz-w700 fz-mut">Your website should make the next step clear at every stage.</p></div>
         </div>
     </section>
 
     <!-- Shopify Web Design With Data and Customer Insights -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Shopify Web Design With <span class="text-crimson">Data and Customer Insights</span></h2>
-                <p class="svc-intro p-xsm">We don’t design on guesswork. We look at how your customers browse and buy, then design around what the data shows.</p>
-                <p class="svc-sub p-text-21">We use insights from:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Google Analytics 4</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Shopify Analytics</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Heatmaps</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Session recordings</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Site search data</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Checkout drop-off points</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Customer feedback</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Competitor stores</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">The result is a store designed around real shopping behavior, not assumptions.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700">Shopify Web Design With <span class="text-crimson">Data and Customer Insights</span></h2><p class="fz-t16 fz-w400 fz-mut">We don't design on guesswork. We look at how your customers browse and buy, then design around what the data shows.</p><p class="fz-t16 fz-w700 fz-mut">We use insights from:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Google Analytics 4</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Shopify Analytics</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Heatmaps</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Session recordings</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Site search data</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Checkout drop-off points</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Customer feedback</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Competitor stores</p></div></div></div>
+            <p class="fz-t16 fz-w400 fz-mut">The result is a store designed around real shopping behavior, not assumptions.</p>
         </div>
     </section>
 
     <!-- A Complete Shopify Website Design &amp; Development Solution -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">A Complete Shopify <span class="text-crimson">Website Design &amp; Development Solution</span></h2>
-                <p class="svc-intro p-xsm">From a new store to a full redesign, we handle every part of your Shopify website.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Custom Shopify Store Design</div>
-                    <p class="p-16">A unique, on-brand Shopify design instead of an unchanged theme.</p>
-                    <ul class="p-16"><li>Homepage design</li><li>Brand styling</li><li>Custom sections</li><li>Design system</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Shopify Theme Customization</div>
-                    <p class="p-16">We customize Shopify themes to match your brand and needs.</p>
-                    <ul class="p-16"><li>Theme setup</li><li>Section and block changes</li><li>Custom templates</li><li>Speed-focused code</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Collection &amp; Product Pages</div>
-                    <p class="p-16">Pages that help shoppers browse, compare, and buy.</p>
-                    <ul class="p-16"><li>Collection layouts</li><li>Filters and sorting</li><li>Product galleries</li><li>Reviews and badges</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Cart &amp; Checkout Experience</div>
-                    <p class="p-16">A smooth path from cart to order confirmation.</p>
-                    <ul class="p-16"><li>Cart drawer design</li><li>Upsells</li><li>Shipping clarity</li><li>Checkout customization (Plus)</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Shopify Development</div>
-                    <p class="p-16">Custom features built around your business.</p>
-                    <ul class="p-16"><li>Custom apps and integrations</li><li>Liquid development</li><li>Subscriptions</li><li>Multi-currency and markets</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Migration to Shopify</div>
-                    <p class="p-16">Move from WooCommerce, Magento, or another platform without losing data or rankings.</p>
-                    <ul class="p-16"><li>Product and customer data</li><li>Order history</li><li>URL redirects</li><li>SEO preservation</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Mobile-First Design</div>
-                    <p class="p-16">We design for phones first, where most shoppers browse.</p>
-                    <ul class="p-16"><li>Responsive layouts</li><li>Tap-friendly menus</li><li>Mobile filters</li><li>Fast mobile pages</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">SEO-Friendly Setup</div>
-                    <p class="p-16">A store structure search engines can crawl and rank.</p>
-                    <ul class="p-16"><li>Clean navigation</li><li>Meta tags</li><li>Product schema</li><li>Image optimization</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Ongoing Shopify Support</div>
-                    <p class="p-16">We keep your store updated and improving after launch.</p>
-                    <ul class="p-16"><li>Updates and fixes</li><li>New features</li><li>Speed checks</li><li>Conversion improvements</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700">A Complete Shopify <span class="text-crimson">Website Design &amp; Development Solution</span></h2><p class="fz-t16 fz-w400 fz-mut">From a new store to a full redesign, we handle every part of your Shopify website.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Custom Shopify Store Design</h3><p class="fz-t16 fz-w400 fz-mut">A unique, on-brand Shopify design instead of an unchanged theme.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Homepage design</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Brand styling</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Custom sections</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Design system</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Shopify Theme Customization</h3><p class="fz-t16 fz-w400 fz-mut">We customize Shopify themes to match your brand and needs.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Theme setup</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Section and block changes</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Custom templates</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Speed-focused code</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Collection &amp; Product Pages</h3><p class="fz-t16 fz-w400 fz-mut">Pages that help shoppers browse, compare, and buy.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Collection layouts</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Filters and sorting</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Product galleries</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Reviews and badges</span></li></ul></div></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Cart &amp; Checkout Experience</h3><p class="fz-t16 fz-w400 fz-mut">A smooth path from cart to order confirmation.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Cart drawer design</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Upsells</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Shipping clarity</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Checkout customization (Plus)</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Shopify Development</h3><p class="fz-t16 fz-w400 fz-mut">Custom features built around your business.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Custom apps and integrations</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Liquid development</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Subscriptions</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Multi-currency and markets</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Migration to Shopify</h3><p class="fz-t16 fz-w400 fz-mut">Move from WooCommerce, Magento, or another platform without losing data or rankings.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Product and customer data</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Order history</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>URL redirects</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>SEO preservation</span></li></ul></div></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Mobile-First Design</h3><p class="fz-t16 fz-w400 fz-mut">We design for phones first, where most shoppers browse.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Responsive layouts</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Tap-friendly menus</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Mobile filters</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Fast mobile pages</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">SEO-Friendly Setup</h3><p class="fz-t16 fz-w400 fz-mut">A store structure search engines can crawl and rank.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Clean navigation</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Meta tags</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Product schema</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Image optimization</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Ongoing Shopify Support</h3><p class="fz-t16 fz-w400 fz-mut">We keep your store updated and improving after launch.</p><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Updates and fixes</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>New features</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Speed checks</span></li><li class="fz-t16 fz-w400"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Conversion improvements</span></li></ul></div></div></div></div>
         </div>
     </section>
 
     <!-- How Does Our Shopify Web Design Agency Grow Your Store? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">How Does Our Shopify Web Design <span class="text-crimson">Agency Grow Your Store?</span></h2>
-                <p class="svc-intro p-xsm">Our Shopify website agency follows a practical process focused on usability, performance, and conversions.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 1</div>
-                    <div class="svc-card-title p-xsm">Understand Your Business</div>
-                    <p class="p-16">We learn about your products, customers, competitors, and sales goals.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 2</div>
-                    <div class="svc-card-title p-xsm">Plan Your Website</div>
-                    <p class="p-16">We plan the sitemap, navigation, and the key pages your store needs.</p>
-                    <ul class="p-16"><li>Homepage</li><li>Collection pages</li><li>Product pages</li><li>Cart and checkout</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 3</div>
-                    <div class="svc-card-title p-xsm">Design Your Shopify Store</div>
-                    <p class="p-16">We design every key page for desktop and mobile in your brand style.</p>
-                </div></div>
-                <div class="col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 4</div>
-                    <div class="svc-card-title p-xsm">Develop and Test</div>
-                    <p class="p-16">We build the store, add features and integrations, and test across devices.</p>
-                </div></div>
-                <div class="col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 5</div>
-                    <div class="svc-card-title p-xsm">Launch and Improve</div>
-                    <p class="p-16">We launch your store and keep improving it using real shopping data.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700">How Does Our Shopify Web Design <span class="text-crimson">Agency Grow Your Store?</span></h2><p class="fz-t16 fz-w400 fz-mut">Our Shopify website agency follows a practical process focused on usability, performance, and conversions.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Step 1: Understand Your Business</h3><p class="fz-t16 fz-w400 fz-mut">We learn about your products, customers, competitors, and sales goals.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Step 2: Plan Your Website</h3><p class="fz-t16 fz-w400 fz-mut">We plan the sitemap, navigation, and the key pages your store needs: homepage, collection pages, product pages, and cart and checkout.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Step 3: Design Your Shopify Store</h3><p class="fz-t16 fz-w400 fz-mut">We design every key page for desktop and mobile in your brand style.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Step 4: Develop and Test</h3><p class="fz-t16 fz-w400 fz-mut">We build the store, add features and integrations, and test across devices.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w700">Step 5: Launch and Improve</h3><p class="fz-t16 fz-w400 fz-mut">We launch your store and keep improving it using real shopping data.</p></div></div></div>
         </div>
     </section>
 
     <!-- Our Shopify Web Design Process -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our Shopify Web Design <span class="text-crimson">Process</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 1–2</div>
-                    <div class="svc-card-title p-xsm">Discovery &amp; Research</div>
-                    <p class="p-16">We review your brand, products, competitors, and customers.</p>
-                    <ul class="p-16"><li>Store and competitor review</li><li>Audience research</li><li>Feature requirements</li><li>Sitemap planning</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 3–4</div>
-                    <div class="svc-card-title p-xsm">UX &amp; Design</div>
-                    <p class="p-16">We create wireframes and the visual design for key pages.</p>
-                    <ul class="p-16"><li>Wireframes</li><li>Homepage design</li><li>Product and collection designs</li><li>Mobile designs</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 5–6</div>
-                    <div class="svc-card-title p-xsm">Development</div>
-                    <p class="p-16">We build and configure your Shopify store.</p>
-                    <ul class="p-16"><li>Theme development</li><li>Apps and integrations</li><li>Product setup</li><li>SEO setup</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 7+</div>
-                    <div class="svc-card-title p-xsm">Testing &amp; Launch</div>
-                    <p class="p-16">We test, launch, and support your team.</p>
-                    <ul class="p-16"><li>Cross-device QA</li><li>Speed checks</li><li>Analytics setup</li><li>Post-launch support</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:56px;--vg:56px">
+            <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center">Our Shopify Web Design <span class="text-crimson">Process</span></h2></div>
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 1–2</span></p><h2 class="fz-t32 fz-w800">01</h2></div><p class="fz-t18 fz-w800">Discovery &amp; Research</p><p class="fz-t16 fz-w400 fz-mut">We review your brand, products, competitors, and customers.<br><br>Store and competitor review<br>Audience research<br>Feature requirements<br>Sitemap planning</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 3–4</span></p><h2 class="fz-t32 fz-w800">02</h2></div><p class="fz-t18 fz-w800">UX &amp; Design</p><p class="fz-t16 fz-w400 fz-mut">We create wireframes and the visual design for key pages.<br><br>Wireframes<br>Homepage design<br>Product and collection designs<br>Mobile designs</p></div></div>
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 5–6</span></p><h2 class="fz-t32 fz-w800">03</h2></div><p class="fz-t18 fz-w800">Development</p><p class="fz-t16 fz-w400 fz-mut">We build and configure your Shopify store.<br><br>Theme development<br>Apps and integrations<br>Product setup<br>SEO setup</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 7+</span></p><h2 class="fz-t32 fz-w800">04</h2></div><p class="fz-t18 fz-w800">Testing &amp; Launch</p><p class="fz-t16 fz-w400 fz-mut">We test, launch, and support your team.<br><br>Cross-device QA<br>Speed checks<br>Analytics setup<br>Post-launch support</p></div></div>
         </div>
     </section>
 
@@ -310,22 +136,10 @@
     </section>
 
     <!-- Tools Powering Our Shopify Website Design Services -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Tools</span> Powering Our Shopify Website Design Services</h2>
-                <p class="svc-intro p-xsm">We use proven design, development, and analytics tools to build and improve Shopify stores.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Shopify</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Shopify Plus</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Figma</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Google Analytics 4</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Google Merchant Center</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Hotjar</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Microsoft Clarity</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Klaviyo</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:56px;--vg:56px">
+            <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center"><span class="text-crimson">Tools</span> Powering Our Shopify Website Design Services</h2><p class="fz-t18 fz-w400 text-center">We use proven design, development, and analytics tools to build and improve Shopify stores.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Shopify</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Shopify Plus</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Figma</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Google Analytics 4</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Google Merchant Center</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Hotjar</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Microsoft Clarity</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Klaviyo</p></div></div></div>
         </div>
     </section>
 

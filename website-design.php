@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="assets/css/custom.css">
     <link rel="stylesheet" href="assets/css/services.css">
     <link rel="stylesheet" href="assets/css/svc.css">
+    <link rel="stylesheet" href="assets/css/fz.css">
 </head>
 
 <body class="service-page">
@@ -43,307 +44,86 @@
     <?php include 'assets/include/brands-loop.php'; ?>
 
     <!-- Is Your Website Doing Enough for Your Business? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2">Is Your Website Doing Enough for <span class="text-crimson">Your Business?</span></h2>
-                <p class="svc-intro p-xsm">You may have a website, but that does not always mean it is helping your business.</p>
-                <p class="svc-intro p-xsm">Visitors can leave quickly when a site is hard to navigate, slow on mobile, or unclear about what the business offers.</p>
-                <p class="svc-sub p-text-21">Look at your website and see if you have any of these problems:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Outdated website design</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Confusing navigation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Slow page loading</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Poor mobile experience</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Too much information on one page</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Weak calls to action</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Difficult contact forms</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Inconsistent branding</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Poor page structure</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Outdated content</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Pages that do not guide visitors anywhere</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">A good website should make things easier for your visitors.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700 text-center">Is Your Website Doing Enough for <span class="text-crimson">Your Business?</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t18 fz-w400 fz-mut text-center">You may have a website, but that does not always mean it is helping your business.</p><p class="fz-t18 fz-w400 fz-mut text-center">Visitors can leave quickly when a site is hard to navigate, slow on mobile, or unclear about what the business offers.</p><p class="fz-t18 fz-w400 fz-mut text-center">Look at your website and see if you have any of these problems:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Outdated website design</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Confusing navigation</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Slow page loading</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Poor mobile experience</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Too much information on one page</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Weak calls to action</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Difficult contact forms</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Inconsistent branding</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Poor page structure</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Outdated content</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Pages that do not guide visitors anywhere</p></div></div></div>
+            <div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:rgba(216,31,40,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">A good website should make things easier for your visitors.</p></div>
         </div>
     </section>
 
     <!-- A Website Design Company That Understands Your Goals -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">A Website Design Company That <span class="text-crimson">Understands Your Goals</span></h2>
-                <p class="svc-intro p-xsm">Every business has a different reason for having a website.</p>
-                <p class="svc-intro p-xsm">An online store needs to make shopping simple. A service business needs to generate enquiries. A B2B company may need detailed product and service information.</p>
-                <p class="svc-intro p-xsm">As a website design company, we first understand what you want the website to achieve. Then we plan the pages and design around that goal.</p>
-                <p class="svc-sub p-text-21">Our web design company works on:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Website planning</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>UI/UX design</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Page layouts</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile design</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Landing pages</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Website redesign</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>eCommerce design</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Responsive design</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Conversion-focused pages</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Website development</span></div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">A Website Design Company That <span class="text-crimson">Understands Your Goals</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t18 fz-w400 fz-mut">Every business has a different reason for having a website.</p><p class="fz-t18 fz-w400 fz-mut">An online store needs to make shopping simple. A service business needs to generate enquiries. A B2B company may need detailed product and service information.</p><p class="fz-t18 fz-w400 fz-mut">As a website design company, we first understand what you want the website to achieve. Then we plan the pages and design around that goal.</p></div>
+            <div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w800">Our web design company works on:</h3><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><ul class="fz-list" style="--g:16px"><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Website planning</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Page layouts</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Landing pages</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>eCommerce design</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Conversion-focused pages</span></li></ul></div><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><ul class="fz-list" style="--g:16px"><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>UI/UX design</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Mobile design</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Website redesign</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Responsive design</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Website development</span></li></ul></div></div></div>
         </div>
     </section>
 
     <!-- Why Invest in Professional Website Design Services? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Invest in Professional Website <span class="text-crimson">Design Services?</span></h2>
-                <p class="svc-intro p-xsm">Your website can be one of the first things a potential customer sees. A confusing or outdated site can make a poor impression before you ever get the chance to speak with them.</p>
-                <p class="svc-sub p-text-21">Good website design can help you:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Make a strong first impression</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Build trust with new visitors</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Explain your services clearly</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Guide visitors to take action</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Generate more enquiries and leads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Support your SEO efforts</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Work well on every device</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Present a consistent brand</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Make future updates easier</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">You do not need to add every new design trend. You need a website that makes sense to the people visiting it.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Why Invest in Professional Website <span class="text-crimson">Design Services?</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t18 fz-w400 fz-mut">Your website can be one of the first things a potential customer sees. A confusing or outdated site can make a poor impression before you ever get the chance to speak with them.</p><p class="fz-t18 fz-w400 fz-mut">Good website design can help you:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Make a strong first impression</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Build trust with new visitors</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Explain your services clearly</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Guide visitors to take action</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Generate more enquiries and leads</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Support your SEO efforts</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Work well on every device</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Present a consistent brand</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Make future updates easier</p></div></div></div>
+            <p class="fz-t18 fz-w400 fz-mut">You do not need to add every new design trend. You need a website that makes sense to the people visiting it.</p>
         </div>
     </section>
 
     <!-- Our Web Design Services -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our Web <span class="text-crimson">Design Services</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Custom Website Design</div>
-                    <p class="p-16">Our web design services start with your business rather than a fixed template.</p>
-                    <p class="p-16 svc-lead">We create custom layouts for:</p>
-                    <ul class="p-16"><li>Business websites</li><li>Corporate websites</li><li>Service websites</li><li>Startup websites</li><li>Portfolio websites</li><li>Landing pages</li><li>Membership websites</li><li>Enterprise websites</li></ul>
-                    <p class="p-16">The pages and layout are planned around your audience, content, and goals.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">UI/UX Web Design</div>
-                    <p class="p-16">A website can look great and still be difficult to use. That is why we look at both appearance and usability.</p>
-                    <p class="p-16 svc-lead">Our web design agency works on:</p>
-                    <ul class="p-16"><li>User journeys</li><li>Wireframes</li><li>Page structure</li><li>Navigation</li><li>Interface design</li><li>Prototypes</li><li>Mobile UX</li><li>Usability</li></ul>
-                    <p class="p-16">We want visitors to know where they are and what they can do next.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Website Redesign</div>
-                    <p class="p-16">If your current website feels old or no longer matches your business, a redesign can help.</p>
-                    <p class="p-16">We review the existing site before making changes. This lets us keep useful parts while fixing areas that are causing problems.</p>
-                    <p class="p-16 svc-lead">A website redesign can include:</p>
-                    <ul class="p-16"><li>New page layouts</li><li>Updated visual design</li><li>Better navigation</li><li>Mobile improvements</li><li>Clearer calls to action</li><li>Better content structure</li><li>Faster pages</li><li>Improved user experience</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Responsive Website Design</div>
-                    <p class="p-16">People browse from different devices throughout the day. Your website needs to keep up.</p>
-                    <p class="p-16">We create responsive layouts that adjust to smartphones, tablets, laptops, and desktop screens. Images, menus, columns, forms, and other elements are tested at different sizes.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Landing Page Design</div>
-                    <p class="p-16">A landing page should have a clear purpose.</p>
-                    <p class="p-16">If you want more leads, product sales, signups, or bookings, we design the page around that action.</p>
-                    <p class="p-16 svc-lead">Our landing page design services can support:</p>
-                    <ul class="p-16"><li>Lead generation</li><li>Paid advertising</li><li>Product launches</li><li>Service campaigns</li><li>Newsletter signups</li><li>Event registrations</li><li>Special offers</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">eCommerce Website Design</div>
-                    <p class="p-16">Online shoppers want to find products quickly and complete their orders without unnecessary steps.</p>
-                    <p class="p-16 svc-lead">Our eCommerce website design work covers:</p>
-                    <ul class="p-16"><li>Product pages</li><li>Category pages</li><li>Product filters</li><li>Search</li><li>Shopping carts</li><li>Checkout</li><li>Promotions</li><li>Mobile shopping</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Website Development</div>
-                    <p class="p-16">Once the design is approved, it needs to become a working website.</p>
-                    <p class="p-16 svc-lead">Our website development company handles the technical side of the project, including:</p>
-                    <ul class="p-16"><li>Front-end development</li><li>Back-end development</li><li>CMS integration</li><li>Custom functionality</li><li>Forms</li><li>Third-party integrations</li><li>Responsive development</li><li>Testing</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Web Development</div>
-                    <p class="p-16">Our web development company can also help when you already have a design but need a team to build it.</p>
-                    <p class="p-16">We can work with existing designs, improve current websites, or develop custom website features based on your requirements.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Website Optimization</div>
-                    <p class="p-16">A website can look good and still perform poorly.</p>
-                    <p class="p-16 svc-lead">Our team can review areas such as:</p>
-                    <ul class="p-16"><li>Page speed</li><li>Image sizes</li><li>Mobile performance</li><li>Navigation</li><li>Forms</li><li>Core Web Vitals</li><li>Technical issues</li><li>Conversion problems</li></ul>
-                </div></div>
-                <div class="col-12"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Website Maintenance</div>
-                    <p class="p-16">Websites change over time. You may need new pages, content updates, fixes, or new features.</p>
-                    <p class="p-16 svc-lead">We can provide ongoing support for:</p>
-                    <ul class="p-16"><li>Content updates</li><li>New pages</li><li>Bug fixes</li><li>Security updates</li><li>Performance checks</li><li>Feature changes</li><li>Technical support</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Our Web <span class="text-crimson">Design Services</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Custom Website Design</h3><p class="fz-t16 fz-w400 fz-mut">Our web design services start with your business rather than a fixed template.</p><p class="fz-t16 fz-w400 fz-mut">We create custom layouts for:</p><p class="fz-t16 fz-w400 fz-mut">Business websites<br>Corporate websites<br>Service websites<br>Startup websites<br>Portfolio websites<br>Landing pages<br>Membership websites<br>Enterprise websites</p><p class="fz-t16 fz-w400 fz-mut">The pages and layout are planned around your audience, content, and goals.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">UI/UX Web Design</h3><p class="fz-t16 fz-w400 fz-mut">A website can look great and still be difficult to use. That is why we look at both appearance and usability.</p><p class="fz-t16 fz-w400 fz-mut">Our web design agency works on:</p><p class="fz-t16 fz-w400 fz-mut">User journeys<br>Wireframes<br>Page structure<br>Navigation<br>Interface design<br>Prototypes<br>Mobile UX<br>Usability</p><p class="fz-t16 fz-w400 fz-mut">We want visitors to know where they are and what they can do next.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Website Redesign</h3><p class="fz-t16 fz-w400 fz-mut">If your current website feels old or no longer matches your business, a redesign can help.</p><p class="fz-t16 fz-w400 fz-mut">We review the existing site before making changes. This lets us keep useful parts while fixing areas that are causing problems.</p><p class="fz-t16 fz-w400 fz-mut">A website redesign can include:</p><p class="fz-t16 fz-w400 fz-mut">New page layouts<br>Updated visual design<br>Better navigation<br>Mobile improvements<br>Clearer calls to action<br>Better content structure<br>Faster pages<br>Improved user experience</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Responsive Website Design</h3><p class="fz-t16 fz-w400 fz-mut">People browse from different devices throughout the day. Your website needs to keep up.</p><p class="fz-t16 fz-w400 fz-mut">We create responsive layouts that adjust to smartphones, tablets, laptops, and desktop screens. Images, menus, columns, forms, and other elements are tested at different sizes.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Landing Page Design</h3><p class="fz-t16 fz-w400 fz-mut">A landing page should have a clear purpose.</p><p class="fz-t16 fz-w400 fz-mut">If you want more leads, product sales, signups, or bookings, we design the page around that action.</p><p class="fz-t16 fz-w400 fz-mut">Our landing page design services can support:</p><p class="fz-t16 fz-w400 fz-mut">Lead generation<br>Paid advertising<br>Product launches<br>Service campaigns<br>Newsletter signups<br>Event registrations<br>Special offers</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">eCommerce Website Design</h3><p class="fz-t16 fz-w400 fz-mut">Online shoppers want to find products quickly and complete their orders without unnecessary steps.</p><p class="fz-t16 fz-w400 fz-mut">Our eCommerce website design work covers:</p><p class="fz-t16 fz-w400 fz-mut">Product pages<br>Category pages<br>Product filters<br>Search<br>Shopping carts<br>Checkout<br>Promotions<br>Mobile shopping</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Website Development</h3><p class="fz-t16 fz-w400 fz-mut">Once the design is approved, it needs to become a working website.</p><p class="fz-t16 fz-w400 fz-mut">Our website development company handles the technical side of the project, including:</p><p class="fz-t16 fz-w400 fz-mut">Front-end development<br>Back-end development<br>CMS integration<br>Custom functionality<br>Forms<br>Third-party integrations<br>Responsive development<br>Testing</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Web Development</h3><p class="fz-t16 fz-w400 fz-mut">Our web development company can also help when you already have a design but need a team to build it.</p><p class="fz-t16 fz-w400 fz-mut">We can work with existing designs, improve current websites, or develop custom website features based on your requirements.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Website Optimization</h3><p class="fz-t16 fz-w400 fz-mut">A website can look good and still perform poorly.</p><p class="fz-t16 fz-w400 fz-mut">Our team can review areas such as:</p><p class="fz-t16 fz-w400 fz-mut">Page speed<br>Image sizes<br>Mobile performance<br>Navigation<br>Forms<br>Core Web Vitals<br>Technical issues<br>Conversion problems</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800">Website Maintenance</h3><p class="fz-t16 fz-w400 fz-mut">Websites change over time. You may need new pages, content updates, fixes, or new features.</p><p class="fz-t16 fz-w400 fz-mut">We can provide ongoing support for:</p><p class="fz-t16 fz-w400 fz-mut">Content updates<br>New pages<br>Bug fixes<br>Security updates<br>Performance checks<br>Feature changes<br>Technical support</p></div></div></div>
         </div>
     </section>
 
     <!-- Websites We Design -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Websites <span class="text-crimson">We Design</span></h2>
-                <p class="svc-intro p-xsm">Our website design agency works on different types of websites depending on what a business needs.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>Business websites</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>Corporate websites</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>eCommerce stores</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>Service websites</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>Landing pages</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>SaaS websites</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>Portfolio websites</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>Membership websites</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item is-plain p-16"><span>Web applications</span></div></div>
-                <div class="col-md-6"><div class="svc-item is-plain p-16"><span>Customer portals</span></div></div>
-                <div class="col-md-6"><div class="svc-item is-plain p-16"><span>Enterprise websites</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Websites <span class="text-crimson">We Design</span></h2>
+            <p class="fz-t18 fz-w400 fz-mut">Our website design agency works on different types of websites depending on what a business needs.</p>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Business websites</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Corporate websites</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">eCommerce stores</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Service websites</p></div></div><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Landing pages</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">SaaS websites</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Portfolio websites</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Membership websites</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Web applications</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Customer portals</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#f7f7f7;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Enterprise websites</p></div></div></div>
         </div>
     </section>
 
     <!-- Website Design for Different Industries -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Website Design for <span class="text-crimson">Different Industries</span></h2>
-                <p class="svc-intro p-xsm">The right website structure depends on the business and its customers.</p>
-                <p class="svc-intro p-xsm">Our web design company works with businesses in:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Healthcare</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Real Estate</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Education</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Finance</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>E-commerce</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Manufacturing</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Construction</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Hospitality</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Technology</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Professional Services</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Retail</span></div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-item is-plain p-16"><span>Local Services</span></div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Website Design for <span class="text-crimson">Different Industries</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t18 fz-w400 fz-mut">The right website structure depends on the business and its customers.</p><p class="fz-t18 fz-w700 fz-mut">Our web design company works with businesses in:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Healthcare</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Real Estate</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Education</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Finance</p></div></div><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">E-commerce</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Manufacturing</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Construction</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Hospitality</p></div></div><div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Technology</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Professional Services</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Retail</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Local Services</p></div></div></div>
         </div>
     </section>
 
     <!-- What Makes Website Design Good? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">What Makes Website <span class="text-crimson">Design Good?</span></h2>
-                <p class="svc-intro p-xsm">Good web design is not about filling every empty space.</p>
-                <p class="svc-intro p-xsm">It is about helping visitors find what they need without making them think too much.</p>
-                <p class="svc-sub p-text-21">We focus on:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Simple navigation</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Clear page structure</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Readable content</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Consistent branding</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Good spacing</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Useful images</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Mobile usability</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Clear calls to action</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Fast loading</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Accessible layouts</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">Each page should have a purpose.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">What Makes Website <span class="text-crimson">Design Good?</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t18 fz-w400 fz-mut">Good web design is not about filling every empty space.</p><p class="fz-t18 fz-w400 fz-mut">It is about helping visitors find what they need without making them think too much.</p></div>
+            <div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t24 fz-w800">We focus on:</h3><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><ul class="fz-list" style="--g:16px"><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Simple navigation</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Readable content</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Good spacing</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Mobile usability</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Fast loading</span></li></ul></div><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><ul class="fz-list" style="--g:16px"><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Clear page structure</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Consistent branding</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Useful images</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Clear calls to action</span></li><li class="fz-t16 fz-w700"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><span>Accessible layouts</span></li></ul></div></div></div>
+            <p class="fz-t18 fz-w400 fz-mut">Each page should have a purpose.</p>
         </div>
     </section>
 
     <!-- Choosing the Best Website Builders for Your Project -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Choosing the Best Website Builders for <span class="text-crimson">Your Project</span></h2>
-                <p class="svc-intro p-xsm">There are many website builders available, but the best option depends on what you need.</p>
-                <p class="svc-intro p-xsm">For example, WordPress can be a good fit for content-heavy business websites. Shopify is often useful for eCommerce stores. Webflow can work well for businesses that want more control over the visual side of their website.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">WordPress</div>
-                    <p class="p-16">Flexible and easy to update. A strong choice for business websites, blogs, and content-heavy sites.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Shopify</div>
-                    <p class="p-16">Built for selling online, with product management, payments, and checkout included.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Webflow</div>
-                    <p class="p-16">Gives more control over visual design and interactions, with a built-in CMS.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">WooCommerce</div>
-                    <p class="p-16">Adds eCommerce to WordPress for businesses that want content and products on one site.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Custom Builds</div>
-                    <p class="p-16">For websites that need custom features, integrations, or workflows a builder cannot handle.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Headless CMS</div>
-                    <p class="p-16">Separates content from the front end for fast, flexible websites and multi-channel publishing.</p>
-                </div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">The goal is to choose a platform you can actually work with after the website launches.</p></div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Choosing the Best Website Builders for <span class="text-crimson">Your Project</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t18 fz-w400 fz-mut">There are many website builders available, but the best option depends on what you need.</p><p class="fz-t18 fz-w400 fz-mut">For example, WordPress can be a good fit for content-heavy business websites. Shopify is often useful for eCommerce stores. Webflow can work well for businesses that want more control over the visual side of their website.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">WordPress</p><p class="fz-t16 fz-w400 fz-mut">Flexible and easy to update. A strong choice for business websites, blogs, and content-heavy sites.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Shopify</p><p class="fz-t16 fz-w400 fz-mut">Built for selling online, with product management, payments, and checkout included.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Webflow</p><p class="fz-t16 fz-w400 fz-mut">Gives more control over visual design and interactions, with a built-in CMS.</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">WooCommerce</p><p class="fz-t16 fz-w400 fz-mut">Adds eCommerce to WordPress for businesses that want content and products on one site.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Custom Builds</p><p class="fz-t16 fz-w400 fz-mut">For websites that need custom features, integrations, or workflows a builder cannot handle.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:12px;--vg:12px;background:#ffffff;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><p class="fz-t16 fz-w700">Headless CMS</p><p class="fz-t16 fz-w400 fz-mut">Separates content from the front end for fast, flexible websites and multi-channel publishing.</p></div></div></div>
+            <p class="fz-t18 fz-w400 fz-mut">The goal is to choose a platform you can actually work with after the website launches.</p>
         </div>
     </section>
 
     <!-- How We Design and Build Your Website -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">How We Design and Build <span class="text-crimson">Your Website</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 1</div>
-                    <div class="svc-card-title p-xsm">Discovery</div>
-                    <p class="p-16">We learn about your business, customers, goals, and what the website needs to achieve.</p>
-                    <ul class="p-16"><li>Business goals</li><li>Target audience</li><li>Competitor review</li><li>Website requirements</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 2</div>
-                    <div class="svc-card-title p-xsm">Planning and Sitemap</div>
-                    <p class="p-16">We plan the pages, structure, and content so the website has a clear direction.</p>
-                    <ul class="p-16"><li>Sitemap</li><li>Page priorities</li><li>Content plan</li><li>Platform choice</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 3</div>
-                    <div class="svc-card-title p-xsm">Wireframes</div>
-                    <p class="p-16">We lay out key pages so you can review the structure before visual design starts.</p>
-                    <ul class="p-16"><li>Page layouts</li><li>Navigation</li><li>Content placement</li><li>Calls to action</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 4</div>
-                    <div class="svc-card-title p-xsm">Visual Design</div>
-                    <p class="p-16">We create the look of your website based on your brand.</p>
-                    <ul class="p-16"><li>Desktop designs</li><li>Mobile designs</li><li>Brand styling</li><li>Design approval</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 5</div>
-                    <div class="svc-card-title p-xsm">Development</div>
-                    <p class="p-16">Our developers build the approved design as a fast, responsive website.</p>
-                    <ul class="p-16"><li>Responsive build</li><li>CMS setup</li><li>Forms and integrations</li><li>Basic SEO setup</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Step 6</div>
-                    <div class="svc-card-title p-xsm">Testing and Launch</div>
-                    <p class="p-16">We test the website on different devices and browsers, then launch it and support you afterwards.</p>
-                    <ul class="p-16"><li>Device and browser testing</li><li>Speed checks</li><li>Launch</li><li>Post-launch support</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700 text-center">How We Design and Build <span class="text-crimson">Your Website</span></h2>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">01</h2></div><p class="fz-t18 fz-w800">Discovery</p><p class="fz-t16 fz-w400 fz-mut">We learn about your business, customers, goals, and what the website needs to achieve.<br><br>Business goals<br>Target audience<br>Competitor review<br>Website requirements</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">02</h2></div><p class="fz-t18 fz-w800">Planning and Sitemap</p><p class="fz-t16 fz-w400 fz-mut">We plan the pages, structure, and content so the website has a clear direction.<br><br>Sitemap<br>Page priorities<br>Content plan<br>Platform choice</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">03</h2></div><p class="fz-t18 fz-w800">Wireframes</p><p class="fz-t16 fz-w400 fz-mut">We lay out key pages so you can review the structure before visual design starts.<br><br>Page layouts<br>Navigation<br>Content placement<br>Calls to action</p></div></div>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">04</h2></div><p class="fz-t18 fz-w800">Visual Design</p><p class="fz-t16 fz-w400 fz-mut">We create the look of your website based on your brand.<br><br>Desktop designs<br>Mobile designs<br>Brand styling<br>Design approval</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">05</h2></div><p class="fz-t18 fz-w800">Development</p><p class="fz-t16 fz-w400 fz-mut">Our developers build the approved design as a fast, responsive website.<br><br>Responsive build<br>CMS setup<br>Forms and integrations<br>Basic SEO setup</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step</span></p><h2 class="fz-t32 fz-w800">06</h2></div><p class="fz-t18 fz-w800">Testing and Launch</p><p class="fz-t16 fz-w400 fz-mut">We test the website on different devices and browsers, then launch it and support you afterwards.<br><br>Device and browser testing<br>Speed checks<br>Launch<br>Post-launch support</p></div></div>
         </div>
     </section>
 

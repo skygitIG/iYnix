@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="assets/css/custom.css">
     <link rel="stylesheet" href="assets/css/services.css">
     <link rel="stylesheet" href="assets/css/svc.css">
+    <link rel="stylesheet" href="assets/css/fz.css">
 </head>
 
 <body class="service-page">
@@ -42,206 +43,81 @@
     <?php include 'assets/include/brands-loop.php'; ?>
 
     <!-- Is Your Business Struggling to Generate Consistent Leads Online? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2">Is Your Business Struggling to Generate <span class="text-crimson">Consistent Leads Online?</span></h2>
-                <p class="svc-intro p-xsm">If this is the case, you might be facing these challenges.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Website traffic is too low</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Ads are expensive but not converting</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Competitors are outranking you on Google</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Your website gets visitors, but no leads</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/alert1.svg" alt=""><span>Marketing efforts feel random and unstructured</span></div></div>
-            </div>
-            <div class="svc-callout"><p class="p-16">Do we sound right? If yes, then do not worry, we are here to help you!</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700 text-center">Is Your Business Struggling to Generate <span class="text-crimson">Consistent Leads Online?</span></h2>
+            <p class="fz-t16 fz-w400 fz-mut text-center">If this is the case, you might be facing these challenges.</p>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Website traffic is too low</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Ads are expensive but not converting</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Competitors are outranking you on Google</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Your website gets visitors, but no leads</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Marketing efforts feel random and unstructured</p></div></div></div>
+            <div class="fz-f fz-h fz-pad fz-jc fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-center">Do we sound right? If yes, then do not worry, we are here to help you!</p></div>
         </div>
     </section>
 
     <!-- A Strategic Digital Marketing Agency for Businesses That Want Real Growth -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">A Strategic <span class="text-crimson">Digital Marketing Agency</span> for Businesses That Want Real Growth</h2>
-                <p class="svc-intro p-xsm">Growing online is not only about running advertisements or posting on social media. It needs a smart digital marketing strategy that draws the right audience, turns visitors into customers, and generates regular revenue.</p>
-                <p class="svc-intro p-xsm">Iynix Digital provides strategic digital marketing services designed to raise your online presence, create qualified leads, and grow your business faster. We combine data-driven analysis, AI solutions, and proven digital marketing services to create campaigns that deliver real results.</p>
-            </div>
-            <img src="assets/images/services/digital-marketing/wide.webp" class="svc-wide-img" alt="Digital marketing analytics">
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">A Strategic <span class="text-crimson">Digital Marketing Agency</span> for Businesses That Want Real Growth</h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Expanding online does not only involve running advertisements or posting on social media. It needs an intelligent digital marketing strategy that will draw the appropriate audience, transform visitors into customers, and generate regular revenue.</p><p class="fz-t16 fz-w400 fz-mut">Iynix Digital provides strategic digital marketing services meant to raise your online presence, create qualified leads, and expand your business in a shorter time. We make use of a combination of data-driven analysis, AI solutions, and proven online digital marketing services to come up with campaigns that provide real results.</p></div>
+            <div class="fz-img" style="--w:1280px;aspect-ratio:1280/320;border-radius:12px"><img src="assets/images/services/digital-marketing/wide.webp" alt="" loading="lazy"></div>
         </div>
     </section>
 
-    <!-- Stats -->
-    <section class="section-gap svc-dark">
-        <div class="new-container">
-            <div class="svc-head text-center">
-                <h2 class="svc-h2">Our <span class="text-crimson">Performance Metrics</span></h2>
-            </div>
-            <div class="row g-4 justify-content-center">
-                <div class="col-lg-4 col-md-6"><div class="svc-stat-box"><div class="svc-stat-num">95,000,000+</div><p class="svc-stat-label p-16">Organic Website Visitors Driven</p></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-stat-box"><div class="svc-stat-num">1,200,000+</div><p class="svc-stat-label p-16">Paid Ad Conversions</p></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-stat-box"><div class="svc-stat-num">500+</div><p class="svc-stat-label p-16">Successful Campaigns Managed</p></div></div>
-            </div>
+    <!-- Our Performance Metrics -->
+    <section class="section-gap fz-sec svc-dark fz-dark">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700 text-center">Our <span class="text-crimson">Performance Metrics</span></h2>
+            <p class="fz-t16 fz-w400 fz-soft text-center">We, as a digital marketing agency, work on two principles: results and relations. That is why, along with building good relationships, we work on providing proven results you can see.</p>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t32 fz-w800 text-crimson text-center"><span class="text-crimson">95,000,000+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Organic Website Visitors Driven</p></div><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t32 fz-w800 text-crimson text-center"><span class="text-crimson">1,200,000+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Paid Ad Conversions</p></div><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t32 fz-w800 text-crimson text-center"><span class="text-crimson">500+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Successful Campaigns Managed</p></div></div>
         </div>
     </section>
 
     <!-- Our Digital Marketing Services -->
-    <section class="section-gap svc-grey">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our <span class="text-crimson">Digital Marketing Services</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Search Engine Optimization (SEO)</div>
-                    <p class="p-16">We optimize your website’s technical performance, content, keywords, and authority to increase organic traffic, generate qualified leads, and deliver sustainable rankings.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Product Marketing Services</div>
-                    <p class="p-16">We develop launch strategies, customer messaging, content campaigns, and promotional plans that increase product awareness, engagement, and sales.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">B2B Digital Marketing Services</div>
-                    <p class="p-16">We create targeted B2B campaigns across search, social, email, and content to connect with decision-makers, shorten sales cycles, and improve lead quality.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">B2C Digital Marketing Services</div>
-                    <p class="p-16">We combine SEO, paid advertising, social media, and content marketing to increase visibility, attract customers, and drive sales for consumer brands.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">CRO Services</div>
-                    <p class="p-16">We analyze user behavior, identify conversion barriers, and optimize landing pages, forms, and journeys to turn more traffic into leads and sales.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Pay Per Click (PPC) Marketing</div>
-                    <p class="p-16">We create, manage, and optimize campaigns across Google Ads, Bing Ads, and social platforms to drive leads while reducing wasted ad spend.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Social Media Marketing</div>
-                    <p class="p-16">We create strategic content, manage social profiles, and run ad campaigns on Facebook, Instagram, LinkedIn, TikTok, and YouTube.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Link Building</div>
-                    <p class="p-16">Through ethical outreach and relationship-building, we earn authoritative, relevant backlinks that strengthen credibility and rankings.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Website Design and Development</div>
-                    <p class="p-16">We build visually appealing, user-friendly, conversion-focused websites, from corporate sites to lead generation platforms and eCommerce stores.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Content Marketing</div>
-                    <p class="p-16">We create blogs, website content, landing pages, case studies, and thought leadership content that improves search visibility and builds trust.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Ecommerce Marketing</div>
-                    <p class="p-16">We combine SEO, paid ads, email, CRO, and retention strategies to help online stores attract customers and grow revenue.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">App Design and Development</div>
-                    <p class="p-16">We create intuitive, scalable, high-performing mobile apps that connect with customers and support your business goals.</p>
-                </div></div>
-                <div class="col-12"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Email Marketing &amp; Automation</div>
-                    <p class="p-16">We build campaigns, automation workflows, and audience segments that nurture leads, retain customers, and generate strong returns.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Our <span class="text-crimson">Digital Marketing Services</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Search Engine Optimization (SEO)</h3><p class="fz-t16 fz-w400 fz-mut">Our SEO services help businesses improve their visibility on search engines and attract customers who are actively searching for their products or services. As a results-driven digital marketing agency, we optimize your website's technical performance, content, keywords, and authority to increase organic traffic, generate qualified leads, and support long-term business growth. Our search engine optimization service focuses on delivering sustainable rankings and measurable results.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Product Marketing Services</h3><p class="fz-t16 fz-w400 fz-mut">A great product needs the right marketing strategy to succeed. Our product marketing services help businesses position their products effectively, communicate value clearly, and reach the right audience. As a results-driven digital marketing agency, we develop launch strategies, customer messaging, content campaigns, and promotional plans that increase product awareness, engagement, and sales. Whether you're introducing a new product or scaling an existing one, our digital marketing services help maximize market impact.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">B2B Digital Marketing Services</h3><p class="fz-t16 fz-w400 fz-mut">Our specialized B2B marketing solutions help businesses connect with decision-makers, generate qualified leads, and build long-term customer relationships. As an experienced digital marketing company, we create targeted campaigns across search engines, social media, email, and content marketing channels. Our B2B-focused online marketing service strategies are designed to shorten sales cycles, improve lead quality, and drive measurable business growth.</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">B2C Digital Marketing Services</h3><p class="fz-t16 fz-w400 fz-mut">Consumer-focused marketing requires a deep understanding of customer behavior and buying decisions. Our B2C digital marketing services help brands increase visibility, attract customers, and drive sales through personalized campaigns. We combine SEO, paid advertising, social media, content marketing, and online digital marketing strategies to create engaging customer experiences that increase conversions and brand loyalty.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">CRO Services (Conversion Rate Optimization)</h3><p class="fz-t16 fz-w400 fz-mut">Getting website traffic is only valuable if visitors take action. Our CRO services analyze user behavior, identify conversion barriers, and optimize landing pages, forms, calls-to-action, and customer journeys. Through data-driven testing and improvements, we help businesses increase leads, sales, and revenue while maximizing the effectiveness of their digital marketing services.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Pay Per Click (PPC) Marketing</h3><p class="fz-t16 fz-w400 fz-mut">Our PPC marketing services help businesses generate immediate visibility and qualified traffic through targeted advertising campaigns. We create, manage, and optimize paid campaigns across Google Ads, Bing Ads, and social media platforms to drive leads and conversions. As an experienced digital marketing company, we focus on maximizing return on ad spend while reducing wasted advertising costs.</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Social Media Marketing</h3><p class="fz-t16 fz-w400 fz-mut">Our social media marketing services help businesses build brand awareness, engage audiences, and generate leads across platforms such as Facebook, Instagram, LinkedIn, TikTok, and YouTube. We create strategic content, manage social profiles, run advertising campaigns, and implement a customized digital marketing strategy that helps your brand stand out in competitive markets.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Link Building</h3><p class="fz-t16 fz-w400 fz-mut">High-quality backlinks remain one of the most important ranking factors for search engines. Our link-building services focus on acquiring authoritative and relevant backlinks that strengthen your website's credibility and improve search rankings. Through ethical outreach and relationship-building strategies, we help increase your online authority and support your overall online digital marketing success.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Website Design and Development</h3><p class="fz-t16 fz-w400 fz-mut">Your website is the foundation of your online presence. Our website design and development services create visually appealing, user-friendly, and conversion-focused websites that support your business goals. Whether you need a corporate website, lead generation platform, or eCommerce store, our team develops websites that enhance user experience and support your broader internet marketing service efforts.</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Content Marketing</h3><p class="fz-t16 fz-w400 fz-mut">Effective content helps attract, educate, and convert potential customers. Our content marketing services include blog writing, website content, landing pages, case studies, and thought leadership content designed to improve search visibility and build trust with your audience. As part of our comprehensive digital marketing services, we create content that drives traffic, engagement, and business growth.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Ecommerce Marketing</h3><p class="fz-t16 fz-w400 fz-mut">Our eCommerce marketing services help online stores attract more customers and increase sales through strategic digital campaigns. We combine SEO, paid advertising, email marketing, conversion optimization, and customer retention strategies to help eCommerce brands grow revenue and improve profitability. Our tailored solutions support businesses at every stage of the customer journey.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">App Design and Development</h3><p class="fz-t16 fz-w400 fz-mut">Mobile applications provide businesses with powerful opportunities to connect with customers and improve user engagement. Our app design and development services focus on creating intuitive, scalable, and high-performing mobile applications that deliver exceptional user experiences. We help businesses transform ideas into functional apps that support their overall online marketing business goals.</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Email Marketing &amp; Automation</h3><p class="fz-t16 fz-w400 fz-mut">Email remains one of the most effective digital marketing channels for nurturing leads and retaining customers. Our email marketing services include campaign creation, automation workflows, audience segmentation, and performance optimization. Through personalized messaging and strategic automation, we help businesses strengthen customer relationships and generate higher returns from their online marketing service investments.</p></div></div></div>
         </div>
     </section>
 
     <!-- Why Does Your Business Need Digital Marketing Services to Grow? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Does Your Business Need <span class="text-crimson">Digital Marketing Services</span> to Grow?</h2>
-                <p class="svc-intro p-xsm">Consumers rely on the internet to discover, research, and purchase products and services. Businesses that invest in digital marketing gain an advantage by reaching customers exactly when they are searching for solutions.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Increase targeted website traffic</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Generate more qualified leads</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Improve conversion rates</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Boost brand visibility online</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Reach the right audience faster</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Drive consistent sales growth</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Achieve higher marketing ROI</span></div></div>
-                <div class="col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Scale your business online</span></div></div>
-            </div>
-            <div class="svc-callout is-bar"><p class="p-16">Working with a professional digital marketing company ensures your marketing efforts are strategic, efficient, and designed to deliver measurable results.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Why Does Your Business Need <span class="text-crimson">Digital Marketing Services</span> to Grow?</h2>
+            <p class="fz-t16 fz-w400 fz-mut">Consumers rely on the internet to discover, research, and purchase products and services. Businesses that invest in digital marketing services gain a competitive advantage by reaching customers exactly when they are searching for solutions.</p>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Increase targeted website traffic</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Generate more qualified leads</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Improve conversion rates</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Boost brand visibility online</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Reach the right audience faster</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Drive consistent sales growth</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Achieve higher marketing ROI</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><p class="fz-t16 fz-w600">Scale your business online</p></div></div></div>
+            <div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-bar" style="background:#d81f28"></span><p class="fz-t16 fz-w700">Working with a professional digital marketing company ensures your marketing efforts are strategic, efficient, and designed to deliver measurable results.</p></div>
         </div>
     </section>
 
     <!-- Next-Generation Digital Marketing Agency Powered by AI -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Next-Generation <span class="text-crimson">Digital Marketing Agency</span> Powered by AI</h2>
-                <p class="svc-intro p-xsm">Modern marketing requires smarter strategies and faster decision-making. We combine sophisticated technology with professional marketing knowledge to create highly targeted, outcome-oriented campaigns.</p>
-                <p class="svc-sub p-text-21">We use AI to:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Predict high-converting keywords</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Optimize ad bidding automatically</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Identify high-intent audiences</span></div></div>
-                <div class="col-12"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Personalize marketing campaigns</span></div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Next-Generation <span class="text-crimson">Digital Marketing Agency</span> Powered by AI</h2>
+            <p class="fz-t16 fz-w400 fz-mut">Modern marketing requires smarter strategies and faster decision-making. We are an AI-powered digital marketing agency of the next generation, where sophisticated technology and professional knowledge of marketing are combined to create a highly-targeted and outcome-oriented campaign.</p>
+            <div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w800 text-crimson"><span class="text-crimson">We use AI to:</span></h3><div class="fz-f fz-h fz-fill fz-n2" style="--g:48px"><div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><ul class="fz-list" style="--g:20px"><li class="fz-t16 fz-w400"><span class="fz-dot" style="background:#101010"></span><span>Predict high-converting keywords</span></li><li class="fz-t16 fz-w400"><span class="fz-dot" style="background:#101010"></span><span>Optimize ad bidding automatically</span></li></ul></div><div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><ul class="fz-list" style="--g:20px"><li class="fz-t16 fz-w400"><span class="fz-dot" style="background:#101010"></span><span>Identify high-intent audiences</span></li><li class="fz-t16 fz-w400"><span class="fz-dot" style="background:#101010"></span><span>Personalize marketing campaigns</span></li></ul></div></div></div>
+        </div>
+    </section>
+    <!-- A 360° Approach to Digital Marketing Services -->
+    <section class="section-gap fz-sec svc-grey">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">A <span class="text-crimson">360° Approach</span> to Digital Marketing Services</h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-search" style="font-size:24px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w700">Search Engine Optimization (SEO)</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-box-seam" style="font-size:24px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w700">Product Marketing Services</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-building" style="font-size:24px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w700">B2B Digital Marketing Services</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-people" style="font-size:24px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w700">B2C Digital Marketing Services</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-cursor" style="font-size:24px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w700">CRO Services (Conversion Rate Optimization)</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-bullseye" style="font-size:24px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w700">Pay Per Click (PPC) Marketing</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-chat-square-text" style="font-size:24px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w700">Social Media Marketing</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-link-45deg" style="font-size:24px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w700">Link Building</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-display" style="font-size:24px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w700">Website Design and Development</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-file-earmark-text" style="font-size:24px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w700">Content Marketing</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-cart" style="font-size:24px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w700">Ecommerce Marketing</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-phone" style="font-size:24px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w700">App Design and Development</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-envelope" style="font-size:24px;color:#d81f28;line-height:1"></i></span><p class="fz-t18 fz-w700">Email Marketing &amp; Automation</p></div></div></div>
         </div>
     </section>
 
-    <!-- How Does Iynix Digital Grow Your Revenue? -->
-    <section class="section-gap svc-dark">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">How Does Iynix Digital Grow <span class="text-crimson">Your Revenue?</span></h2>
-                <p class="svc-intro p-xsm">Our focus is simple: helping your business generate more revenue through smart, data-driven digital marketing. Our strategy focuses on three key stages of growth.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">1. Attract the Right Audience</div>
-                    <ul class="p-16"><li>SEO and Search Marketing</li><li>Targeted Advertising Campaigns</li><li>Content Marketing Strategies</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">2. Convert Visitors Into Leads</div>
-                    <ul class="p-16"><li>Optimized landing pages</li><li>Compelling calls-to-action</li><li>Conversion rate optimization</li></ul>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">3. Turn Leads Into Customers</div>
-                    <ul class="p-16"><li>Email marketing automation</li><li>Remarketing campaigns</li><li>Customer engagement strategies</li></ul>
-                </div></div>
-            </div>
+    <!-- How Does Iynix Digital Grow Your Revenues 2x-3x Times? -->
+    <section class="section-gap fz-sec svc-dark fz-dark">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">How Does Iynix Digital Grow Your Revenues <span class="text-crimson">2x-3x Times?</span></h2>
+            <p class="fz-t16 fz-w400 fz-soft">At Iynix Digital, our focus is simple: helping your business generate more revenue through smart, data-driven digital marketing services. Our digital marketing strategy focuses on three key stages of business growth.</p>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:32px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:40px;--pr:40px;--pb:40px;--pl:40px"><h3 class="fz-t24 fz-w700 text-white">1. Attract the Right Audience</h3><div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><ul class="fz-list" style="--g:24px"><li class="fz-t16 fz-w600 text-white"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>SEO and Search Marketing</span></li><li class="fz-t16 fz-w600 text-white"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Targeted Advertising Campaigns</span></li><li class="fz-t16 fz-w600 text-white"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Content Marketing Strategies</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:40px;--pr:40px;--pb:40px;--pl:40px"><h3 class="fz-t24 fz-w700 text-white">2. Convert Visitors Into Leads</h3><div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><ul class="fz-list" style="--g:24px"><li class="fz-t16 fz-w600 text-white"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Optimized landing pages</span></li><li class="fz-t16 fz-w600 text-white"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Compelling calls-to-action</span></li><li class="fz-t16 fz-w600 text-white"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Conversion rate optimization</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:40px;--pr:40px;--pb:40px;--pl:40px"><h3 class="fz-t24 fz-w700 text-white">3. Turn Leads Into Customers</h3><div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><ul class="fz-list" style="--g:24px"><li class="fz-t16 fz-w600 text-white"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Email marketing automation</span></li><li class="fz-t16 fz-w600 text-white"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Remarketing campaigns</span></li><li class="fz-t16 fz-w600 text-white"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Customer engagement strategies</span></li></ul></div></div></div>
         </div>
     </section>
 
     <!-- Our Step-by-Step Digital Marketing Framework -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Our Step-by-Step <span class="text-crimson">Digital Marketing Framework</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 1–2</div>
-                    <div class="svc-card-title p-xsm">Audit and Research</div>
-                    <p class="p-16">We run a full online marketing audit of your website, keywords, competitors, and target market to build a strong starting point.</p>
-                    <ul class="p-16"><li>Technical website audit</li><li>Keyword research</li><li>Competitor analysis</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 3–4</div>
-                    <div class="svc-card-title p-xsm">Strategy and Planning</div>
-                    <p class="p-16">We create a personalized digital marketing strategy, choosing the best channels, campaign goals, and messaging for your audience.</p>
-                    <ul class="p-16"><li>Digital marketing strategy</li><li>Target audience segments</li><li>Content and campaign roadmap</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 5–6</div>
-                    <div class="svc-card-title p-xsm">Campaign Implementation</div>
-                    <p class="p-16">We launch the strategy across channels with SEO, advertising, and content that attracts and engages potential customers.</p>
-                    <ul class="p-16"><li>SEO optimizations</li><li>Paid advertising campaigns</li><li>Optimized content publishing</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card is-step">
-                    <div class="svc-step-label">Week 7–8</div>
-                    <div class="svc-card-title p-xsm">Optimization and Growth</div>
-                    <p class="p-16">We track performance closely and keep testing and optimizing so your marketing investment delivers the best possible return.</p>
-                    <ul class="p-16"><li>Performance monitoring</li><li>Strategy optimization</li><li>Better conversions and ROI</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Our Step-by-Step <span class="text-crimson">Digital Marketing Framework</span></h2>
+            <div class="fz-f fz-h fz-fill fz-n4" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t18 fz-w700 text-crimson"><span class="text-crimson">Week 1–2</span></p><p class="fz-t18 fz-w700">AUDIT AND RESEARCH</p><p class="fz-t16 fz-w400 fz-mut">The first two weeks are spent on a full online marketing audit undertaken by our team to know what you do online and how to grow. Our visits to your site, use of keywords, competition and target market in detail are to ensure that we come up with a strong strategic starting point for your campaigns.</p><div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><ul class="fz-list" style="--g:20px"><li class="fz-t16 fz-w600"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Conduct a technical website audit</span></li><li class="fz-t16 fz-w600"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Perform keyword research</span></li><li class="fz-t16 fz-w600"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Analyze competitors</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t18 fz-w700 text-crimson"><span class="text-crimson">Week 3–4</span></p><p class="fz-t18 fz-w700">STRATEGY AND PLANNING</p><p class="fz-t16 fz-w400 fz-mut">After doing the research, we then come up with our own digital marketing strategy, which is personalized to meet your business objectives. This involves determining the best marketing medium, setting your campaign goals and how you would like to market and what you would like to say or how you would like to advertise to your target market.</p><div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><ul class="fz-list" style="--g:20px"><li class="fz-t16 fz-w600"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Develop a digital marketing strategy</span></li><li class="fz-t16 fz-w600"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Define target audience segments</span></li><li class="fz-t16 fz-w600"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Plan content and campaign roadmap</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t18 fz-w700 text-crimson"><span class="text-crimson">Week 5–6</span></p><p class="fz-t18 fz-w700">CAMPAIGN IMPLEMENTATION</p><p class="fz-t16 fz-w400 fz-mut">This phase involves the start of the implementation of the marketing strategy in the various channels. Our team deploys SEO optimization, advertising campaigns, and releases interesting content that would attract potential customers and engage them.</p><div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><ul class="fz-list" style="--g:20px"><li class="fz-t16 fz-w600"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Launch SEO optimizations</span></li><li class="fz-t16 fz-w600"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Run paid advertising campaigns</span></li><li class="fz-t16 fz-w600"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Publish optimized content</span></li></ul></div></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><p class="fz-t18 fz-w700 text-crimson"><span class="text-crimson">Week 7–8</span></p><p class="fz-t18 fz-w700">OPTIMIZATION AND GROWTH</p><p class="fz-t16 fz-w400 fz-mut">Once campaigns have been initiated, we closely track the performance of the campaigns and optimize them to give maximum results. Through data analysis and experimenting on various strategies, we keep enhancing campaign performance and making sure that your investment in marketing pays off.</p><div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><ul class="fz-list" style="--g:20px"><li class="fz-t16 fz-w600"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Monitor campaign performance</span></li><li class="fz-t16 fz-w600"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Optimize marketing strategies</span></li><li class="fz-t16 fz-w600"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><span>Improve conversions and ROI</span></li></ul></div></div></div>
         </div>
     </section>
 
@@ -259,30 +135,11 @@
     </section>
 
     <!-- Advanced Tools Powering Our Digital Marketing Services -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2"><span class="text-crimson">Advanced Tools</span> Powering Our Digital Marketing Services</h2>
-                <p class="svc-intro p-xsm">We use industry-leading tools to analyze performance, improve campaigns, and deliver better marketing results.</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Social Media Management Tools</div>
-                    <ul class="p-16"><li>Meta Business Suite</li><li>Hootsuite</li><li>Buffer</li><li>Sprout Social</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Analytics &amp; Reporting Tools</div>
-                    <ul class="p-16"><li>Google Analytics</li><li>Looker Studio</li><li>Meta Insights</li><li>LinkedIn Analytics</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Creative Tools</div>
-                    <ul class="p-16"><li>Canva</li><li>Adobe Creative Suite</li><li>CapCut</li><li>Figma</li></ul>
-                </div></div>
-                <div class="col-lg-3 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">AI-Powered Marketing Tools</div>
-                    <ul class="p-16"><li>ChatGPT</li><li>Jasper</li><li>SEMrush</li><li>Brandwatch</li></ul>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700"><span class="text-crimson">Advanced Tools</span> Powering Our Digital Marketing Services</h2>
+            <p class="fz-t16 fz-w400 fz-mut">To deliver effective internet marketing services, we use industry-leading marketing tools. These tools help us analyze performance, improve campaigns, and deliver better marketing results.</p>
+            <div class="fz-f fz-v fz-fill" style="--g:40px;--vg:40px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:8px;--vg:8px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Social Media Management Tools</p><p class="fz-t16 fz-w400">Meta Business Suite<br>Hootsuite<br>Buffer<br>Sprout Social</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:8px;--vg:8px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Analytics &amp; Reporting Tools</p><p class="fz-t16 fz-w400">Google Analytics<br>Looker Studio<br>Meta Insights<br>LinkedIn Analytics</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:8px;--vg:8px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Creative Tools</p><p class="fz-t16 fz-w400">Canva<br>Adobe Creative Suite<br>CapCut<br>Figma</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:8px;--vg:8px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">AI-Powered Marketing Tools</p><p class="fz-t16 fz-w400">ChatGPT<br>Jasper<br>SEMrush<br>Brandwatch</p></div></div></div>
         </div>
     </section>
 
