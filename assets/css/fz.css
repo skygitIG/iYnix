@@ -417,3 +417,8 @@ body .ss-brands-section.section-gap-top { padding-top: 112px !important; padding
     .fz-brands-b2c .ss-brands-sub { max-width: 869px; margin-bottom: 16px !important; }
     body .ss-brands-section.section-gap-top.fz-brands-b2c { padding-bottom: 112px !important; }
 }
+
+/* Lucide icons (inline SVG, same icons as Figma) */
+.fz-lu { display: block; flex: none; }
+.fz-ico .fz-lu, .fz-ibox .fz-lu { display: block; }
+.btn .fz-arrow, .fz-btn .fz-arrow { display: inline-block; vertical-align: middle; margin-left: 8px; }
