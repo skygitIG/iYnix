@@ -27,12 +27,11 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/on-page-seo/hero.webp');">
+    <section class="main-banner svc-hero fz-hero" style="--hero-h:894px;--h1:52px;--hero-pt:216px;--hero-w:796px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/on-page-seo/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">On-Page SEO Services</span> That Help Your Website Rank Higher and Get More Customers</h1>
-                <p class="fw-medium text-light">A well-optimized website helps search engines understand your pages and helps visitors find the information they need.</p>
-                <p class="fw-medium text-light">Our on-page SEO services improve your website’s content, structure, keywords, speed, and user experience so you can rank higher, attract the right audience, and generate more leads.</p>
+                <p class="fw-medium text-light">A well-optimized website helps search engines understand your pages and helps visitors find the information they need. Our on page SEO services improve your website's content, structure, keywords, speed, and user experience so you can rank higher, attract the right audience, and generate more leads.</p>
                 <div class="d-flex gap-3 flex-wrap mt-5">
                     <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free On-Page SEO Audit</button>
                     <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an SEO Expert</button>
@@ -41,7 +40,9 @@
         </div>
     </section>
 
-    <?php include 'assets/include/brands-loop.php'; ?>
+    <?php include 'assets/include/stats-strip.php'; ?>
+
+    <?php $brands_variant = 'op'; include 'assets/include/brands-loop.php'; unset($brands_variant, $brands_heading_pre, $brands_heading_hi, $brands_subheading); ?>
 
     <!-- Is Your Website Not Ranking Even After Publishing Great Content? -->
     <section class="section-gap fz-sec">
@@ -112,17 +113,9 @@
     </section>
 
     <!-- Why Choose Iynix Digital as Your On-Page SEO Agency? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/services/on-page-seo/why.webp" alt="SEO specialists reviewing a website"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2">Why Choose Iynix Digital as Your <span class="text-crimson">On-Page SEO Agency?</span></h2>
-                    <p class="p-16">Choosing the right SEO partner can make a big difference in your online growth.</p>
-                    <p class="p-16">Businesses choose us because we focus on long-term results instead of quick fixes.</p>
-                    <ul class="p-16 svc-checks"><li>Experienced SEO specialists</li><li>Customized SEO strategy</li><li>Complete website optimization</li><li>Transparent reporting</li><li>White-hat SEO practices</li><li>Focus on business growth</li></ul>
-                </div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:0px;background:#f7f7f7;border:1px solid #d3d3d3;border-radius:20px"><div class="fz-img" style="--w:747px;aspect-ratio:747/548"><img src="assets/images/services/on-page-seo/why.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;--pt:48px;--pr:48px;--pb:48px;--pl:48px"><h2 class="fz-t40 fz-w700">Why Choose Iynix Digital as Your <span class="text-crimson">On-Page SEO Agency?</span></h2><p class="fz-t16 fz-w400 fz-mut">Choosing the right SEO partner can make a big difference in your online growth.</p><p class="fz-t16 fz-w400 fz-mut">Businesses choose us because we focus on long-term results instead of quick fixes.</p><div class="fz-f fz-h fz-fill fz-n1" style="--g:32px"><div class="fz-f fz-v fz-fill" style="--g:10px;--vg:10px"><ul class="fz-list" style="--g:10px"><li class="fz-t16 fz-w400 fz-mut"><span class="fz-dot" style="background:#d81f28"></span><span>Experienced SEO Specialists</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-dot" style="background:#d81f28"></span><span>Customized SEO Strategy</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-dot" style="background:#d81f28"></span><span>Complete Website Optimization</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-dot" style="background:#d81f28"></span><span>Transparent Reporting</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-dot" style="background:#d81f28"></span><span>White Hat SEO Practices</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-dot" style="background:#d81f28"></span><span>Focus on Business Growth</span></li></ul></div></div></div></div>
         </div>
     </section>
 
@@ -140,23 +133,16 @@
     $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our On-Page SEO Services?';
     $testimonials_subheading = 'Businesses trust us to optimize their pages for better rankings and more customers. See what they said!';
     $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
     include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
     unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Ready to Improve Your <span class="text-crimson">Website Rankings?</span></h2>
-                <p class="ss-cta-text mx-auto mb-2">Your customers are already searching for your products and services.</p>
-                <p class="ss-cta-text mx-auto">Let our on-page SEO experts optimize your website so it ranks higher, attracts more visitors, and generates more business.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free On-Page SEO Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an SEO Expert</button></a>
-                </div>
-            </div>
+    <!-- Ready to Improve Your Website Rankings? -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-mh fz-ac fz-jc fz-fill" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #e8e8e8;border-radius:12px;--pt:112px;--pr:200px;--pb:112px;--pl:200px;--mh:812px"><div class="fz-img" style="--w:90px;aspect-ratio:90/65"><img src="assets/images/shared/cta/laptop-growth.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Ready to Improve Your <span class="text-crimson">Website Rankings?</span></h2><h3 class="fz-t24 fz-w600 text-center fz-fs" style="--fs:30px">Your customers are already searching for your products and services.</h3><h3 class="fz-t20 fz-w500 text-center fz-fs" style="--fs:22px">Let our on-page SEO experts optimize your website so it ranks higher, attracts more visitors, and generates more business.</h3><div class="fz-f fz-h fz-n2" style="--g:16px;max-width:512px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free On-Page SEO Audit</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an SEO Expert</button></div></div>
         </div>
     </section>
 

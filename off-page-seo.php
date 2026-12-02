@@ -27,12 +27,11 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/off-page-seo/hero.webp');">
+    <section class="main-banner svc-hero fz-hero" style="--hero-h:898px;--h1:52px;--hero-pt:164px;--hero-w:796px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/off-page-seo/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Off-Page SEO Services</span> That Build Authority, Improve Rankings, and Grow Organic Traffic</h1>
-                <p class="fw-medium text-light">A strong website needs more than great content. Search engines also look at your website’s authority and trust before deciding where it should rank.</p>
-                <p class="fw-medium text-light">Our off-page SEO services help you earn high-quality backlinks, increase your online reputation, and improve search rankings through safe and proven SEO strategies.</p>
+                <p class="fw-medium text-light">A strong website needs more than great content. Search engines also look at your website's authority and trust before deciding where it should rank. Our off-page SEO services help you earn high-quality backlinks, increase your online reputation, and improve search rankings through safe and proven SEO strategies.</p>
                 <div class="d-flex gap-3 flex-wrap mt-5">
                     <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Off-Page SEO Audit</button>
                     <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an SEO Expert</button>
@@ -41,7 +40,9 @@
         </div>
     </section>
 
-    <?php include 'assets/include/brands-loop.php'; ?>
+    <?php include 'assets/include/stats-strip.php'; ?>
+
+    <?php $brands_variant = 'seo'; include 'assets/include/brands-loop.php'; unset($brands_variant, $brands_heading_pre, $brands_heading_hi, $brands_subheading); ?>
 
     <!-- Is Your Website Not Ranking Even After Optimizing Every Page? -->
     <section class="section-gap fz-sec">
@@ -57,7 +58,7 @@
         <div class="new-container fz-v" style="--g:48px;--vg:48px">
             <h2 class="fz-t40 fz-w700">Build Website Authority with <span class="text-crimson">Professional Off-Page SEO Services</span></h2>
             <div class="fz-f fz-h fz-fill fz-n2" style="--g:32px"><div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut">Search engines trust websites that are recommended by other trusted websites.</p><p class="fz-t16 fz-w400 fz-mut">That is exactly what off-site SEO helps you achieve.</p></div><p class="fz-t16 fz-w400 fz-mut">Our off-page SEO company focuses on building your website's authority through high-quality backlinks, digital PR, brand mentions, local citations, and strategic outreach. These signals help search engines understand that your website is trustworthy and valuable.</p></div>
-            <h3 class="fz-t20 fz-w700 text-crimson text-center"><span class="text-crimson">Instead of using risky shortcuts, we follow ethical SEO practices that support long-term growth.</span></h3>
+            <h3 class="fz-t20 fz-w700 text-crimson text-center fz-fs" style="--fs:21px"><span class="text-crimson">Instead of using risky shortcuts, we follow ethical SEO practices that support long-term growth.</span></h3>
         </div>
     </section>
 
@@ -112,23 +113,16 @@
     </section>
 
     <!-- Why Choose Iynix Digital as Your Off-Page SEO Agency? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/services/off-page-seo/why.webp" alt="SEO team planning outreach"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2">Why Choose Iynix Digital as Your <span class="text-crimson">Off-Page SEO Agency?</span></h2>
-                    <p class="p-16">Choosing the right SEO partner helps you build long-term authority and sustainable rankings.</p>
-                    <ul class="p-16 svc-checks"><li>Experienced SEO specialists</li><li>Ethical link building</li><li>High-quality backlinks</li><li>Customized strategies</li><li>Transparent reporting</li><li>Long-term results</li></ul>
-                </div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:0px;background:#f7f7f7;border:1px solid #d3d3d3;border-radius:20px"><div class="fz-img" style="--w:747px;aspect-ratio:747/520"><img src="assets/images/services/off-page-seo/why.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;--pt:56px;--pr:56px;--pb:56px;--pl:56px"><h2 class="fz-t40 fz-w700 fz-fs" style="--fs:38px">Why Choose Iynix Digital as Your <span class="text-crimson">Off-Page SEO Agency?</span></h2><p class="fz-t16 fz-w400 fz-mut">Choosing the right SEO partner helps you build long-term authority and sustainable rankings.</p><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><ul class="fz-list" style="--g:12px"><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Experienced SEO Specialists</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Ethical Link Building</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>High-Quality Backlinks</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Customized Strategies</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Transparent Reporting</span></li><li class="fz-t16 fz-w400 fz-mut"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Long-Term Results</span></li></ul></div></div></div>
         </div>
     </section>
 
     <!-- SEO Tools That Power Our Off-Page SEO Services -->
     <section class="section-gap fz-sec">
         <div class="new-container fz-v" style="--g:40px;--vg:40px">
-            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t40 fz-w700"><span class="text-crimson">SEO Tools</span> That Power Our Off-Page SEO Services</h2><p class="fz-t18 fz-w400 fz-mut">We use trusted SEO tools to research, monitor, and improve your website's authority.</p><p class="fz-t16 fz-w600 fz-mut">Our toolkit includes:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t40 fz-w700 fz-fs" style="--fs:38px"><span class="text-crimson">SEO Tools</span> That Power Our Off-Page SEO Services</h2><p class="fz-t18 fz-w400 fz-mut">We use trusted SEO tools to research, monitor, and improve your website's authority.</p><p class="fz-t16 fz-w600 fz-mut">Our toolkit includes:</p></div>
             <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border-radius:8px;--pt:18px;--pr:20px;--pb:18px;--pl:20px"><span class="fz-ico"><i class="bi bi-bar-chart-line" style="font-size:17px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Ahrefs</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border-radius:8px;--pt:18px;--pr:20px;--pb:18px;--pl:20px"><span class="fz-ico"><i class="bi bi-bar-chart-line" style="font-size:17px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">SEMrush</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border-radius:8px;--pt:18px;--pr:20px;--pb:18px;--pl:20px"><span class="fz-ico"><i class="bi bi-bar-chart-line" style="font-size:17px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Google Search Console</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border-radius:8px;--pt:18px;--pr:20px;--pb:18px;--pl:20px"><span class="fz-ico"><i class="bi bi-bar-chart-line" style="font-size:17px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Google Analytics 4</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border-radius:8px;--pt:18px;--pr:20px;--pb:18px;--pl:20px"><span class="fz-ico"><i class="bi bi-bar-chart-line" style="font-size:17px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Screaming Frog</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border-radius:8px;--pt:18px;--pr:20px;--pb:18px;--pl:20px"><span class="fz-ico"><i class="bi bi-bar-chart-line" style="font-size:17px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Moz Pro</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fixed fz-n2 fz-inline" style="--g:12px;background:#f7f7f7;border-radius:8px;--pt:18px;--pr:20px;--pb:18px;--pl:20px;--w:411px"><span class="fz-ico"><i class="bi bi-bar-chart-line" style="font-size:17px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Google Keyword Planner</p></div></div></div>
             <p class="fz-t16 fz-w400 fz-mut text-center">These tools help us identify backlink opportunities, monitor website authority, track rankings, and measure campaign performance.</p>
         </div>
@@ -139,23 +133,16 @@
     $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Off-Page SEO Services?';
     $testimonials_subheading = 'Businesses trust us to build the authority their websites need to rank. See what they said!';
     $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
     include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
     unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Ready to Strengthen Your <span class="text-crimson">Website’s Authority?</span></h2>
-                <p class="ss-cta-text mx-auto mb-2">A strong backlink profile can help your website rank higher, attract more visitors, and generate more business.</p>
-                <p class="ss-cta-text mx-auto">Partner with our experienced off-page SEO team and let us build a strategy that supports long-term growth.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Off-Page SEO Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an SEO Expert</button></a>
-                </div>
-            </div>
+    <!-- Ready to Strengthen Your Website's Authority? -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-mh fz-ac fz-jc fz-fill" style="--g:32px;--vg:32px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #e8e8e8;border-radius:12px;--pt:136px;--pr:260px;--pb:136px;--pl:260px;--mh:830px"><div class="fz-img" style="--w:102px;aspect-ratio:102/102"><img src="assets/images/shared/cta/Frame.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Ready to Strengthen Your <span class="text-crimson">Website's Authority?</span></h2><h3 class="fz-t24 fz-w600 text-center fz-fs" style="--fs:30px">A strong backlink profile can help your website rank higher, attract more visitors, and generate more business.</h3><h3 class="fz-t20 fz-w500 text-center fz-fs" style="--fs:22px">Partner with our experienced off-page SEO company and let us build a strategy that supports long-term growth.</h3><div class="fz-f fz-h fz-ac fz-n2" style="--g:16px;max-width:514px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free Off-Page SEO Audit</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an SEO Expert</button></div></div>
         </div>
     </section>
 

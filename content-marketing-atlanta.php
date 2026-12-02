@@ -27,12 +27,13 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/content-marketing-atlanta/hero.webp');">
+    <section class="main-banner svc-hero fz-hero" style="--hero-h:904px;--h1:52px;--hero-pt:170px;--hero-w:845px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/content-marketing-atlanta/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Content Marketing Agency Atlanta</span> Businesses Can Rely On</h1>
-                <p class="fw-medium text-light">Your customers are already researching businesses, comparing options, reading reviews, and looking for answers online. What they find during that research can influence whether they contact your business or move on.</p>
-                <p class="fw-medium text-light">Iynix Digital, a content marketing agency in Atlanta, helps businesses build useful, search-friendly content around the people they want to reach. We create content plans based on your market, services, audience, and business goals.</p>
+                <p class="fw-medium text-light">Your customers are already researching businesses, comparing options, reading reviews, and looking for answers online.</p>
+                <p class="fw-medium text-light">What they find during that research can influence whether they contact your business or move on to someone else.</p>
+                <p class="fw-medium text-light">Iynix Digital, as a professional content marketing agency in Atlanta, helps businesses build useful, search-friendly content around the people they want to reach. We create content plans based on your market, services, audience, and business goals instead of filling a website with topics that have little connection to your customers.</p>
                 <div class="d-flex gap-3 flex-wrap mt-5">
                     <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Content Audit</button>
                     <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to Our Atlanta Content Team</button>
@@ -185,39 +186,23 @@
     </section>
 
     <!-- Why Choose Iynix Digital As Your Content Marketing Agency in Atlanta? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Choose Iynix Digital As Your <span class="text-crimson">Content Marketing Agency in Atlanta?</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">We Start With Your Market</div>
-                    <p class="p-16">Your content plan is built around the customers and locations you want to reach.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">We Connect Content With Business Goals</div>
-                    <p class="p-16">Every important content asset should have a reason to exist.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">We Look Beyond Blog Traffic</div>
-                    <p class="p-16">Traffic matters, but so do enquiries, engagement, conversions, and customer actions.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">We Work Across The Website</div>
-                    <p class="p-16">Opportunities exist on service pages, product pages, location pages, guides, FAQs, and more.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">We Keep Content Useful</div>
-                    <p class="p-16">We focus on information that helps customers understand, compare, evaluate, or act.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">We Plan For The Long Term</div>
-                    <p class="p-16">A good content library keeps supporting your website as new customers research your business.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Why Choose Iynix Digital As Your <span class="text-crimson">Content Marketing Agency in Atlanta?</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">We Start With Your Market</h3><p class="fz-t16 fz-w400 fz-mut">Your content plan is built around the customers and locations you want to reach.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">We Connect Content With Business Goals</h3><p class="fz-t16 fz-w400 fz-mut">Every important content asset should have a reason to exist.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">We Look Beyond Blog Traffic</h3><p class="fz-t16 fz-w400 fz-mut">Traffic matters, but so do enquiries, engagement, conversions, and customer actions.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">We Work Across The Website</h3><p class="fz-t16 fz-w400 fz-mut">Content opportunities can exist on service pages, product pages, location pages, guides, FAQs, and other areas.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">We Keep Content Useful</h3><p class="fz-t16 fz-w400 fz-mut">We focus on information that helps your customers understand, compare, evaluate, or act.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">We Plan For The Long Term</h3><p class="fz-t16 fz-w400 fz-mut">A good content library can continue supporting your website as new customers research your business.</p></div></div></div>
         </div>
     </section>
+
+    <!-- Testimonials Section -->
+    <?php
+    $testimonials_heading = 'See What Our Clients Say About <span class="text-crimson">Our Content Marketing Agency in Atlanta</span>!';
+    $testimonials_subheading = 'Atlanta businesses trust us to create content their customers actually use.';
+    $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
+    include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
+    ?>
 
     <!-- Content Agency Atlanta Businesses Can Work With Across Multiple Industries -->
     <section class="section-gap fz-sec">
@@ -249,28 +234,10 @@
         </div>
     </section>
 
-    <!-- Testimonials Section -->
-    <?php
-    $testimonials_heading = 'See What Our Clients Say About <span class="text-crimson">Our Content Marketing Agency in Atlanta</span>!';
-    $testimonials_subheading = 'Atlanta businesses trust us to create content their customers actually use.';
-    $testimonials_bg = 'grey';
-    include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
-    ?>
-
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Build A Content Presence Around <span class="text-crimson">Your Atlanta Customers</span></h2>
-                <p class="ss-cta-text mx-auto mb-2">Your customers have questions before they buy. They compare businesses, research services, and look for information. Your website should give them useful reasons to stay, learn, and take the next step.</p>
-                <p class="ss-cta-text mx-auto">Iynix Digital helps Atlanta businesses build content around their customers, services, market, and business goals.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Content Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to Our Atlanta Content Team</button></a>
-                </div>
-            </div>
+    <!-- Build A Content Presence Around Your Atlanta Customers -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-ac" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #eaeaea;border-radius:12px;--pt:140px;--pr:245px;--pb:140px;--pl:245px"><div class="fz-img" style="--w:80px;aspect-ratio:80/64"><img src="assets/images/shared/cta/content-plan.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Build A Content Presence Around <span class="text-crimson">Your Atlanta Customers</span></h2><div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut text-center">Your customers have questions before they buy.</p><p class="fz-t16 fz-w400 fz-mut text-center">They compare businesses. They research services. They look for information.</p><p class="fz-t16 fz-w400 fz-mut text-center">Your website should give them useful reasons to stay, learn, and take the next step.</p><p class="fz-t16 fz-w400 fz-mut text-center">Iynix Digital helps Atlanta businesses build content around their customers, services, market, and business goals.</p></div><div class="fz-f fz-h fz-ac fz-n2" style="--g:24px;max-width:585px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free Content Audit</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to Our Atlanta Content Team</button></div></div>
         </div>
     </section>
 

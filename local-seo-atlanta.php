@@ -27,12 +27,13 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/local-seo-atlanta/hero.webp');">
+    <section class="main-banner svc-hero fz-hero" style="--hero-h:924px;--h1:52px;--hero-pt:118px;--hero-w:845px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/local-seo-atlanta/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Local SEO Services in Atlanta</span> for Businesses That Want More Customers From Their Target Market</h1>
-                <p class="fw-medium text-light">Atlanta is a large and competitive market. For a local business, being visible online is only useful when the people finding you are actually looking for what you sell and can become customers.</p>
-                <p class="fw-medium text-light">Iynix Digital provides local SEO services in Atlanta for businesses that want a stronger search presence around their Atlanta market. We look at your business, target customers, service coverage, website, competitors, and search demand to create a strategy built around your actual market.</p>
+                <p class="fw-medium text-light">Atlanta is a large and competitive market.</p>
+                <p class="fw-medium text-light">For a local business, being visible online is only useful when the people finding you are actually looking for what you sell and can become customers.</p>
+                <p class="fw-medium text-light">Iynix Digital provides local SEO services in Atlanta for businesses that want to build a stronger search presence around their Atlanta market. We look at your business, target customers, service coverage, website, competitors, and search demand to create a strategy built around your actual market.</p>
                 <div class="d-flex gap-3 flex-wrap mt-5">
                     <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free SEO Audit</button>
                     <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to Our Atlanta SEO Team</button>
@@ -149,39 +150,23 @@
     </section>
 
     <!-- Why Businesses Choose Iynix Digital for Local SEO Services in Atlanta? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Businesses Choose Iynix Digital for <span class="text-crimson">Local SEO Services in Atlanta?</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Business-First Planning</div>
-                    <p class="p-16">We start with what your company sells, where you operate, and who you want to reach.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Clear Website Structure</div>
-                    <p class="p-16">We organize pages around services, locations, and customer needs.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Market-Specific Research</div>
-                    <p class="p-16">Your strategy is based on your business and target market, not a generic location template.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Practical Recommendations</div>
-                    <p class="p-16">We focus on changes that have a clear reason behind them.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Connected Digital Marketing</div>
-                    <p class="p-16">SEO works alongside your website, paid campaigns, content, and social media.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Clear Reporting</div>
-                    <p class="p-16">You can see what has changed and which areas need further work.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700">Why Businesses Choose Iynix Digital for <span class="text-crimson">Local SEO Services in Atlanta?</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Business-First Planning</h3><p class="fz-t16 fz-w400 fz-mut">We start with what your company sells, where you operate, and who you want to reach.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Clear Website Structure</h3><p class="fz-t16 fz-w400 fz-mut">We help organize pages around services, locations, and customer needs.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Market-Specific Research</h3><p class="fz-t16 fz-w400 fz-mut">Your Atlanta strategy is based on your business and target market rather than a generic location template.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Practical Recommendations</h3><p class="fz-t16 fz-w400 fz-mut">We focus on changes that have a clear reason behind them.</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Connected Digital Marketing</h3><p class="fz-t16 fz-w400 fz-mut">SEO can work alongside your website, paid campaigns, content, social media, and other marketing activities.</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:20px;--vg:20px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h3 class="fz-t20 fz-w700">Clear Reporting</h3><p class="fz-t16 fz-w400 fz-mut">You can see what has changed and which areas need further work.</p></div></div></div>
         </div>
     </section>
+
+    <!-- Testimonials Section -->
+    <?php
+    $testimonials_heading = 'See What Our Clients Say About <span class="text-crimson">Our Local SEO Services in Atlanta</span>';
+    $testimonials_subheading = 'Atlanta businesses trust us to build a clear, local search presence.';
+    $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
+    include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
+    ?>
 
     <!-- Who We Help In Atlanta -->
     <section class="section-gap fz-sec">
@@ -202,28 +187,10 @@
         </div>
     </section>
 
-    <!-- Testimonials Section -->
-    <?php
-    $testimonials_heading = 'See What Our Clients Say About <span class="text-crimson">Our Local SEO Services in Atlanta</span>';
-    $testimonials_subheading = 'Atlanta businesses trust us to build a clear, local search presence.';
-    $testimonials_bg = 'grey';
-    include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
-    ?>
-
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Ready To Build A <span class="text-crimson">Stronger Search Presence In Atlanta?</span></h2>
-                <p class="ss-cta-text mx-auto mb-2">Your Atlanta customers have different needs, search habits, and reasons for choosing a business. Your website should reflect that.</p>
-                <p class="ss-cta-text mx-auto">Iynix Digital can help you build an Atlanta-focused search strategy around your services, locations, customers, and business goals.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free SEO Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to Our Atlanta SEO Team</button></a>
-                </div>
-            </div>
+    <!-- Ready To Build A Stronger Search Presence In Atlanta? -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-mh fz-ac fz-jc" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #eaeaea;border-radius:12px;--pt:140px;--pr:245px;--pb:140px;--pl:245px;--mh:812px"><div class="fz-img" style="--w:90px;aspect-ratio:90/65"><img src="assets/images/shared/cta/laptop-growth.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Ready To Build A <span class="text-crimson">Stronger Search Presence In Atlanta?</span></h2><div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut text-center">Your Atlanta customers have different needs, search habits, and reasons for choosing a business.</p><p class="fz-t16 fz-w400 fz-mut text-center">Your website should reflect that.</p><p class="fz-t16 fz-w400 fz-mut text-center">Iynix Digital can help you build an Atlanta-focused search strategy around your services, locations, customers, and business goals.</p></div><div class="fz-f fz-h fz-ac fz-n2" style="--g:24px;max-width:511px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free SEO Audit</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to Our Atlanta SEO Team</button></div></div>
         </div>
     </section>
 

@@ -27,12 +27,13 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/social-media-marketing-atlanta/hero.webp');">
+    <section class="main-banner svc-hero fz-hero" style="--hero-h:1030px;--h1:52px;--hero-pt:170px;--hero-w:845px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/social-media-marketing-atlanta/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Social Media Marketing in Atlanta</span> That Helps Local Businesses Get Noticed</h1>
-                <p class="fw-medium text-light">Your customers are already spending time on social media, discovering businesses, checking reviews, comparing brands, and deciding which companies deserve their attention.</p>
-                <p class="fw-medium text-light">We build social campaigns around your business, your Atlanta audience, your service area, and your goals. From content planning and local audience research to paid campaigns and community engagement, we help your brand stay visible where your customers are already active.</p>
+                <p class="fw-medium text-light">Your customers are already spending time on social media. They are discovering businesses, checking reviews, comparing brands, watching videos, and deciding which companies deserve their attention.</p>
+                <p class="fw-medium text-light">Our social media marketing in Atlanta services help businesses turn that attention into meaningful customer interactions.</p>
+                <p class="fw-medium text-light">We build social campaigns around your business, your Atlanta audience, your service area, and your goals. From content planning and local audience research to paid campaigns and community engagement, we help your brand stay visible where your potential customers are already active.</p>
                 <div class="d-flex gap-3 flex-wrap mt-5">
                     <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Social Media Audit</button>
                     <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an Atlanta Social Media Expert</button>
@@ -176,36 +177,9 @@
     </section>
 
     <!-- Why Work With Iynix Digital? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/services/social-media-marketing-atlanta/why.webp" alt="Social media team"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2">Why Work With <span class="text-crimson">Iynix Digital?</span></h2>
-                    <p class="p-16">We combine creative social content with audience research, campaign data, and business goals. Our approach focuses on:</p>
-                    <ul class="p-16 svc-checks"><li>Atlanta audience research</li><li>Local content planning</li><li>Platform-specific campaigns</li><li>Social advertising</li><li>Community engagement</li><li>Lead generation</li><li>Performance measurement</li><li>Ongoing refinement</li><li>Clear reporting</li></ul>
-                    <p class="p-16 fw-semibold">Your social strategy is built around your business rather than a fixed posting template.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Start With a Free Social Media Audit -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Start With a Free <span class="text-crimson">Social Media Audit</span></h2>
-                <p class="svc-intro p-xsm">Not sure whether your social media presence is helping your Atlanta business? Our free audit can examine:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Profile setup</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Content</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Engagement</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Audience</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Local positioning</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Competitor activity</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">Get a clearer view of your current social presence before deciding what to change.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:0px;background:#f7f7f7;border:1px solid #d3d3d3;border-radius:20px"><div class="fz-img" style="--w:547px;aspect-ratio:547/547"><img src="assets/images/services/social-media-marketing-atlanta/why.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-pad fz-jc fz-fill" style="--g:32px;--vg:32px;--pt:48px;--pr:48px;--pb:48px;--pl:48px"><h2 class="fz-t48 fz-w700">Why Work With <span class="text-crimson">Iynix Digital?</span></h2><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><p class="fz-t16 fz-w500">We combine creative social content with audience research, campaign data, and business goals.<br>Our approach focuses on:<br><br>Atlanta audience research<br>Local content planning<br>Platform-specific campaigns<br>Social advertising<br>Community engagement<br>Lead generation<br>Performance measurement<br>Ongoing refinement<br>Clear reporting<br><br>Your social strategy is built around your business rather than a fixed posting template.</p></div></div></div>
         </div>
     </section>
 
@@ -214,23 +188,16 @@
     $testimonials_heading = 'See What Our Clients Say About <span class="text-crimson">Our Social Media Marketing in Atlanta</span>';
     $testimonials_subheading = 'Atlanta businesses trust us to turn social attention into customers.';
     $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
     include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
     unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Put Your Atlanta <span class="text-crimson">Social Media Presence to Work</span></h2>
-                <p class="ss-cta-text mx-auto mb-2">Your social profiles are often one of the first places potential customers look. Give them a reason to remember your brand, explore your services, and take the next step.</p>
-                <p class="ss-cta-text mx-auto">Iynix Digital builds social campaigns around your local audience, business objectives, and customer journey.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Social Media Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Social Media Marketing Expert</button></a>
-                </div>
-            </div>
+    <!-- Start With a Free Social Media Audit -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-ac" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #e8e8e8;border-radius:12px;--pt:140px;--pr:245px;--pb:140px;--pl:245px"><div class="fz-img" style="--w:65px;aspect-ratio:65/65"><img src="assets/images/shared/cta/social-audit.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Start With a Free <span class="text-crimson">Social Media Audit</span></h2><div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut text-center">Not sure whether your social media presence is helping your Atlanta business?</p><p class="fz-t16 fz-w400 fz-mut text-center">Our free social media audit can review your current presence and identify areas that may need attention.</p><p class="fz-t16 fz-w400 fz-mut text-center">We can examine:</p><div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Profile setup</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Content</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Engagement</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Audience</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Local positioning</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Competitor activity</p></div></div></div><p class="fz-t16 fz-w400 fz-mut text-center">Get a clearer view of your current social presence before deciding what to change.</p></div><div class="fz-f fz-h fz-ac fz-n2" style="--g:24px;max-width:639px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free Social Media Audit</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an Atlanta Social Media Expert</button></div></div>
         </div>
     </section>
 
@@ -267,6 +234,13 @@
     include 'assets/include/faq.php';
     unset($faq_heading_pre, $faq_heading_hi, $faq_items);
     ?>
+
+    <!-- Put Your Atlanta Social Media Presence to Work -->
+    <section class="section-gap fz-sec fz-psec" style="--spt:0px;--spb:112px">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-ac" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #e8e8e8;border-radius:12px;--pt:112px;--pr:245px;--pb:112px;--pl:245px"><h2 class="fz-t48 fz-w700 text-center">Put Your Atlanta <span class="text-crimson">Social Media Presence to Work</span></h2><div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut text-center">Your social profiles are often one of the first places potential customers look when they discover your business.</p><p class="fz-t16 fz-w400 fz-mut text-center">Give them a reason to remember your brand, explore your services, and take the next step.</p><p class="fz-t16 fz-w400 fz-mut text-center">Iynix Digital helps businesses build social campaigns around their local audience, business objectives, and customer journey.</p></div><div class="fz-f fz-h fz-ac fz-n2" style="--g:24px;max-width:652px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free Social Media Audit</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Social Media Marketing Expert</button></div></div>
+        </div>
+    </section>
 
     </div>
 

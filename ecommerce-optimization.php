@@ -27,12 +27,12 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/ecommerce-seo/hero.webp');">
+    <section class="main-banner svc-hero fz-hero" style="--hero-h:898px;--h1:56px;--hero-pt:181px;--hero-w:880px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/ecommerce-seo/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">E-Commerce Optimization Services</span> That Turn More Visitors Into Customers</h1>
                 <p class="fw-medium text-light">Getting traffic to your online store is only one part of ecommerce growth. If visitors leave without buying, your traffic and ad spend lose value.</p>
-                <p class="fw-medium text-light">Our e-commerce optimization services help you improve every part of your online store, from product pages and site navigation to checkout and mobile experience. We use SEO data, customer behavior, conversion data, and store analytics to find and fix the areas affecting sales.</p>
+                <p class="fw-medium text-light">Our e-commerce optimization services help you improve every part of your online store, from product pages and site navigation to checkout and mobile experience. We use SEO data, customer behavior, conversion data, and store analytics to find problems and fix the areas affecting sales.</p>
                 <div class="d-flex gap-3 flex-wrap mt-5">
                     <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Ecommerce Optimization Audit</button>
                     <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an Ecommerce Optimization Expert</button>
@@ -41,7 +41,7 @@
         </div>
     </section>
 
-    <?php include 'assets/include/brands-loop.php'; ?>
+    <?php $brands_variant = 'ec'; include 'assets/include/brands-loop.php'; unset($brands_variant, $brands_heading_pre, $brands_heading_hi, $brands_subheading); ?>
 
     <!-- Is Your Ecommerce Store Getting Traffic But Missing Sales? -->
     <section class="section-gap fz-sec svc-grey">
@@ -82,8 +82,8 @@
     <section class="section-gap fz-sec svc-grey">
         <div class="new-container fz-v" style="--g:56px;--vg:56px">
             <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center">How <span class="text-crimson">We Approach Increasing Conversion</span> Rate in Ecommerce?</h2></div>
-            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step 1</span></p><h2 class="fz-t32 fz-w800">01</h2></div><p class="fz-t18 fz-w800">Store Audit</p><p class="fz-t16 fz-w400 fz-mut">We review your store's SEO, speed, UX, and conversion funnel.<br><br>Funnel analysis<br>Speed and Core Web Vitals<br>UX review<br>SEO health check</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step 2</span></p><h2 class="fz-t32 fz-w800">02</h2></div><p class="fz-t18 fz-w800">Customer Behavior Research</p><p class="fz-t16 fz-w400 fz-mut">We study how shoppers actually use your store.<br><br>Heatmaps<br>Session recordings<br>Drop-off points<br>Site search data</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step 3</span></p><h2 class="fz-t32 fz-w800">03</h2></div><p class="fz-t18 fz-w800">Prioritized Roadmap</p><p class="fz-t16 fz-w400 fz-mut">We rank fixes by their expected impact on revenue.<br><br>Quick wins<br>High-impact tests<br>Technical fixes<br>Content updates</p></div></div>
-            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step 4</span></p><h2 class="fz-t32 fz-w800">04</h2></div><p class="fz-t18 fz-w800">Implementation</p><p class="fz-t16 fz-w400 fz-mut">We implement improvements across key pages and flows.<br><br>Product page updates<br>Navigation fixes<br>Checkout improvements<br>Speed optimization</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step 5</span></p><h2 class="fz-t32 fz-w800">05</h2></div><p class="fz-t18 fz-w800">A/B Testing</p><p class="fz-t16 fz-w400 fz-mut">We test changes to confirm what really increases sales.<br><br>Test design<br>Experiment setup<br>Statistical analysis<br>Winning variants</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Step 6</span></p><h2 class="fz-t32 fz-w800">06</h2></div><p class="fz-t18 fz-w800">Measure and Scale</p><p class="fz-t16 fz-w400 fz-mut">We track results and roll out what works across the store.<br><br>Conversion rate<br>AOV and revenue<br>Cart abandonment<br>Monthly reporting</p></div></div>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson fz-fs" style="--fs:12px"><span class="text-crimson">Step 1</span></p><h2 class="fz-t32 fz-w800">01</h2></div><p class="fz-t18 fz-w800">Store Audit</p><p class="fz-t16 fz-w400 fz-mut">We review your store's SEO, speed, UX, and conversion funnel.<br><br>Funnel analysis<br>Speed and Core Web Vitals<br>UX review<br>SEO health check</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson fz-fs" style="--fs:12px"><span class="text-crimson">Step 2</span></p><h2 class="fz-t32 fz-w800">02</h2></div><p class="fz-t18 fz-w800">Customer Behavior Research</p><p class="fz-t16 fz-w400 fz-mut">We study how shoppers actually use your store.<br><br>Heatmaps<br>Session recordings<br>Drop-off points<br>Site search data</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson fz-fs" style="--fs:12px"><span class="text-crimson">Step 3</span></p><h2 class="fz-t32 fz-w800">03</h2></div><p class="fz-t18 fz-w800">Prioritized Roadmap</p><p class="fz-t16 fz-w400 fz-mut">We rank fixes by their expected impact on revenue.<br><br>Quick wins<br>High-impact tests<br>Technical fixes<br>Content updates</p></div></div>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson fz-fs" style="--fs:12px"><span class="text-crimson">Step 4</span></p><h2 class="fz-t32 fz-w800">04</h2></div><p class="fz-t18 fz-w800">Implementation</p><p class="fz-t16 fz-w400 fz-mut">We implement improvements across key pages and flows.<br><br>Product page updates<br>Navigation fixes<br>Checkout improvements<br>Speed optimization</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson fz-fs" style="--fs:12px"><span class="text-crimson">Step 5</span></p><h2 class="fz-t32 fz-w800">05</h2></div><p class="fz-t18 fz-w800">A/B Testing</p><p class="fz-t16 fz-w400 fz-mut">We test changes to confirm what really increases sales.<br><br>Test design<br>Experiment setup<br>Statistical analysis<br>Winning variants</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson fz-fs" style="--fs:12px"><span class="text-crimson">Step 6</span></p><h2 class="fz-t32 fz-w800">06</h2></div><p class="fz-t18 fz-w800">Measure and Scale</p><p class="fz-t16 fz-w400 fz-mut">We track results and roll out what works across the store.<br><br>Conversion rate<br>AOV and revenue<br>Cart abandonment<br>Monthly reporting</p></div></div>
         </div>
     </section>
 
@@ -97,7 +97,7 @@
     </section>
 
     <!-- Tools We Use for Ecommerce Optimization -->
-    <section class="section-gap fz-sec">
+    <section class="section-gap fz-sec fz-psec" style="--spt:96px;--spb:96px">
         <div class="new-container fz-v" style="--g:56px;--vg:56px">
             <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center"><span class="text-crimson">Tools</span> We Use for Ecommerce Optimization</h2><p class="fz-t18 fz-w400 text-center">We use industry-leading ecommerce and marketing tools to improve performance and drive measurable growth.</p></div>
             <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Google Analytics 4</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Google Merchant Center</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Google Ads</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Shopify</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">WooCommerce</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Klaviyo</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">SEMrush</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Ahrefs</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Hotjar</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Google Tag Manager</p></div></div></div>
@@ -105,15 +105,9 @@
     </section>
 
     <!-- Why Choose Iynix Digital for E-commerce Optimization Services? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/shared/photos/why-choose-team.webp" alt="Iynix Digital team working together"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2">Why Choose Iynix Digital for <span class="text-crimson">E-commerce Optimization Services?</span></h2>
-                    <ul class="p-16 svc-checks"><li>Experienced ecommerce specialists</li><li>Data-based recommendations</li><li>Conversion-focused approach</li><li>Platform experience</li><li>Transparent reporting</li><li>Revenue-focused strategy</li></ul>
-                </div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:0px;background:#f7f7f7;border:1px solid #d3d3d3;border-radius:20px"><div class="fz-img" style="--w:401px;aspect-ratio:401/401"><img src="assets/images/shared/photos/why-choose-team.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-pad fz-jc fz-fill" style="--g:32px;--vg:32px;--pt:48px;--pr:48px;--pb:48px;--pl:48px"><h2 class="fz-t48 fz-w700">Why Choose Iynix Digital for<br><span class="text-crimson">E-commerce Optimization Services?</span></h2><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><p class="fz-t16 fz-w500">Experienced Ecommerce Specialists<br>Data-Based Recommendations<br>Conversion-Focused Approach<br>Platform Experience<br>Transparent Reporting<br>Revenue-Focused Strategy</p></div></div></div>
         </div>
     </section>
 
@@ -122,23 +116,16 @@
     $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Ecommerce Optimization Services?';
     $testimonials_subheading = 'Online stores trust us to turn more of their visitors into paying customers. See what they said!';
     $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
     include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
     unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Ready to Improve Your <span class="text-crimson">Ecommerce Store?</span></h2>
-                <p class="ss-cta-text mx-auto mb-2">Your store should make shopping simple and give customers a reason to trust your brand.</p>
-                <p class="ss-cta-text mx-auto">Whether you need a full optimization audit, conversion improvements, or ongoing testing, our team is ready to help.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Ecommerce Optimization Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an Ecommerce Optimization Expert</button></a>
-                </div>
-            </div>
+    <!-- Ready to Improve Your Ecommerce Store? -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-mh fz-ac fz-jc fz-fill" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #eaeaea;border-radius:12px;--pt:112px;--pr:240px;--pb:112px;--pl:240px;--mh:812px"><div class="fz-img" style="--w:102px;aspect-ratio:102/102"><img src="assets/images/shared/cta/Frame.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Ready to Improve Your <span class="text-crimson">Ecommerce Store?</span></h2><h3 class="fz-t20 fz-w500 text-center fz-fs" style="--fs:22px">Your store should make shopping simple and give customers a reason to trust your brand.</h3><h3 class="fz-t20 fz-w500 text-center fz-fs" style="--fs:22px">Whether you need a full optimization audit, conversion improvements, or ongoing testing, our team is ready to help.</h3><div class="fz-f fz-h fz-ac fz-n2" style="--g:16px;max-width:642px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free Ecommerce Optimization Audit</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an Ecommerce Optimization Expert</button></div></div>
         </div>
     </section>
 

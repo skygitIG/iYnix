@@ -27,12 +27,12 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/app-development-atlanta/hero.webp');">
+    <section class="main-banner svc-hero fz-hero" style="--hero-h:966px;--h1:52px;--hero-pt:210px;--hero-w:845px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/app-development-atlanta/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">App Design and Development in Atlanta</span> for Local and Growing Businesses</h1>
                 <p class="fw-medium text-light">A mobile app should fit the way your customers interact with your business.</p>
-                <p class="fw-medium text-light">We help Atlanta businesses plan, design, and develop mobile apps around their customers, services, and operations. Whether you are starting with an idea or improving an existing app, our team helps you move from the initial plan to a working mobile experience.</p>
+                <p class="fw-medium text-light">We help Atlanta businesses plan, design, and develop mobile apps around their customers, services, and business operations. Whether you are starting with an idea or improving an existing app, our team can help you move from the initial plan to a working mobile experience.</p>
                 <div class="d-flex gap-3 flex-wrap mt-5">
                     <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Consultation</button>
                     <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Discuss Your App Idea</button>
@@ -150,17 +150,9 @@
     </section>
 
     <!-- Why Choose Iynix Digital for App Design and Development Atlanta? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/services/ios-app-development-atlanta/why.webp" alt="App developers"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2"><span class="text-crimson">Why Choose Iynix Digital</span> for App Design and Development Atlanta?</h2>
-                    <p class="p-16">Your app should make sense for your customers and your business. We bring design, development, and digital marketing experience together so the app fits your wider digital strategy.</p>
-                    <p class="p-16">Businesses work with us for:</p>
-                    <ul class="p-16 svc-checks"><li>Business-focused app planning</li><li>App design and development</li><li>UI and UX support</li><li>Customer journey planning</li><li>Existing app improvements</li><li>Business system integrations</li><li>Mobile experiences for different business models</li><li>Marketing and website integration</li><li>Ongoing development support</li><li>Clear project communication</li></ul>
-                </div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:0px;background:#f7f7f7;border:1px solid #d3d3d3;border-radius:20px"><div class="fz-img" style="--w:718px;aspect-ratio:718/718"><img src="assets/images/services/ios-app-development-atlanta/why.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;--pt:72px;--pr:48px;--pb:72px;--pl:48px"><h2 class="fz-t48 fz-w700"><span class="text-crimson">Why Choose Iynix Digital</span> for App Design and Development Atlanta?</h2><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><p class="fz-t16 fz-w500">Your app should make sense for your customers and your business.<br><br>We bring design, development, and digital marketing experience together so the mobile experience can fit into your wider digital strategy.<br><br>Businesses work with us for:<br><br>Business-focused app planning<br>App design and development<br>UI and UX support<br>Customer journey planning<br>Existing app improvements<br>Business system integrations<br>Mobile experiences for different business models<br>Marketing and website integration<br>Ongoing development support<br>Clear project communication</p></div></div></div>
         </div>
     </section>
 
@@ -169,23 +161,16 @@
     $testimonials_heading = 'What Atlanta Businesses Say About <span class="text-crimson">Our App Design and Development</span>';
     $testimonials_subheading = 'Businesses trust us to plan, design, and build apps that fit how they work.';
     $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
     include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
     unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Ready to Discuss <span class="text-crimson">Your App Project?</span></h2>
-                <p class="ss-cta-text mx-auto mb-2">Whether you have an app idea, an existing app, or a business process you want to move to mobile, we can help you plan the next step.</p>
-                <p class="ss-cta-text mx-auto">Tell us what you want the app to do, who will use it, and what you need it to achieve.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get Your Free Consultation Today</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Discuss Your App Idea</button></a>
-                </div>
-            </div>
+    <!-- Ready to Discuss Your App Project? -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-mh fz-ac fz-jc" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #eaeaea;border-radius:12px;--pt:140px;--pr:245px;--pb:140px;--pl:245px;--mh:812px"><div class="fz-img" style="--w:64px;aspect-ratio:64/64"><img src="assets/images/shared/cta/app-project.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Ready to Discuss <span class="text-crimson">Your App Project?</span></h2><div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><p class="fz-t16 fz-w400 fz-mut text-center">Whether you have an app idea, an existing application, or a business process you want to move to mobile, we can help you plan the next step.</p><p class="fz-t16 fz-w400 fz-mut text-center">Tell us what you want the app to do, who will use it, and what you need it to achieve.</p><p class="fz-t16 fz-w400 fz-mut text-center">Let's discuss your app project.</p></div><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get Your Free Consultation Today</button></div>
         </div>
     </section>
 

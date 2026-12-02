@@ -27,12 +27,13 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/seo-company-atlanta/hero.webp');">
+    <section class="main-banner svc-hero fz-hero" style="--hero-h:966px;--h1:52px;--hero-pt:170px;--hero-w:845px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/seo-company-atlanta/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
-                <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">SEO Company in Atlanta</span> That Puts Your Business in Front of Local Customers</h1>
+                <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">SEO Company in Atlanta</span> That Put Your Business in Front of Local Customers</h1>
                 <p class="fw-medium text-light">People in Atlanta search Google before they call, book, visit, or buy. If your business does not appear for searches related to your services, another business gets the click.</p>
-                <p class="fw-medium text-light">Iynix Digital provides SEO services in Atlanta for businesses looking to improve Google visibility, reach local customers, and generate more enquiries from organic search. We look at your website, service areas, search terms, competitors, and current rankings before deciding where to focus.</p>
+                <p class="fw-medium text-light">Iynix Digital provides SEO services in Atlanta for businesses looking to improve Google visibility, reach local customers, and generate more enquiries from organic search.</p>
+                <p class="fw-medium text-light">We look at your website, service areas, search terms, competitors, and current rankings before deciding where to focus.</p>
                 <div class="d-flex gap-3 flex-wrap mt-5">
                     <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free SEO Audit</button>
                     <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an SEO Specialist</button>
@@ -48,6 +49,13 @@
             <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut text-center">Search for your main service.<br>Look at the businesses appearing on the first page.<br>Now check your own website.<br>If your business is difficult to find, your website needs a stronger search strategy.</p><p class="fz-t16 fz-w400 fz-mut text-center">You might be dealing with:</p></div>
             <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Your business does not show up for important Google searches</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Your competitors appear above you</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">You are missing from the Google Maps results</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Your website gets traffic but few enquiries</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">Your service pages do not target the searches your customers use</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ibox" style="width:36px;height:36px;background:rgba(229,57,53,0.07);border-radius:4px"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:24px;height:24px"></span><p class="fz-t16 fz-w700">You do not have clear data on where your leads come from</p></div></div></div>
             <div class="fz-f fz-h fz-pad fz-fill fz-n1" style="--g:0px;background:rgba(229,57,53,0.07);border:1px solid #d81f28;border-radius:6px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700 text-center">We identify why your website is not ranking and build a plan around the searches that matter to your business.</p></div>
+        </div>
+    </section>
+    <!-- Are Atlanta Customers Finding Your Business? -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v" style="--g:48px;--vg:48px">
+            <h2 class="fz-t48 fz-w700 text-center">Are Atlanta Customers <span class="text-crimson">Finding Your Business?</span></h2>
+            <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut text-center">You might have a good website and strong services, but still struggle to get enough enquiries.</p><p class="fz-t16 fz-w400 fz-mut text-center">Common problems include:</p><div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Your business does not show up for important Google searches</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Your competitors appear above you</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Your website gets traffic but few enquiries</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">You spend money on ads without knowing which campaigns bring customers</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Your Google Business Profile gets little attention</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Your service pages do not target the searches your customers use</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">Your marketing channels work separately</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w500">You do not have clear data on where your leads come from</p></div></div></div></div>
         </div>
     </section>
 
@@ -156,17 +164,22 @@
     </section>
 
     <!-- Why Businesses Work With Iynix Digital for Atlanta SEO? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/services/seo-company-atlanta/why.webp" alt="Atlanta SEO specialist"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2"><span class="text-crimson">Why Businesses Work With</span> Iynix Digital for Atlanta SEO?</h2>
-                    <ul class="p-16 svc-checks"><li>Atlanta-focused search research</li><li>SEO specialists</li><li>Location-based SEO planning</li><li>Technical website support</li><li>Content and on-page SEO</li><li>Google Business Profile support</li><li>Competitor research</li><li>Clear reporting</li><li>Business-focused SEO planning</li></ul>
-                </div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:0px;background:#f7f7f7;border:1px solid #d3d3d3;border-radius:20px"><div class="fz-img" style="--w:472px;aspect-ratio:472/472"><img src="assets/images/services/seo-company-atlanta/why.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-pad fz-jc fz-fill" style="--g:32px;--vg:32px;--pt:48px;--pr:48px;--pb:48px;--pl:48px"><h2 class="fz-t48 fz-w700"><span class="text-crimson">Why Businesses Work With</span> Iynix Digital for Atlanta SEO?</h2><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><p class="fz-t16 fz-w500">Atlanta-focused search research<br>SEO specialists<br>Location-based SEO planning<br>Technical website support<br>Content and on-page SEO<br>Google Business Profile support<br>Competitor research<br>Clear reporting<br>Business-focused SEO planning</p></div></div></div>
         </div>
     </section>
+
+    <!-- Testimonials Section -->
+    <?php
+    $testimonials_heading = 'See What <span class="text-crimson">Our Clients Say</span>!';
+    $testimonials_subheading = 'Businesses trust us to help local customers find them on Google.';
+    $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
+    include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
+    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
+    ?>
 
     <!-- What You Should Check Before Hiring an Atlanta SEO Agency -->
     <section class="section-gap fz-sec">
@@ -177,28 +190,10 @@
         </div>
     </section>
 
-    <!-- Testimonials Section -->
-    <?php
-    $testimonials_heading = 'See What <span class="text-crimson">Our Clients Say</span>!';
-    $testimonials_subheading = 'Businesses trust us to help local customers find them on Google.';
-    $testimonials_bg = 'grey';
-    include 'assets/include/testimonials.php';
-    unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
-    ?>
-
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Start With a <span class="text-crimson">Free Review</span> of Your Search Presence</h2>
-                <p class="ss-cta-text mx-auto mb-2">You do not need to guess why your website is not ranking. Our free SEO audit looks at your website, rankings, Google Business Profile, competitors, and technical health.</p>
-                <p class="ss-cta-text mx-auto">You get a clear picture of what needs attention before deciding on the next step.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Request Your Free SEO Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to Iynix Digital</button></a>
-                </div>
-            </div>
+    <!-- Start With a Free Review of Your Search Presence -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-mh fz-ac fz-jc" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #eaeaea;border-radius:12px;--pt:140px;--pr:245px;--pb:140px;--pl:245px;--mh:812px"><div class="fz-img" style="--w:90px;aspect-ratio:90/65"><img src="assets/images/shared/cta/laptop-growth.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Start With a <span class="text-crimson">Free Review</span> of Your Search Presence</h2><div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><p class="fz-t16 fz-w400 fz-mut text-center">You do not need to guess why your website is not ranking. Our free SEO audit looks at your website, rankings, Google Business Profile, competitors, and technical health.</p><p class="fz-t16 fz-w400 fz-mut text-center">You get a clear picture of what needs attention before deciding on the next step.</p></div><div class="fz-f fz-h fz-ac fz-n2" style="--g:24px;max-width:541px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Request Your Free SEO Audit</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to Iynix Digital</button></div></div>
         </div>
     </section>
 

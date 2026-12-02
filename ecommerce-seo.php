@@ -27,7 +27,7 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/ecommerce-seo/hero.webp');">
+    <section class="main-banner svc-hero fz-hero" style="--hero-h:898px;--h1:56px;--hero-pt:140px;--hero-w:880px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/ecommerce-seo/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold">Grow Faster with <span class="text-crimson">E-commerce SEO</span> That Drives Sales</h1>
@@ -41,7 +41,7 @@
         </div>
     </section>
 
-    <?php include 'assets/include/brands-loop.php'; ?>
+    <?php $brands_variant = 'ec'; include 'assets/include/brands-loop.php'; unset($brands_variant, $brands_heading_pre, $brands_heading_hi, $brands_subheading); ?>
 
     <!-- Your Partner for Smarter E-commerce Growth -->
     <section class="section-gap fz-sec svc-grey">
@@ -124,15 +124,9 @@
     </section>
 
     <!-- What Makes Us Different? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/shared/photos/why-choose-team.webp" alt="Iynix Digital team working together"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2">What Makes Us <span class="text-crimson">Different?</span></h2>
-                    <ul class="p-16 svc-checks"><li>Results-driven approach</li><li>Experienced e-commerce specialists</li><li>Customized growth strategies</li><li>Continuous optimization</li><li>Transparent reporting</li></ul>
-                </div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:0px;background:#f7f7f7;border:1px solid #d3d3d3;border-radius:20px"><div class="fz-img" style="--w:437px;aspect-ratio:437/437"><img src="assets/images/shared/photos/why-choose-team.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-pad fz-jc fz-fill" style="--g:32px;--vg:32px;--pt:48px;--pr:48px;--pb:48px;--pl:48px"><h2 class="fz-t48 fz-w700">What Makes Us <span class="text-crimson">Different?</span></h2><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><ul class="fz-list" style="--g:14px"><li class="fz-t16 fz-w500"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Results-Driven Approach</span></li><li class="fz-t16 fz-w500"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Experienced E-commerce Specialists</span></li><li class="fz-t16 fz-w500"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Customized Growth Strategies</span></li><li class="fz-t16 fz-w500"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Continuous Optimization</span></li><li class="fz-t16 fz-w500"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:18px;height:18px"></span><span>Transparent Reporting</span></li></ul></div></div></div>
         </div>
     </section>
 
@@ -141,23 +135,16 @@
     $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Ecommerce SEO Services?';
     $testimonials_subheading = 'Our clients trust us to deliver growth-focused e-commerce SEO that generates real business results. See what they said!';
     $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
     include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
     unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Ready to Outperform <span class="text-crimson">Your Competitors?</span></h2>
-                <p class="ss-cta-text mx-auto mb-2">Every day your online store operates without proper optimization, you’re leaving valuable traffic, conversions, and revenue on the table.</p>
-                <p class="ss-cta-text mx-auto">Schedule your free e-commerce audit today and discover how our experts can help increase traffic, improve conversions, and maximize your online revenue.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Ecommerce Audit!</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an Ecommerce Growth Expert!</button></a>
-                </div>
-            </div>
+    <!-- Ready to Outperform Your Competitors? -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-mh fz-ac fz-jc fz-fill" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #eaeaea;border-radius:12px;--pt:112px;--pr:240px;--pb:112px;--pl:240px;--mh:812px"><div class="fz-img" style="--w:102px;aspect-ratio:102/102"><img src="assets/images/shared/cta/Frame.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Ready to Outperform <span class="text-crimson">Your Competitors?</span></h2><h3 class="fz-t20 fz-w500 text-center fz-fs" style="--fs:22px">Every day your online store operates without proper optimization, you're leaving valuable traffic, conversions, and revenue on the table. A faster website, stronger search visibility, and a seamless shopping experience can make the difference between an average-performing store and a market leader.</h3><h3 class="fz-t20 fz-w500 text-center fz-fs" style="--fs:22px">Schedule your Free E-commerce Audit today and discover how our e-commerce optimization experts can help increase traffic, improve conversions, and maximize your online revenue.</h3><div class="fz-f fz-h fz-ac fz-n2" style="--g:16px;max-width:642px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free Ecommerce Audit!</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an Ecommerce Growth Expert!</button></div></div>
         </div>
     </section>
 

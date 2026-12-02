@@ -41,12 +41,12 @@ $brands_row_bottom = [
     'phd-bathroom-remodeling.png',
 ];
 ?>
-<section class="ss-brands-section section-gap-top">
+<section class="ss-brands-section section-gap-top<?php echo isset($brands_variant) ? ' fz-brands-' . $brands_variant : ''; ?>">
     <div class="container text-center">
         <h2 class="fw-semibold mb-3">
             <?php echo $brands_heading_pre; ?><span class="text-crimson"><?php echo $brands_heading_hi; ?></span>
         </h2>
-        <p class="ss-brands-sub mb-5"><?php echo $brands_subheading; ?></p>
+        <?php if ($brands_subheading !== ''): ?><p class="ss-brands-sub mb-5"><?php echo $brands_subheading; ?></p><?php endif; ?>
     </div>
 
     <div class="container">

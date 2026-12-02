@@ -27,12 +27,14 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/digital-marketing-agency-atlanta/hero.webp');">
+    <section class="main-banner svc-hero fz-hero" style="--hero-h:918px;--h1:52px;--hero-pt:170px;--hero-w:845px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/digital-marketing-agency-atlanta/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Digital Marketing Agency in Atlanta</span> That Helps You Get Found and Get Leads</h1>
-                <p class="fw-medium text-light">Your customers are already searching for businesses like yours. The question is whether they find you or a competitor.</p>
-                <p class="fw-medium text-light">Iynix Digital is a digital marketing agency in Atlanta helping businesses improve their online presence, reach local customers, and turn online searches into enquiries and sales. We look at your business, your customers, your service area, and your current marketing before planning the work.</p>
+                <p class="fw-medium text-light">Your customers are already searching for businesses like yours.</p>
+                <p class="fw-medium text-light">The question is whether they find you or a competitor.</p>
+                <p class="fw-medium text-light">Iynix Digital is a digital marketing agency in Atlanta helping businesses improve their online presence, reach local customers, and turn online searches into enquiries and sales.</p>
+                <p class="fw-medium text-light">We look at your business, your customers, your service area, and your current marketing before planning the work.</p>
                 <div class="d-flex gap-3 flex-wrap mt-5">
                     <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Marketing Audit</button>
                     <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Speak With Our Team</button>
@@ -160,23 +162,16 @@
     $testimonials_heading = 'See What <span class="text-crimson">Our Clients Say</span>!';
     $testimonials_subheading = 'Businesses trust us to bring in more local customers and better leads.';
     $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
     include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
     unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Start With a <span class="text-crimson">Free Review</span> of Your Online Presence</h2>
-                <p class="ss-cta-text mx-auto mb-2">You do not need to guess where your marketing is falling short. Our free marketing audit looks at your website, search presence, traffic, advertising, and conversion opportunities.</p>
-                <p class="ss-cta-text mx-auto">You get a clearer picture of what needs attention before deciding on the next step.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Request Your Free Marketing Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to Iynix Digital</button></a>
-                </div>
-            </div>
+    <!-- Start With a Free Review of Your Online Presence -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-mh fz-ac fz-jc" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #eaeaea;border-radius:12px;--pt:140px;--pr:245px;--pb:140px;--pl:245px;--mh:812px"><div class="fz-img" style="--w:90px;aspect-ratio:90/65"><img src="assets/images/shared/cta/laptop-growth.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Start With a <span class="text-crimson">Free Review</span> of Your Online Presence</h2><div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><p class="fz-t16 fz-w400 fz-mut text-center">You do not need to guess where your marketing is falling short.</p><p class="fz-t16 fz-w400 fz-mut text-center">Our free marketing audit looks at your website, search presence, traffic, advertising, and conversion opportunities.</p><p class="fz-t16 fz-w400 fz-mut text-center">You get a clearer picture of what needs attention before deciding on the next step.</p></div><div class="fz-f fz-h fz-ac fz-n2" style="--g:24px;max-width:541px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Request Your Free Marketing Audit</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to Iynix Digital</button></div></div>
         </div>
     </section>
 

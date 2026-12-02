@@ -27,7 +27,7 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/local-seo/hero.webp');">
+    <section class="main-banner svc-hero fz-hero" style="--hero-h:898px;--h1:52px;--hero-pt:200px;--hero-w:820px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/local-seo/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Local SEO Services</span> That Help Your Business Get Found By Nearby Customers</h1>
@@ -41,7 +41,9 @@
         </div>
     </section>
 
-    <?php include 'assets/include/brands-loop.php'; ?>
+    <?php include 'assets/include/stats-strip.php'; ?>
+
+    <?php $brands_variant = 'seo'; include 'assets/include/brands-loop.php'; unset($brands_variant, $brands_heading_pre, $brands_heading_hi, $brands_subheading); ?>
 
     <!-- Is Your Business Invisible In Local Search Results? -->
     <section class="section-gap fz-sec">
@@ -117,37 +119,9 @@
     </section>
 
     <!-- Why Choose Iynix Digital As Your Local SEO Agency? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Why Choose Iynix Digital As Your <span class="text-crimson">Local SEO Agency?</span></h2>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Experienced Local SEO Experts</div>
-                    <p class="p-16">Our team understands what drives local rankings and customer engagement.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Customized Local SEO Strategies</div>
-                    <p class="p-16">No cookie-cutter campaigns. Every strategy is tailored to your business.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Transparent Reporting</div>
-                    <p class="p-16">Track rankings, traffic, calls, and leads with clear reporting.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Proven Local SEO Process</div>
-                    <p class="p-16">Our Local SEO specialists follow proven systems that generate measurable results.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Small Business Focus</div>
-                    <p class="p-16">We understand the challenges local businesses face and build solutions that drive growth.</p>
-                </div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-card">
-                    <div class="svc-card-title p-xsm">Long-Term Success</div>
-                    <p class="p-16">We don’t chase short-term wins. We build sustainable local visibility.</p>
-                </div></div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:0px;background:#f7f7f7;border:1px solid #d3d3d3;border-radius:20px"><div class="fz-img" style="--w:750px;aspect-ratio:750/750"><img src="assets/images/services/local-seo/why.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:32px;--vg:32px;--pt:48px;--pr:48px;--pb:48px;--pl:48px"><h2 class="fz-t40 fz-w700 fz-fs" style="--fs:38px">Why Choose Iynix Digital As Your <span class="text-crimson">Local SEO Agency?</span></h2><div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:16px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><p class="fz-t18 fz-w700">Experienced Local SEO Experts</p><p class="fz-t16 fz-w400 fz-mut">Our team understands what drives local rankings and customer engagement.</p></div></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:16px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><p class="fz-t18 fz-w700">Customized Local SEO Strategies</p><p class="fz-t16 fz-w400 fz-mut">No cookie-cutter campaigns. Every strategy is tailored to your business.</p></div></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:16px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><p class="fz-t18 fz-w700">Transparent Reporting</p><p class="fz-t16 fz-w400 fz-mut">Track rankings, traffic, calls, and leads with clear reporting.</p></div></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:16px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><p class="fz-t18 fz-w700">Proven Local SEO Process</p><p class="fz-t16 fz-w400 fz-mut">Our Local SEO specialists follow proven systems that generate measurable results.</p></div></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:16px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><p class="fz-t18 fz-w700">Small Business Focus</p><p class="fz-t16 fz-w400 fz-mut">We understand the challenges local businesses face and build solutions that drive growth.</p></div></div><div class="fz-f fz-h fz-fill fz-n2 fz-inline" style="--g:16px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:20px;height:20px"></span><div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><p class="fz-t18 fz-w700">Long-Term Success</p><p class="fz-t16 fz-w400 fz-mut">We don't chase short-term wins. We build sustainable local visibility.</p></div></div></div></div></div>
         </div>
     </section>
 
@@ -172,23 +146,9 @@
     <!-- Advanced Tools We Use For Local SEO -->
     <section class="section-gap fz-sec">
         <div class="new-container fz-v" style="--g:48px;--vg:48px">
-            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t40 fz-w700"><span class="text-crimson">Advanced Tools</span> We Use For Local SEO</h2><p class="fz-t18 fz-w400 fz-mut">We use industry-leading tools to monitor, analyze, and improve local search performance.</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t40 fz-w700 fz-fs" style="--fs:38px"><span class="text-crimson">Advanced Tools</span> We Use For Local SEO</h2><p class="fz-t18 fz-w400 fz-mut">We use industry-leading tools to monitor, analyze, and improve local search performance.</p></div>
             <h3 class="fz-t24 fz-w700">Our Toolkit Includes:</h3>
             <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:24px;--pb:20px;--pl:24px"><span class="fz-ico"><i class="bi bi-bar-chart-line" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">SEMrush</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:24px;--pb:20px;--pl:24px"><span class="fz-ico"><i class="bi bi-link-45deg" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Ahrefs</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:24px;--pb:20px;--pl:24px"><span class="fz-ico"><i class="bi bi-geo-alt" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">BrightLocal</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:24px;--pb:20px;--pl:24px"><span class="fz-ico"><i class="bi bi-shop" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Google Business Profile Insights</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:24px;--pb:20px;--pl:24px"><span class="fz-ico"><i class="bi bi-search" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Google Search Console</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:24px;--pb:20px;--pl:24px"><span class="fz-ico"><i class="bi bi-bar-chart" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Google Analytics</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fixed fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:24px;--pb:20px;--pl:24px;--w:410px"><span class="fz-ico"><i class="bi bi-water" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Surfer SEO</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fixed fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:24px;--pb:20px;--pl:24px;--w:410px"><span class="fz-ico"><i class="bi bi-speedometer2" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Google PageSpeed Insights</p></div></div></div>
-        </div>
-    </section>
-
-    <!-- Local SEO Built for Real Business Growth -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/shared/photos/why-choose-team.webp" alt="Iynix Digital team working together"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2">Local SEO Built for <span class="text-crimson">Real Business Growth</span></h2>
-                    <p class="p-16">From local service providers to multi-location businesses, our Local SEO strategies help businesses grow consistently through local search.</p>
-                    <ul class="p-16 svc-checks"><li>Google Maps and Map Pack visibility</li><li>Google Business Profile management</li><li>Citation building and cleanup</li><li>Review and reputation management</li><li>Local landing pages</li><li>Clear monthly reporting</li></ul>
-                </div>
-            </div>
         </div>
     </section>
 
@@ -197,23 +157,16 @@
     $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Local SEO Services?';
     $testimonials_subheading = 'Businesses trust Iynix Digital because we focus on results that matter: more visibility, more leads, and more customers.';
     $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
     include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
     unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Ready To Get <span class="text-crimson">More Local Customers?</span></h2>
-                <p class="ss-cta-text mx-auto mb-2">Your next customer is already searching for your services. Make sure they find your business instead of your competitors.</p>
-                <p class="ss-cta-text mx-auto">Let our local SEO experts build a strategy that increases rankings, improves visibility, and generates more qualified local leads.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Local SEO Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Local SEO Expert</button></a>
-                </div>
-            </div>
+    <!-- Ready To Get More Local Customers? -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-mh fz-ac fz-jc fz-fill" style="--g:32px;--vg:32px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #eaeaea;border-radius:12px;--pt:112px;--pr:240px;--pb:112px;--pl:240px;--mh:812px"><div class="fz-img" style="--w:102px;aspect-ratio:102/102"><img src="assets/images/shared/cta/Frame.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Ready To Get <span class="text-crimson">More Local Customers?</span></h2><h3 class="fz-t24 fz-w600 text-center fz-fs" style="--fs:30px">Your next customer is already searching for your services.</h3><h3 class="fz-t20 fz-w500 text-center fz-fs" style="--fs:22px">Make sure they find your business instead of your competitors.</h3><h3 class="fz-t20 fz-w500 text-center fz-fs" style="--fs:22px">Let our local SEO experts build a strategy that increases rankings, improves visibility, and generates more qualified local leads.</h3><div class="fz-f fz-h fz-n2" style="--g:16px;max-width:521px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free Local SEO Audit</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Local SEO Expert</button></div></div>
         </div>
     </section>
 

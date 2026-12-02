@@ -27,7 +27,7 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/b2b-marketing/hero.webp');">
+    <section class="main-banner svc-hero fz-hero fz-hero-w2" style="--hero-h:894px;--h1:52px;--hero-pt:237px;--hero-w:845px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/b2b-marketing/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Grow Your Business</span> With Smart B2B Marketing Services</h1>
@@ -41,7 +41,9 @@
         </div>
     </section>
 
-    <?php include 'assets/include/brands-loop.php'; ?>
+    <?php include 'assets/include/stats-strip.php'; ?>
+
+    <?php $brands_variant = 'b2b'; $brands_heading_pre = 'Trusted by '; $brands_heading_hi = 'Growing Businesses'; $brands_subheading = ''; include 'assets/include/brands-loop.php'; unset($brands_variant, $brands_heading_pre, $brands_heading_hi, $brands_subheading); ?>
 
     <!-- Finding It Difficult to Generate Quality Business Leads? -->
     <section class="section-gap fz-sec">
@@ -67,7 +69,7 @@
         <div class="new-container fz-v" style="--g:48px;--vg:48px">
             <h2 class="fz-t48 fz-w700 text-center">Our <span class="text-crimson">Performance Metrics</span></h2>
             <p class="fz-t16 fz-w400 fz-soft text-center">We focus on helping businesses generate better leads, increase visibility, and achieve long-term growth.</p>
-            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t32 fz-w800 text-crimson text-center"><span class="text-crimson">500K+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Qualified Business Leads</p></div><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t32 fz-w800 text-crimson text-center"><span class="text-crimson">95M+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Organic Website Visitors</p></div><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t32 fz-w800 text-crimson text-center"><span class="text-crimson">500+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Successful Campaigns Managed</p></div></div>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t32 fz-w800 text-crimson text-center fz-fs" style="--fs:36px"><span class="text-crimson">500K+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Qualified Business Leads</p></div><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t32 fz-w800 text-crimson text-center fz-fs" style="--fs:36px"><span class="text-crimson">95M+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Organic Website Visitors</p></div><div class="fz-f fz-v fz-pad fz-ac fz-jc fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t32 fz-w800 text-crimson text-center fz-fs" style="--fs:36px"><span class="text-crimson">500+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Successful Campaigns Managed</p></div></div>
         </div>
     </section>
 
@@ -115,16 +117,9 @@
     </section>
 
     <!-- Why Choose Iynix Digital as Your B2B Agency? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/shared/photos/why-choose-team.webp" alt="Iynix Digital team working together"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2">Why Choose Iynix Digital as Your <span class="text-crimson">B2B Agency?</span></h2>
-                    <p class="p-16">Businesses choose us because we focus on delivering measurable growth.</p>
-                    <ul class="p-16 svc-checks"><li>Experienced marketing professionals</li><li>Customized marketing strategies</li><li>AI-powered marketing solutions</li><li>Transparent reporting</li><li>Data-driven decisions</li><li>Dedicated support</li><li>Long-term business growth</li><li>Results-focused approach</li></ul>
-                </div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-h fz-n2" style="--g:0px;background:#f7f7f7;border:1px solid #d3d3d3;border-radius:20px"><div class="fz-img" style="--w:750px;aspect-ratio:750/684"><img src="assets/images/shared/photos/why-choose-team.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:32px;--vg:32px;--pt:56px;--pr:56px;--pb:56px;--pl:56px"><h2 class="fz-t48 fz-w700">Why Choose Iynix Digital as Your <span class="text-crimson">B2B Agency?</span></h2><p class="fz-t16 fz-w400 fz-mut">Businesses choose us because we focus on delivering measurable growth.</p><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><p class="fz-t16 fz-w400">Experienced marketing professionals</p><p class="fz-t16 fz-w400">Customized marketing strategies</p><p class="fz-t16 fz-w400">AI-powered marketing solutions</p><p class="fz-t16 fz-w400">Transparent reporting</p><p class="fz-t16 fz-w400">Data-driven decisions</p><p class="fz-t16 fz-w400">Dedicated support</p><p class="fz-t16 fz-w400">Long-term business growth</p><p class="fz-t16 fz-w400">Results-focused approach</p></div></div></div>
         </div>
     </section>
 
@@ -142,22 +137,16 @@
     $testimonials_heading = 'What <span class="text-crimson">Clients Say</span> About Our B2B Marketing Services?';
     $testimonials_subheading = 'Businesses trust us to bring in qualified leads and real pipeline growth. See what they said!';
     $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
     include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
     unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Let’s Build a <span class="text-crimson">B2B Marketing Strategy</span> That Delivers Results</h2>
-                <p class="ss-cta-text mx-auto">Whether you want more leads, better visibility, or higher sales, our team is ready to help your business grow.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Marketing Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to Our Experts</button></a>
-                </div>
-            </div>
+    <!-- Let's Build a B2B Marketing Strategy That Delivers Results -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-mh fz-ac fz-jc" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #eaeaea;border-radius:12px;--pt:140px;--pr:245px;--pb:140px;--pl:245px;--mh:812px"><div class="fz-img" style="--w:102px;aspect-ratio:102/102"><img src="assets/images/shared/cta/Frame.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Let's Build a <span class="text-crimson">B2B Marketing Strategy</span> That Delivers Results</h2><p class="fz-t16 fz-w400 text-center">Whether you want more leads, better visibility, or higher sales, our team is ready to help your business grow.</p><div class="fz-f fz-h fz-ac fz-n2" style="--g:24px;max-width:543px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free Marketing Audit <i class="bi bi-arrow-up-right"></i></button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to Our Experts <i class="bi bi-arrow-up-right"></i></button></div></div>
         </div>
     </section>
 

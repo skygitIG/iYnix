@@ -12,6 +12,32 @@ if (!isset($testimonials_subheading)) {
 }
 // $testimonials_bg = 'grey' gives the #f7f7f7 section with white cards (Figma).
 ?>
+<?php if (isset($testimonials_layout) && $testimonials_layout === 'cards'):
+// Figma layout for the Figma-matched service pages: three static review cards.
+$rev_cards = [
+    ['n' => 'Khushi Sahni', 'i' => 'KS', 't' => 'iYnix Digital provided excellent digital and web development services. The team was professional, responsive, and delivered quality work on time. Communication was smooth throughout. Highly recommended for reliable digital solutions.'],
+    ['n' => 'Het Patel', 'i' => 'HP', 't' => "I've had a great experience working with Iynix, They're highly responsive, knowledgeable, and truly care about delivering results. My website looks amazing and their marketing strategies have helped me attract more customers."],
+    ['n' => 'Deepak Kumar', 'i' => 'DK', 't' => 'If you are looking for the best digital marketing services, look no further than iYnix Digital. They have a perfect 5.0 rating for a reason. They handled our website and marketing campaigns seamlessly, and the ROI has been fantastic.'],
+];
+?>
+<section class="rev-cards-section">
+    <div class="new-container">
+        <div class="rev-cards-head">
+            <h2><?php echo $testimonials_heading; ?></h2>
+            <p><?php echo $testimonials_subheading; ?></p>
+        </div>
+        <div class="rev-cards">
+            <?php foreach ($rev_cards as $c): ?>
+                <div class="rev-cards-item">
+                    <img src="assets/images/shared/ui/ratings-red.svg" alt="5 star rating" class="rev-cards-stars">
+                    <p><?php echo $c['t']; ?></p>
+                    <div class="rev-cards-author"><span class="rev-cards-avatar"><?php echo $c['i']; ?></span><span class="rev-cards-name"><?php echo $c['n']; ?></span></div>
+                </div>
+            <?php endforeach; ?>
+        </div>
+    </div>
+</section>
+<?php else: ?>
 <section class="rev-slider-section section-gap-top<?php echo (isset($testimonials_bg) && $testimonials_bg === 'grey') ? ' is-grey' : ''; ?>">
     <div class="container">
 
@@ -72,3 +98,4 @@ if (!isset($testimonials_subheading)) {
         </div>
     </div>
 </section>
+<?php endif; ?>

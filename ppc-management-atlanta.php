@@ -27,12 +27,13 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/ppc-management-atlanta/hero.webp');">
+    <section class="main-banner svc-hero fz-hero" style="--hero-h:1062px;--h1:52px;--hero-pt:170px;--hero-w:845px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/ppc-management-atlanta/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">PPC Management Atlanta</span> for Businesses That Want More Local Customers</h1>
-                <p class="fw-medium text-light">Your customers are searching for businesses like yours across Atlanta every day. The challenge is reaching the right people without wasting your budget on searches, locations, or clicks that are unlikely to become customers.</p>
-                <p class="fw-medium text-light">We research local search behavior, structure campaigns around your service areas, and track the actions that matter to your business, whether you operate in Midtown, Buckhead, Downtown, Sandy Springs, Decatur, Marietta, Roswell, Alpharetta, Smyrna, or nearby areas.</p>
+                <p class="fw-medium text-light">Your customers are searching for businesses like yours across Atlanta every day. The challenge is reaching the right people without wasting your advertising budget on searches, locations, or clicks that are unlikely to become customers.</p>
+                <p class="fw-medium text-light">Our PPC management Atlanta services are built around the Atlanta market. We research local search behavior, identify valuable opportunities, structure campaigns around your service areas, and track the actions that matter to your business.</p>
+                <p class="fw-medium text-light">Whether you operate in Midtown, Buckhead, Downtown Atlanta, Sandy Springs, Decatur, Marietta, Roswell, Alpharetta, Smyrna, or nearby areas, we can build a paid search strategy around the customers you want to reach.</p>
                 <div class="d-flex gap-3 flex-wrap mt-5">
                     <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free PPC Audit</button>
                     <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an Atlanta PPC Expert</button>
@@ -170,36 +171,9 @@
     </section>
 
     <!-- Why Businesses Work With Iynix Digital for PPC Management in Atlanta? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/services/ppc-management-atlanta/why.webp" alt="Atlanta PPC specialist"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2">Why Businesses Work With Iynix Digital for <span class="text-crimson">PPC Management in Atlanta?</span></h2>
-                    <p class="p-16">We build campaigns around the market you want to reach and the business result you need. Our approach focuses on:</p>
-                    <ul class="p-16 svc-checks"><li>Atlanta market research</li><li>Local search intent</li><li>Service-area targeting</li><li>Campaign segmentation</li><li>Search-term analysis</li><li>Conversion measurement</li><li>Lead quality</li><li>Budget allocation</li><li>Ongoing data analysis</li><li>Clear reporting</li></ul>
-                    <p class="p-16 fw-semibold">You get a strategy based on your business instead of a standard campaign copied from another account.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Get a Free Atlanta PPC Account Review -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-head">
-                <h2 class="svc-h2">Get a <span class="text-crimson">Free Atlanta PPC Account Review</span></h2>
-                <p class="svc-intro p-xsm">Already running paid advertising? We can review your current account to find areas that may be limiting performance. The review can look at:</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Location targeting</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Search terms</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Keyword selection</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Campaign structure</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Budget distribution</span></div></div>
-                <div class="col-lg-4 col-md-6"><div class="svc-item p-16"><img class="svc-ico" src="assets/images/icons/svc/check1.svg" alt=""><span>Conversion tracking</span></div></div>
-            </div>
-            <div class="svc-callout is-plain"><p class="p-16">You will get a clearer picture of where your account stands and what deserves attention.</p></div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:0px;background:#f7f7f7;border:1px solid #d3d3d3;border-radius:20px"><div class="fz-img" style="--w:657px;aspect-ratio:657/657"><img src="assets/images/services/ppc-management-atlanta/why.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-pad fz-jc fz-fill" style="--g:32px;--vg:32px;--pt:48px;--pr:48px;--pb:48px;--pl:48px"><h2 class="fz-t48 fz-w700">Why Businesses Work With Iynix Digital for <span class="text-crimson">PPC Management in Atlanta?</span></h2><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><p class="fz-t16 fz-w500">We build campaigns around the market you want to reach and the business result you need.<br>Our approach focuses on:<br>Atlanta market research<br>Local search intent<br>Service-area targeting<br>Campaign segmentation<br>Search-term analysis<br>Conversion measurement<br>Lead quality<br>Budget allocation<br>Ongoing data analysis<br>Clear reporting<br>You get a strategy based on your business instead of a standard campaign copied from another account.</p></div></div></div>
         </div>
     </section>
 
@@ -208,23 +182,16 @@
     $testimonials_heading = 'See What Our Clients Say About <span class="text-crimson">Our PPC Management in Atlanta</span>';
     $testimonials_subheading = 'Atlanta businesses trust us to turn ad spend into real customers.';
     $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
     include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
     unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Reach More Atlanta Customers With <span class="text-crimson">Smarter Paid Advertising</span></h2>
-                <p class="ss-cta-text mx-auto mb-2">Your advertising budget should reach people who can actually become customers. Iynix Digital builds paid campaigns around local search intent, service areas, customer behavior, and measurable outcomes.</p>
-                <p class="ss-cta-text mx-auto">Start with a free PPC audit and find out where your current campaigns have room to improve.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free PPC Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an Atlanta PPC Expert Today</button></a>
-                </div>
-            </div>
+    <!-- Get a Free Atlanta PPC Account Review -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-ac" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #e8e8e8;border-radius:12px;--pt:140px;--pr:245px;--pb:140px;--pl:245px"><div class="fz-img" style="--w:91px;aspect-ratio:91/65"><img src="assets/images/shared/cta/ppc-review.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Get a <span class="text-crimson">Free Atlanta PPC Account Review</span></h2><div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut text-center">Already running paid advertising?</p><p class="fz-t16 fz-w400 fz-mut text-center">We can review your current account to identify areas that may be limiting performance.</p><p class="fz-t16 fz-w400 fz-mut text-center">The review can look at:</p><div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Location targeting</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Search terms</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Keyword selection</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Campaign structure</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Budget distribution</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/check1.svg" alt="" style="width:16px;height:16px"></span><p class="fz-t16 fz-w400">Conversion tracking</p></div></div></div><p class="fz-t16 fz-w400 fz-mut text-center">You will get a clearer picture of where your account stands and what areas may deserve attention.</p></div><div class="fz-f fz-h fz-ac fz-n2" style="--g:24px;max-width:508px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free PPC Audit</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an Atlanta PPC Expert</button></div></div>
         </div>
     </section>
 
@@ -261,6 +228,13 @@
     include 'assets/include/faq.php';
     unset($faq_heading_pre, $faq_heading_hi, $faq_items);
     ?>
+
+    <!-- Reach More Atlanta Customers With Smarter Paid Advertising -->
+    <section class="section-gap fz-sec fz-psec" style="--spt:0px;--spb:112px">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-ac" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #e8e8e8;border-radius:12px;--pt:112px;--pr:245px;--pb:112px;--pl:245px"><h2 class="fz-t48 fz-w700 text-center">Reach More Atlanta Customers With <span class="text-crimson">Smarter Paid Advertising</span></h2><div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><p class="fz-t16 fz-w400 fz-mut text-center">Your advertising budget should reach people who can actually become customers.</p><p class="fz-t16 fz-w400 fz-mut text-center">Iynix Digital helps Atlanta businesses build paid campaigns around local search intent, service areas, customer behavior, and measurable business outcomes.</p><p class="fz-t16 fz-w400 fz-mut text-center">Start with a free PPC audit and find out where your current campaigns may have room for improvement.</p></div><div class="fz-f fz-h fz-ac fz-n2" style="--g:24px;max-width:559px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free PPC Audit</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an Atlanta PPC Expert Today</button></div></div>
+        </div>
+    </section>
 
     </div>
 

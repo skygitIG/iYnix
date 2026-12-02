@@ -27,21 +27,21 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/shopify-web-design/hero.webp');">
+    <section class="main-banner svc-hero fz-hero" style="--hero-h:898px;--h1:56px;--hero-pt:229px;--hero-w:880px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/shopify-web-design/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Shopify Web Design Services</span> That Help You Sell More Online</h1>
                 <p class="fw-medium text-light">Your Shopify store needs to look professional, load fast, work well on mobile, and make buying simple. Our Shopify web design services help you build a store around your products, customers, and business goals.</p>
                 <p class="fw-medium text-light">We design Shopify websites with clear navigation, strong product pages, simple checkout journeys, and conversion-focused layouts.</p>
                 <div class="d-flex gap-3 flex-wrap mt-5">
-                    <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Shopify Website Consultation</button>
-                    <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Shopify Web Design Expert</button>
+                    <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Shopify Website Consultation!</button>
+                    <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Shopify Web Design Expert!</button>
                 </div>
             </div>
         </div>
     </section>
 
-    <?php include 'assets/include/brands-loop.php'; ?>
+    <?php $brands_variant = 'ec'; include 'assets/include/brands-loop.php'; unset($brands_variant, $brands_heading_pre, $brands_heading_hi, $brands_subheading); ?>
 
     <!-- Is Your Shopify Store Failing to Turn Visitors Into Customers? -->
     <section class="section-gap fz-sec svc-grey">
@@ -116,27 +116,20 @@
     <section class="section-gap fz-sec svc-grey">
         <div class="new-container fz-v" style="--g:56px;--vg:56px">
             <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center">Our Shopify Web Design <span class="text-crimson">Process</span></h2></div>
-            <div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 1–2</span></p><h2 class="fz-t32 fz-w800">01</h2></div><p class="fz-t18 fz-w800">Discovery &amp; Research</p><p class="fz-t16 fz-w400 fz-mut">We review your brand, products, competitors, and customers.<br><br>Store and competitor review<br>Audience research<br>Feature requirements<br>Sitemap planning</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 3–4</span></p><h2 class="fz-t32 fz-w800">02</h2></div><p class="fz-t18 fz-w800">UX &amp; Design</p><p class="fz-t16 fz-w400 fz-mut">We create wireframes and the visual design for key pages.<br><br>Wireframes<br>Homepage design<br>Product and collection designs<br>Mobile designs</p></div></div>
-            <div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 5–6</span></p><h2 class="fz-t32 fz-w800">03</h2></div><p class="fz-t18 fz-w800">Development</p><p class="fz-t16 fz-w400 fz-mut">We build and configure your Shopify store.<br><br>Theme development<br>Apps and integrations<br>Product setup<br>SEO setup</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson"><span class="text-crimson">Week 7+</span></p><h2 class="fz-t32 fz-w800">04</h2></div><p class="fz-t18 fz-w800">Testing &amp; Launch</p><p class="fz-t16 fz-w400 fz-mut">We test, launch, and support your team.<br><br>Cross-device QA<br>Speed checks<br>Analytics setup<br>Post-launch support</p></div></div>
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson fz-fs" style="--fs:12px"><span class="text-crimson">Week 1–2</span></p><h2 class="fz-t32 fz-w800">01</h2></div><p class="fz-t18 fz-w800">Discovery &amp; Research</p><p class="fz-t16 fz-w400 fz-mut">We review your brand, products, competitors, and customers.<br><br>Store and competitor review<br>Audience research<br>Feature requirements<br>Sitemap planning</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson fz-fs" style="--fs:12px"><span class="text-crimson">Week 3–4</span></p><h2 class="fz-t32 fz-w800">02</h2></div><p class="fz-t18 fz-w800">UX &amp; Design</p><p class="fz-t16 fz-w400 fz-mut">We create wireframes and the visual design for key pages.<br><br>Wireframes<br>Homepage design<br>Product and collection designs<br>Mobile designs</p></div></div>
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson fz-fs" style="--fs:12px"><span class="text-crimson">Week 5–6</span></p><h2 class="fz-t32 fz-w800">03</h2></div><p class="fz-t18 fz-w800">Development</p><p class="fz-t16 fz-w400 fz-mut">We build and configure your Shopify store.<br><br>Theme development<br>Apps and integrations<br>Product setup<br>SEO setup</p></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:16px;--vg:16px;background:#ffffff;border:1px solid #e8e8e8;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><div class="fz-f fz-h fz-ac fz-fill fz-n2" style="--g:0px"><p class="fz-t14 fz-w700 text-crimson fz-fs" style="--fs:12px"><span class="text-crimson">Week 7+</span></p><h2 class="fz-t32 fz-w800">04</h2></div><p class="fz-t18 fz-w800">Testing &amp; Launch</p><p class="fz-t16 fz-w400 fz-mut">We test, launch, and support your team.<br><br>Cross-device QA<br>Speed checks<br>Analytics setup<br>Post-launch support</p></div></div>
         </div>
     </section>
 
     <!-- Why Choose Iynix Digital for Shopify Web Design? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/services/shopify-web-design/why.webp" alt="Shopify web designer at work"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2">Why Choose Iynix Digital for <span class="text-crimson">Shopify Web Design?</span></h2>
-                    <ul class="p-16 svc-checks"><li>Experienced Shopify web designers</li><li>Shopify development expertise</li><li>Custom website design</li><li>Conversion-focused layouts</li><li>Mobile-friendly development</li><li>SEO-friendly website structure</li><li>Ecommerce experience</li><li>Transparent communication</li><li>Custom Shopify solutions</li><li>Ongoing website support</li></ul>
-                    <p class="p-16 fw-semibold">We focus on your business goals before recommending design or development work. Your website gets built around your products, customers, and sales process.</p>
-                </div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:0px;background:#f7f7f7;border:1px solid #d3d3d3;border-radius:20px"><div class="fz-img" style="--w:602px;aspect-ratio:602/602"><img src="assets/images/services/shopify-web-design/why.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-pad fz-jc fz-fill" style="--g:32px;--vg:32px;--pt:48px;--pr:48px;--pb:48px;--pl:48px"><h2 class="fz-t48 fz-w700">Why Choose Iynix Digital for <span class="text-crimson">Shopify Web Design?</span></h2><div class="fz-f fz-v fz-fill" style="--g:14px;--vg:14px"><p class="fz-t16 fz-w500">Experienced Shopify Web Designers<br>Shopify Development Expertise<br>Custom Website Design<br>Conversion-Focused Layouts<br>Mobile-Friendly Development<br>SEO-Friendly Website Structure<br>Ecommerce Experience<br>Transparent Communication<br>Custom Shopify Solutions<br>Ongoing Website Support<br><br>We focus on your business goals before recommending design or development work. Your website gets built around your products, customers, and sales process.</p></div></div></div>
         </div>
     </section>
 
     <!-- Tools Powering Our Shopify Website Design Services -->
-    <section class="section-gap fz-sec">
+    <section class="section-gap fz-sec fz-psec" style="--spt:96px;--spb:96px">
         <div class="new-container fz-v" style="--g:56px;--vg:56px">
             <div class="fz-f fz-v fz-ac fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center"><span class="text-crimson">Tools</span> Powering Our Shopify Website Design Services</h2><p class="fz-t18 fz-w400 text-center">We use proven design, development, and analytics tools to build and improve Shopify stores.</p></div>
             <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Shopify</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Shopify Plus</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Figma</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Google Analytics 4</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Google Merchant Center</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Hotjar</p></div></div><div class="fz-f fz-h fz-fill fz-n2" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Microsoft Clarity</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n1" style="--g:16px;background:#f7f7f7;border-radius:8px;--pt:20px;--pr:20px;--pb:20px;--pl:20px"><p class="fz-t16 fz-w700">Klaviyo</p></div></div></div>
@@ -148,23 +141,16 @@
     $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Shopify Web Design Services?';
     $testimonials_subheading = 'Shopify brands trust us to design stores that look great and sell more. See what they said!';
     $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
     include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
     unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Ready to Build a <span class="text-crimson">Better Shopify Store?</span></h2>
-                <p class="ss-cta-text mx-auto mb-2">Your Shopify website should make shopping simple and give customers a reason to trust your brand.</p>
-                <p class="ss-cta-text mx-auto">Whether you need a new Shopify store, a complete redesign, custom functionality, or ongoing development, our team is ready to help.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Shopify Website Consultation</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Shopify Web Design Expert</button></a>
-                </div>
-            </div>
+    <!-- Ready to Build a Better Shopify Store? -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-mh fz-ac fz-jc fz-fill" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #eaeaea;border-radius:12px;--pt:112px;--pr:240px;--pb:112px;--pl:240px;--mh:812px"><div class="fz-img" style="--w:102px;aspect-ratio:102/102"><img src="assets/images/shared/cta/Frame.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Ready to Build a <span class="text-crimson">Better Shopify Store?</span></h2><h3 class="fz-t20 fz-w500 text-center fz-fs" style="--fs:22px">Your Shopify website should make shopping simple and give customers a reason to trust your brand.</h3><h3 class="fz-t20 fz-w500 text-center fz-fs" style="--fs:22px">Whether you need a new Shopify store, a complete redesign, custom functionality, or ongoing development, our team is ready to help.</h3><div class="fz-f fz-h fz-ac fz-n2" style="--g:16px;max-width:642px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free Shopify Website Consultation!</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Shopify Web Design Expert!</button></div></div>
         </div>
     </section>
 

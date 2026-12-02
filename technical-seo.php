@@ -27,12 +27,12 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/technical-seo/hero.webp');">
+    <section class="main-banner svc-hero fz-hero fz-hero-w2" style="--hero-h:1150px;--h1:52px;--hero-pt:160px;--hero-w:796px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/technical-seo/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Technical SEO Services</span> That Build a Strong Foundation for Higher Search Rankings</h1>
                 <p class="fw-medium text-light">A well-designed website is not enough if search engines cannot crawl, understand, or index it properly. Our technical SEO services help fix hidden website issues that affect your search rankings, website performance, and user experience.</p>
-                <p class="fw-medium text-light">We improve your website’s speed, structure, security, and technical health so search engines can easily access your pages and users enjoy a smooth browsing experience.</p>
+                <p class="fw-medium text-light">As a trusted technical SEO agency, we improve your website's speed, structure, security, and technical health so search engines can easily access your pages and users enjoy a smooth browsing experience. Whether you need a complete SEO technical audit or ongoing optimization, our experts help your website perform at its best.</p>
                 <div class="d-flex gap-3 flex-wrap mt-5">
                     <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Technical SEO Audit</button>
                     <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Technical SEO Expert</button>
@@ -41,14 +41,16 @@
         </div>
     </section>
 
-    <?php include 'assets/include/brands-loop.php'; ?>
+    <?php include 'assets/include/stats-strip.php'; ?>
+
+    <?php $brands_variant = 'seo'; include 'assets/include/brands-loop.php'; unset($brands_variant, $brands_heading_pre, $brands_heading_hi, $brands_subheading); ?>
 
     <!-- Is Your Website Losing Rankings Because of Technical SEO Issues? -->
     <section class="section-gap fz-sec">
         <div class="new-container fz-v" style="--g:56px;--vg:56px">
             <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center">Is Your Website Losing Rankings Because of <span class="text-crimson">Technical SEO Issues?</span></h2><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t18 fz-w400 fz-mut text-center">Your content may be excellent, but hidden technical problems can stop search engines from finding and ranking your website.</p><p class="fz-t18 fz-w400 fz-mut text-center">Many businesses focus only on content and backlinks while ignoring the technical foundation of their website.</p><p class="fz-t18 fz-w400 fz-mut text-center">You may be facing these challenges:</p></div></div>
             <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Your website is not ranking even with quality content</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Important pages are not indexed</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Search engines cannot crawl your website properly</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Your website loads slowly</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Broken links are affecting user experience</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Duplicate content is confusing search engines</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Core Web Vitals need improvement</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Mobile users have a poor experience</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><img src="assets/images/icons/svc/alert1.svg" alt="" style="width:18px;height:18px"></span><p class="fz-t16 fz-w600">Technical errors are reducing organic traffic</p></div></div></div>
-            <div class="fz-f fz-v fz-pad fz-fill" style="--g:8px;--vg:8px;background:#fff2f2;border:1px solid #d81f28;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><h3 class="fz-t20 fz-w700 text-center">Do these problems sound familiar?</h3><h3 class="fz-t20 fz-w700 text-crimson text-center"><span class="text-crimson">Don't worry.</span></h3><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t16 fz-w400 fz-mut text-center">Our technical SEO company identifies and fixes technical issues that may be preventing your website from reaching its full potential.</p></div></div>
+            <div class="fz-f fz-v fz-pad fz-fill" style="--g:8px;--vg:8px;background:#fff2f2;border:1px solid #d81f28;border-radius:6px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><h3 class="fz-t20 fz-w700 text-center fz-fs" style="--fs:21px">Do these problems sound familiar?</h3><h3 class="fz-t20 fz-w700 text-crimson text-center fz-fs" style="--fs:21px"><span class="text-crimson">Don't worry.</span></h3><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t16 fz-w400 fz-mut text-center">Our technical SEO company identifies and fixes technical issues that may be preventing your website from reaching its full potential.</p></div></div>
         </div>
     </section>
 
@@ -57,7 +59,7 @@
         <div class="new-container fz-v" style="--g:56px;--vg:56px">
             <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700">Build a Stronger Website with <span class="text-crimson">Professional Technical SEO Services</span></h2></div>
             <div class="fz-f fz-h fz-fill fz-n2" style="--g:32px"><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t16 fz-w400 fz-mut">Technical SEO is the foundation of every successful SEO strategy. If your website has crawl errors, slow-loading pages, broken links, or indexing problems, it becomes difficult for search engines to rank your content.</p><p class="fz-t16 fz-w400 fz-mut">Our technical SEO agency helps businesses improve every technical aspect of their website to support better rankings and user experience.</p></div><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t16 fz-w400 fz-mut">We perform a complete SEO technical audit, identify problems, and implement solutions based on technical SEO best practices.</p><p class="fz-t16 fz-w400 fz-mut">Whether you own a business website, an eCommerce store, or a large enterprise website, our technical SEO experts help improve website performance, search visibility, and long-term growth.</p></div></div>
-            <h3 class="fz-t20 fz-w700 text-crimson text-center"><span class="text-crimson">Instead of temporary fixes, we build a strong technical foundation that supports your entire SEO strategy.</span></h3>
+            <h3 class="fz-t20 fz-w700 text-crimson text-center fz-fs" style="--fs:21px"><span class="text-crimson">Instead of temporary fixes, we build a strong technical foundation that supports your entire SEO strategy.</span></h3>
         </div>
     </section>
 
@@ -65,7 +67,7 @@
     <section class="section-gap fz-sec svc-dark fz-dark">
         <div class="new-container fz-v" style="--g:56px;--vg:56px">
             <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center">Our <span class="text-crimson">SEO Performance</span></h2><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t18 fz-w400 fz-soft text-center">We focus on solving technical SEO issues that support long-term business growth.</p></div></div>
-            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-ac fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t48 fz-w700 text-crimson text-center"><span class="text-crimson">95,000,000+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Organic Visitors Generated</p></div><div class="fz-f fz-v fz-pad fz-ac fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t48 fz-w700 text-crimson text-center"><span class="text-crimson">500+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Websites Optimized</p></div><div class="fz-f fz-v fz-pad fz-ac fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t48 fz-w700 text-crimson text-center"><span class="text-crimson">1,000+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Technical SEO Issues Fixed</p></div></div>
+            <div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-v fz-pad fz-ac fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t48 fz-w700 text-crimson text-center fz-fs" style="--fs:44px"><span class="text-crimson">95,000,000+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Organic Visitors Generated</p></div><div class="fz-f fz-v fz-pad fz-ac fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t48 fz-w700 text-crimson text-center fz-fs" style="--fs:44px"><span class="text-crimson">500+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Websites Optimized</p></div><div class="fz-f fz-v fz-pad fz-ac fz-fill" style="--g:16px;--vg:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:32px;--pr:32px;--pb:32px;--pl:32px"><h2 class="fz-t48 fz-w700 text-crimson text-center fz-fs" style="--fs:44px"><span class="text-crimson">1,000+</span></h2><p class="fz-t16 fz-w600 text-white text-center">Technical SEO Issues Fixed</p></div></div>
         </div>
     </section>
 
@@ -115,15 +117,9 @@
     </section>
 
     <!-- Why Choose Iynix Digital as Your Technical SEO Agency? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/services/technical-seo/why.webp" alt="Technical SEO specialists at work"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2">Why Choose Iynix Digital as Your <span class="text-crimson">Technical SEO Agency?</span></h2>
-                    <ul class="p-16 svc-checks"><li>Experienced technical SEO specialists</li><li>Comprehensive SEO technical audit</li><li>Customized technical SEO solutions</li><li>Focus on long-term results</li><li>Transparent reporting</li><li>Technical SEO best practices</li><li>Dedicated to business growth</li></ul>
-                </div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-h fz-fill fz-n2" style="--g:0px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:20px"><div class="fz-img" style="--w:747px;aspect-ratio:747/502"><img src="assets/images/services/technical-seo/why.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:32px;--vg:32px;--pt:48px;--pr:48px;--pb:48px;--pl:48px"><h2 class="fz-t40 fz-w700">Why Choose Iynix Digital as Your <span class="text-crimson">Technical SEO Agency?</span></h2><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t16 fz-w400"><span class="text-crimson">✓  </span>Experienced Technical SEO Specialists</p><p class="fz-t16 fz-w400"><span class="text-crimson">✓  </span>Comprehensive SEO Technical Audit</p><p class="fz-t16 fz-w400"><span class="text-crimson">✓  </span>Customized Technical SEO Solutions</p><p class="fz-t16 fz-w400"><span class="text-crimson">✓  </span>Focus on Long-Term Results</p><p class="fz-t16 fz-w400"><span class="text-crimson">✓  </span>Transparent Reporting</p><p class="fz-t16 fz-w400"><span class="text-crimson">✓  </span>Technical SEO Best Practices</p><p class="fz-t16 fz-w400"><span class="text-crimson">✓  </span>Dedicated Business Growth</p></div></div></div>
         </div>
     </section>
 
@@ -140,23 +136,16 @@
     $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our Technical SEO Services?';
     $testimonials_subheading = 'Businesses trust us to fix the technical issues holding their websites back. See what they said!';
     $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
     include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
     unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Ready to Build a Stronger Website with <span class="text-crimson">Technical SEO?</span></h2>
-                <p class="ss-cta-text mx-auto mb-2">A technically healthy website gives your business a better chance of ranking higher, attracting more visitors, and providing a great user experience.</p>
-                <p class="ss-cta-text mx-auto">Whether you need a complete SEO technical audit, help fixing technical issues, or ongoing optimization, our team is ready to support your growth.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Technical SEO Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Technical SEO Expert</button></a>
-                </div>
-            </div>
+    <!-- Ready to Build a Stronger Website with Technical SEO? -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-mh fz-ac fz-jc fz-fill" style="--g:32px;--vg:32px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #e8e8e8;border-radius:12px;--pt:112px;--pr:220px;--pb:112px;--pl:220px;--mh:812px"><div class="fz-img" style="--w:90px;aspect-ratio:90/65"><img src="assets/images/shared/cta/laptop-growth.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Ready to Build a Stronger Website with <span class="text-crimson">Technical SEO?</span></h2><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t18 fz-w400 fz-mut text-center">A technically healthy website gives your business a better chance of ranking higher, attracting more visitors, and providing a great user experience.</p><p class="fz-t18 fz-w400 fz-mut text-center">Whether you need a complete SEO technical audit, help fixing technical issues, or ongoing optimization, our team is ready to support your growth.</p><p class="fz-t18 fz-w400 fz-mut text-center">Let's build a strong technical foundation that helps your website perform better today and in the future.</p></div><div class="fz-f fz-h fz-n2" style="--g:16px;max-width:587px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free Technical SEO Audit</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Technical SEO Expert</button></div></div>
         </div>
     </section>
 

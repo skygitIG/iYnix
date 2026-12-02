@@ -27,7 +27,7 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/product-marketing/hero.webp');">
+    <section class="main-banner svc-hero fz-hero fz-hero-w2" style="--hero-h:894px;--h1:52px;--hero-pt:230px;--hero-w:845px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/product-marketing/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
                 <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">Product Marketing Services</span> That Turn Great Products Into Market Leaders</h1>
@@ -40,7 +40,9 @@
         </div>
     </section>
 
-    <?php include 'assets/include/brands-loop.php'; ?>
+    <?php include 'assets/include/stats-strip.php'; ?>
+
+    <?php $brands_variant = 'pm'; $brands_heading_pre = 'Trusted by '; $brands_heading_hi = 'Growing Consumer Brands'; $brands_subheading = ''; include 'assets/include/brands-loop.php'; unset($brands_variant, $brands_heading_pre, $brands_heading_hi, $brands_subheading); ?>
 
     <!-- Is Your Product Struggling to Gain Market Attention? -->
     <section class="section-gap fz-sec">
@@ -105,17 +107,9 @@
     </section>
 
     <!-- Why Do Businesses Partner With Us? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/shared/photos/why-choose-team.webp" alt="Iynix Digital team working together"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2">Why Do Businesses <span class="text-crimson">Partner With Us?</span></h2>
-                    <p class="p-16">As an experienced product marketing agency, we combine strategy, creativity, and analytics to help businesses grow.</p>
-                    <p class="p-16">Why choose us?</p>
-                    <ul class="p-16 svc-checks"><li>Experienced product marketing specialists</li><li>Data-driven marketing strategies</li><li>Customized launch plans</li><li>Strong brand positioning expertise</li><li>Full-funnel marketing approach</li><li>Transparent reporting</li><li>ROI-focused campaigns</li><li>Continuous optimization</li><li>Multi-industry experience</li></ul>
-                </div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-h fz-n2" style="--g:0px;background:#f7f7f7;border:1px solid #d3d3d3;border-radius:20px"><div class="fz-img" style="--w:750px;aspect-ratio:750/758"><img src="assets/images/shared/photos/why-choose-team.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:32px;--vg:32px;--pt:56px;--pr:56px;--pb:56px;--pl:56px"><h2 class="fz-t48 fz-w700">Why Do Businesses <span class="text-crimson">Partner With Us?</span></h2><p class="fz-t16 fz-w400 fz-mut">As an experienced product marketing agency, we combine strategy, creativity, and analytics to help businesses grow.</p><p class="fz-t16 fz-w600">Why choose us?</p><div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><p class="fz-t16 fz-w400">Experienced product marketing specialists</p><p class="fz-t16 fz-w400">Data-driven marketing strategies</p><p class="fz-t16 fz-w400">Customized launch plans</p><p class="fz-t16 fz-w400">Strong brand positioning expertise</p><p class="fz-t16 fz-w400">Full-funnel marketing approach</p><p class="fz-t16 fz-w400">Transparent reporting</p><p class="fz-t16 fz-w400">ROI-focused campaigns</p><p class="fz-t16 fz-w400">Continuous optimization</p><p class="fz-t16 fz-w400">Multi-industry experience</p></div></div></div>
         </div>
     </section>
 
@@ -142,22 +136,16 @@
     $testimonials_heading = 'What Do Our Clients Say About Our <span class="text-crimson">Product Marketing Services?</span>';
     $testimonials_subheading = 'Businesses trust our product marketing services because we focus on delivering real business results.';
     $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
     include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
     unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">So Let’s Build a <span class="text-crimson">Stronger Brand and Sell More Products</span></h2>
-                <p class="ss-cta-text mx-auto">Whether you’re launching a new product or expanding an existing one, our product marketing company helps you attract the right audience, strengthen your brand, and drive sustainable growth.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free Product Marketing Consultation</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Product Marketing Expert</button></a>
-                </div>
-            </div>
+    <!-- So Let’s Build a Stronger Brand and Sell More Products -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-mh fz-ac fz-jc" style="--g:40px;--vg:40px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #eaeaea;border-radius:12px;--pt:140px;--pr:245px;--pb:140px;--pl:245px;--mh:812px"><div class="fz-img" style="--w:102px;aspect-ratio:102/102"><img src="assets/images/shared/cta/Frame.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">So Let’s Build a <span class="text-crimson">Stronger Brand and Sell More Products</span></h2><p class="fz-t16 fz-w400 fz-mut text-center">Whether you're launching a new product or expanding an existing one, our product marketing company helps you attract the right audience, strengthen your brand, and drive sustainable growth.</p><div class="fz-f fz-h fz-ac fz-n2" style="--g:24px;max-width:734px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free Product Marketing Consultation</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to a Product Marketing Expert</button></div></div>
         </div>
     </section>
 

@@ -27,12 +27,12 @@
     <div class="font-inter">
 
     <!-- Hero Section -->
-    <section class="main-banner svc-hero" style="background-image: linear-gradient(89deg, #000 25%, rgba(0, 0, 0, 0) 99%), url('assets/images/services/seo-audit/hero.webp');">
+    <section class="main-banner svc-hero fz-hero" style="--hero-h:898px;--h1:52px;--hero-pt:146px;--hero-w:810px;background-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 39%, rgba(0, 0, 0, .4) 70%, rgba(0, 0, 0, .02) 100%), url('assets/images/services/seo-audit/hero.webp');">
         <div class="container d-flex overflow-h flex-column flex-md-column flex-lg-row">
             <div class="d-flex flex-column justify-content-center hero-banner-text" style="max-width: 777px;">
-                <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">SEO Audit Services</span> That Reveal What’s Stopping Your Website From Ranking</h1>
-                <p class="fw-medium text-light">Don’t let hidden SEO issues limit your growth.</p>
-                <p class="fw-medium text-light">Get comprehensive SEO audit services to uncover your website’s technical errors, keyword gaps, content weaknesses, and optimization issues that may be preventing higher rankings and better results.</p>
+                <h1 class="my-3 dt text-light h1-sm fw-bold"><span class="text-crimson">SEO Audit Services</span> That Reveal What's Stopping Your Website From Ranking</h1>
+                <p class="fw-medium text-light">Don't let hidden SEO issues limit your growth.</p>
+                <p class="fw-medium text-light">Get comprehensive SEO audit services to uncover your website's technical errors, keyword gaps, content weaknesses, and optimization issues that may be preventing higher rankings and better results.</p>
                 <div class="d-flex gap-3 flex-wrap mt-5">
                     <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free SEO Audit</button>
                     <button type="button" class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an SEO Expert</button>
@@ -41,7 +41,9 @@
         </div>
     </section>
 
-    <?php include 'assets/include/brands-loop.php'; ?>
+    <?php include 'assets/include/stats-strip.php'; ?>
+
+    <?php $brands_variant = 'seo'; include 'assets/include/brands-loop.php'; unset($brands_variant, $brands_heading_pre, $brands_heading_hi, $brands_subheading); ?>
 
     <!-- Is Your Website Holding Back Your SEO Growth? -->
     <section class="section-gap fz-sec">
@@ -67,7 +69,7 @@
         <div class="new-container fz-v" style="--g:40px;--vg:40px">
             <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t48 fz-w700 text-center">Our <span class="text-crimson">SEO Audit Impact</span></h2><p class="fz-t18 fz-w400 fz-soft text-center">Every successful SEO campaign starts with understanding what's working, what's broken, and what needs improvement.</p><p class="fz-t18 fz-w400 fz-soft text-center">Through our SEO audit services, businesses gain clarity on:</p></div>
             <div class="fz-f fz-v fz-fill" style="--g:24px;--vg:24px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-zoom-in" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600 text-white">Technical SEO issues affecting rankings</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-zoom-in" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600 text-white">Missed keyword opportunities</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-zoom-in" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600 text-white">Content gaps and optimization needs</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-zoom-in" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600 text-white">Website performance problems</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-zoom-in" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600 text-white">Competitive disadvantages</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:16px;background:#1e1e1e;border:1px solid #262626;border-radius:8px;--pt:24px;--pr:24px;--pb:24px;--pl:24px"><span class="fz-ico"><i class="bi bi-zoom-in" style="font-size:21px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600 text-white">Areas with the highest growth potential</p></div></div></div>
-            <div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><h3 class="fz-t20 fz-w700 text-white text-center">Our goal is simple:</h3><h3 class="fz-t20 fz-w700 text-crimson text-center"><span class="text-crimson">Help you make smarter SEO decisions based on real data.</span></h3></div>
+            <div class="fz-f fz-v fz-fill" style="--g:8px;--vg:8px"><h3 class="fz-t20 fz-w700 text-white text-center fz-fs" style="--fs:21px">Our goal is simple:</h3><h3 class="fz-t20 fz-w700 text-crimson text-center fz-fs" style="--fs:21px"><span class="text-crimson">Help you make smarter SEO decisions based on real data.</span></h3></div>
         </div>
     </section>
 
@@ -89,16 +91,9 @@
     </section>
 
     <!-- Why Choose Iynix Digital As Your SEO Audit Agency? -->
-    <section class="section-gap">
-        <div class="new-container">
-            <div class="svc-why">
-                <div class="svc-why-img"><img src="assets/images/shared/photos/why-choose-team.webp" alt="Iynix Digital team working together"></div>
-                <div class="svc-why-body">
-                    <h2 class="svc-h2">Why Choose Iynix Digital As Your <span class="text-crimson">SEO Audit Agency?</span></h2>
-                    <ul class="p-16 svc-checks"><li>Experienced SEO specialists</li><li>Comprehensive SEO audit services</li><li>Advanced tools and AI insights</li><li>Transparent reporting</li><li>Actionable recommendations</li><li>Customized strategies</li><li>Growth-focused approach</li><li>Long-term SEO expertise</li></ul>
-                    <p class="p-16 fw-semibold">We help businesses understand exactly what’s preventing growth and how to fix it.</p>
-                </div>
-            </div>
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-h fz-n2" style="--g:0px;background:#f7f7f7;border:1px solid #d3d3d3;border-radius:20px"><div class="fz-img" style="--w:597px;aspect-ratio:597/597"><img src="assets/images/shared/photos/why-choose-team.webp" alt="" loading="lazy"></div><div class="fz-f fz-v fz-pad fz-fill" style="--g:24px;--vg:24px;--pt:48px;--pr:48px;--pb:48px;--pl:48px"><h2 class="fz-t32 fz-w700 fz-fs" style="--fs:36px">Why Choose Iynix Digital As Your <span class="text-crimson">SEO Audit Agency?</span></h2><div class="fz-f fz-v fz-fill" style="--g:12px;--vg:12px"><ul class="fz-list" style="--g:12px"><li class="fz-t16 fz-w400"><span class="fz-dot" style="background:#101010"></span><span>Experienced SEO specialists</span></li><li class="fz-t16 fz-w400"><span class="fz-dot" style="background:#101010"></span><span>Comprehensive SEO audits services</span></li><li class="fz-t16 fz-w400"><span class="fz-dot" style="background:#101010"></span><span>Advanced tools and AI insights</span></li><li class="fz-t16 fz-w400"><span class="fz-dot" style="background:#101010"></span><span>Transparent reporting</span></li><li class="fz-t16 fz-w400"><span class="fz-dot" style="background:#101010"></span><span>Actionable recommendations</span></li><li class="fz-t16 fz-w400"><span class="fz-dot" style="background:#101010"></span><span>Customized strategies</span></li><li class="fz-t16 fz-w400"><span class="fz-dot" style="background:#101010"></span><span>Growth-focused approach</span></li><li class="fz-t16 fz-w400"><span class="fz-dot" style="background:#101010"></span><span>Long-term SEO expertise</span></li></ul></div><p class="fz-t16 fz-w400 fz-mut">We help businesses understand exactly what's preventing growth and how to fix it.</p></div></div>
         </div>
     </section>
 
@@ -122,7 +117,7 @@
     <!-- Advanced Tools We Use For SEO Auditing -->
     <section class="section-gap fz-sec">
         <div class="new-container fz-v" style="--g:40px;--vg:40px">
-            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t40 fz-w700"><span class="text-crimson">Advanced Tools</span> We Use For SEO Auditing</h2><p class="fz-t18 fz-w400 fz-mut">We use industry-leading SEO platforms to deliver accurate insights and recommendations.</p><p class="fz-t16 fz-w700 fz-mut">Our toolkit includes:</p></div>
+            <div class="fz-f fz-v fz-fill" style="--g:16px;--vg:16px"><h2 class="fz-t40 fz-w700 fz-fs" style="--fs:38px"><span class="text-crimson">Advanced Tools</span> We Use For SEO Auditing</h2><p class="fz-t18 fz-w400 fz-mut">We use industry-leading SEO platforms to deliver accurate insights and recommendations.</p><p class="fz-t16 fz-w700 fz-mut">Our toolkit includes:</p></div>
             <div class="fz-f fz-v fz-fill" style="--g:20px;--vg:20px"><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:14px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:18px;--pr:24px;--pb:18px;--pl:24px"><span class="fz-ico"><i class="bi bi-search" style="font-size:19px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">SEMrush</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:14px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:18px;--pr:24px;--pb:18px;--pl:24px"><span class="fz-ico"><i class="bi bi-bar-chart-line" style="font-size:19px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Ahrefs</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:14px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:18px;--pr:24px;--pb:18px;--pl:24px"><span class="fz-ico"><i class="bi bi-zoom-in" style="font-size:19px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Screaming Frog</p></div></div><div class="fz-f fz-h fz-fill fz-n3" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:14px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:18px;--pr:24px;--pb:18px;--pl:24px"><span class="fz-ico"><i class="bi bi-search" style="font-size:19px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Google Search Console</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:14px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:18px;--pr:24px;--pb:18px;--pl:24px"><span class="fz-ico"><i class="bi bi-bar-chart" style="font-size:19px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Google Analytics</p></div><div class="fz-f fz-h fz-pad fz-ac fz-fill fz-n2 fz-inline" style="--g:14px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:18px;--pr:24px;--pb:18px;--pl:24px"><span class="fz-ico"><i class="bi bi-water" style="font-size:19px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Surfer SEO</p></div></div><div class="fz-f fz-h fz-fill fz-n1" style="--g:24px"><div class="fz-f fz-h fz-pad fz-ac fz-fixed fz-n2 fz-inline" style="--g:14px;background:#f7f7f7;border:1px solid #e8e8e8;border-radius:8px;--pt:18px;--pr:24px;--pb:18px;--pl:24px;--w:411px"><span class="fz-ico"><i class="bi bi-speedometer2" style="font-size:19px;color:#d81f28;line-height:1"></i></span><p class="fz-t16 fz-w600">Google PageSpeed Insights</p></div></div></div>
         </div>
     </section>
@@ -132,23 +127,16 @@
     $testimonials_heading = '<span class="text-crimson">What Clients Say</span> About Our SEO Audit Services?';
     $testimonials_subheading = 'Businesses trust Iynix Digital because we provide clear insights and practical recommendations that drive measurable improvements. See what they said!';
     $testimonials_bg = 'grey';
+    $testimonials_layout = 'cards';
     include 'assets/include/testimonials.php';
+    unset($testimonials_layout);
     unset($testimonials_heading, $testimonials_subheading, $testimonials_bg);
     ?>
 
-    <!-- CTA SECTION -->
-    <section class="section-gap-bottom">
-        <div class="container">
-            <div class="ss-cta-box text-center">
-                <div class="ss-cta-icon"><img src="assets/images/shared/cta/Frame.svg" alt=""></div>
-                <h2 class="ss-cta-heading mb-3">Ready To Discover <span class="text-crimson">What’s Holding Your Website Back?</span></h2>
-                <p class="ss-cta-text mx-auto mb-2">Your competitors are constantly optimizing. Make sure your website isn’t missing valuable opportunities.</p>
-                <p class="ss-cta-text mx-auto">Let our team perform a comprehensive SEO audit and show you exactly how to improve rankings, traffic, and performance.</p>
-                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#hsFormModal" style="width: fit-content;">Get a Free SEO Audit</button>
-                    <a href="javascript:void(0)"><button class="btn btn-primary accent" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an SEO Expert</button></a>
-                </div>
-            </div>
+    <!-- Ready To Discover What's Holding Your Website Back? -->
+    <section class="section-gap fz-sec">
+        <div class="new-container fz-v fz-wide" style="--g:0px;--vg:0px">
+            <div class="fz-f fz-v fz-pad fz-mh fz-ac fz-jc" style="--g:32px;--vg:32px;background:linear-gradient(45deg, rgba(216,31,40,.10) 0%, #f7f7f7 31%, #f7f7f7 47%, rgba(216,31,40,.10) 100%);border:1px solid #eaeaea;border-radius:12px;--pt:96px;--pr:230px;--pb:96px;--pl:230px;--mh:812px"><div class="fz-img" style="--w:102px;aspect-ratio:102/102"><img src="assets/images/shared/cta/Frame.svg" alt="" loading="lazy"></div><h2 class="fz-t48 fz-w700 text-center">Ready To Discover <span class="text-crimson">What's Holding Your Website Back?</span></h2><h3 class="fz-t24 fz-w600 text-center fz-fs" style="--fs:30px">Your competitors are constantly optimizing.</h3><h3 class="fz-t20 fz-w500 text-center fz-fs" style="--fs:22px">Make sure your website isn't missing valuable opportunities.</h3><h3 class="fz-t20 fz-w500 text-center fz-fs" style="--fs:22px">Let our team perform a comprehensive SEO audit and show you exactly how to improve rankings, traffic, and performance.</h3><div class="fz-f fz-h fz-n2" style="--g:16px;max-width:440px;margin-inline:auto"><button type="button" class="btn fz-btn fz-btn-solid" data-bs-toggle="modal" data-bs-target="#hsFormModal">Get a Free SEO Audit</button><button type="button" class="btn fz-btn fz-btn-outline" data-bs-toggle="modal" data-bs-target="#hsCalendarModal">Talk to an SEO Expert</button></div></div>
         </div>
     </section>
 
